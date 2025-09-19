@@ -1,0 +1,8 @@
+{
+    "importFilesToOrigRelpaths": {},
+    "primary_contract": "NaiveReceiverLenderPool",
+    "specfile": "/Users/chingtat/Desktop/auditing/damn-vulnerable-defi/certora/specs/naive-receiver.spec",
+    "specfileOrigRelpath": "certora/specs/naive-receiver.spec",
+    "specfilesToImportDecls": {},
+    "type": "spec"
+}

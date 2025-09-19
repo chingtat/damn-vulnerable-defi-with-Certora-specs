@@ -1,0 +1,13 @@
+{
+    "topics": [
+        {
+            "name": "type_check",
+            "messages": [
+                {
+                    "message": "Error in spec file (compromised.spec:24:68): Syntax error: unexpected token near `\"DVNFT\"`",
+                    "location": []
+                }
+            ]
+        }
+    ]
+}

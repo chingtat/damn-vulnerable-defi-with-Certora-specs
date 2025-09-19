@@ -1,0 +1,2682 @@
+{
+    "Token0_00000000ce4604a0000000000000000000000005": {
+        "contracts": [
+            {
+                "address": "00000000ce4604a0000000000000000000000005",
+                "allMethods": [
+                    {
+                        "contractName": "Token0",
+                        "fullArgs": [
+                            {
+                                "location": "stack",
+                                "typeDesc": {
+                                    "primitiveName": "address",
+                                    "type": "Primitive"
+                                }
+                            },
+                            {
+                                "location": "stack",
+                                "typeDesc": {
+                                    "primitiveName": "address",
+                                    "type": "Primitive"
+                                }
+                            }
+                        ],
+                        "isLibrary": false,
+                        "name": "allowance",
+                        "notpayable": true,
+                        "originalFile": "lib/openzeppelin-contracts/contracts/token/ERC20/ERC20.sol",
+                        "paramNames": [
+                            "owner",
+                            "spender"
+                        ],
+                        "returns": [
+                            {
+                                "location": "stack",
+                                "typeDesc": {
+                                    "primitiveName": "uint256",
+                                    "type": "Primitive"
+                                }
+                            }
+                        ],
+                        "sighash": "dd62ed3e",
+                        "sourceBytes": {
+                            "begin": 3929,
+                            "size": 149
+                        },
+                        "stateMutability": "view",
+                        "visibility": "public"
+                    },
+                    {
+                        "contractName": "Token0",
+                        "fullArgs": [
+                            {
+                                "location": "stack",
+                                "typeDesc": {
+                                    "primitiveName": "address",
+                                    "type": "Primitive"
+                                }
+                            },
+                            {
+                                "location": "stack",
+                                "typeDesc": {
+                                    "primitiveName": "uint256",
+                                    "type": "Primitive"
+                                }
+                            }
+                        ],
+                        "isLibrary": false,
+                        "name": "approve",
+                        "notpayable": true,
+                        "originalFile": "lib/openzeppelin-contracts/contracts/token/ERC20/ERC20.sol",
+                        "paramNames": [
+                            "spender",
+                            "amount"
+                        ],
+                        "returns": [
+                            {
+                                "location": "stack",
+                                "typeDesc": {
+                                    "primitiveName": "bool",
+                                    "type": "Primitive"
+                                }
+                            }
+                        ],
+                        "sighash": "095ea7b3",
+                        "sourceBytes": {
+                            "begin": 4216,
+                            "size": 166
+                        },
+                        "stateMutability": "nonpayable",
+                        "visibility": "public"
+                    },
+                    {
+                        "contractName": "Token0",
+                        "fullArgs": [
+                            {
+                                "location": "stack",
+                                "typeDesc": {
+                                    "primitiveName": "address",
+                                    "type": "Primitive"
+                                }
+                            }
+                        ],
+                        "isLibrary": false,
+                        "name": "balanceOf",
+                        "notpayable": true,
+                        "originalFile": "lib/openzeppelin-contracts/contracts/token/ERC20/ERC20.sol",
+                        "paramNames": [
+                            "account"
+                        ],
+                        "returns": [
+                            {
+                                "location": "stack",
+                                "typeDesc": {
+                                    "primitiveName": "uint256",
+                                    "type": "Primitive"
+                                }
+                            }
+                        ],
+                        "sighash": "70a08231",
+                        "sourceBytes": {
+                            "begin": 3379,
+                            "size": 117
+                        },
+                        "stateMutability": "view",
+                        "visibility": "public"
+                    },
+                    {
+                        "contractName": "Token0",
+                        "fullArgs": [],
+                        "isLibrary": false,
+                        "name": "constructor",
+                        "notpayable": true,
+                        "originalFile": "certora/mocks/Token0.sol",
+                        "paramNames": [],
+                        "returns": [],
+                        "sighash": "0",
+                        "sourceBytes": {
+                            "begin": 199,
+                            "size": 101
+                        },
+                        "stateMutability": "nonpayable",
+                        "visibility": "public"
+                    },
+                    {
+                        "contractName": "Token0",
+                        "fullArgs": [
+                            {
+                                "location": "memory",
+                                "typeDesc": {
+                                    "type": "StringType"
+                                }
+                            },
+                            {
+                                "location": "memory",
+                                "typeDesc": {
+                                    "type": "StringType"
+                                }
+                            }
+                        ],
+                        "isLibrary": false,
+                        "name": "constructor",
+                        "notpayable": true,
+                        "originalFile": "lib/openzeppelin-contracts/contracts/token/ERC20/ERC20.sol",
+                        "paramNames": [
+                            "name",
+                            "symbol"
+                        ],
+                        "returns": [],
+                        "sighash": "0",
+                        "sourceBytes": {
+                            "begin": 1974,
+                            "size": 141
+                        },
+                        "stateMutability": "nonpayable",
+                        "visibility": "public"
+                    },
+                    {
+                        "contractName": "Token0",
+                        "fullArgs": [],
+                        "isLibrary": false,
+                        "name": "decimals",
+                        "notpayable": true,
+                        "originalFile": "lib/openzeppelin-contracts/contracts/token/ERC20/ERC20.sol",
+                        "paramNames": [],
+                        "returns": [
+                            {
+                                "location": "stack",
+                                "typeDesc": {
+                                    "primitiveName": "uint8",
+                                    "type": "Primitive"
+                                }
+                            }
+                        ],
+                        "sighash": "313ce567",
+                        "sourceBytes": {
+                            "begin": 3082,
+                            "size": 81
+                        },
+                        "stateMutability": "view",
+                        "visibility": "public"
+                    },
+                    {
+                        "contractName": "Token0",
+                        "fullArgs": [
+                            {
+                                "location": "stack",
+                                "typeDesc": {
+                                    "primitiveName": "address",
+                                    "type": "Primitive"
+                                }
+                            },
+                            {
+                                "location": "stack",
+                                "typeDesc": {
+                                    "primitiveName": "uint256",
+                                    "type": "Primitive"
+                                }
+                            }
+                        ],
+                        "isLibrary": false,
+                        "name": "decreaseAllowance",
+                        "notpayable": true,
+                        "originalFile": "lib/openzeppelin-contracts/contracts/token/ERC20/ERC20.sol",
+                        "paramNames": [
+                            "spender",
+                            "subtractedValue"
+                        ],
+                        "returns": [
+                            {
+                                "location": "stack",
+                                "typeDesc": {
+                                    "primitiveName": "bool",
+                                    "type": "Primitive"
+                                }
+                            }
+                        ],
+                        "sighash": "a457c2d7",
+                        "sourceBytes": {
+                            "begin": 6256,
+                            "size": 266
+                        },
+                        "stateMutability": "nonpayable",
+                        "visibility": "public"
+                    },
+                    {
+                        "contractName": "Token0",
+                        "fullArgs": [
+                            {
+                                "location": "stack",
+                                "typeDesc": {
+                                    "primitiveName": "address",
+                                    "type": "Primitive"
+                                }
+                            },
+                            {
+                                "location": "stack",
+                                "typeDesc": {
+                                    "primitiveName": "uint256",
+                                    "type": "Primitive"
+                                }
+                            }
+                        ],
+                        "isLibrary": false,
+                        "name": "increaseAllowance",
+                        "notpayable": true,
+                        "originalFile": "lib/openzeppelin-contracts/contracts/token/ERC20/ERC20.sol",
+                        "paramNames": [
+                            "spender",
+                            "addedValue"
+                        ],
+                        "returns": [
+                            {
+                                "location": "stack",
+                                "typeDesc": {
+                                    "primitiveName": "bool",
+                                    "type": "Primitive"
+                                }
+                            }
+                        ],
+                        "sighash": "39509351",
+                        "sourceBytes": {
+                            "begin": 5554,
+                            "size": 215
+                        },
+                        "stateMutability": "nonpayable",
+                        "visibility": "public"
+                    },
+                    {
+                        "contractName": "Token0",
+                        "fullArgs": [],
+                        "isLibrary": false,
+                        "name": "name",
+                        "notpayable": true,
+                        "originalFile": "lib/openzeppelin-contracts/contracts/token/ERC20/ERC20.sol",
+                        "paramNames": [],
+                        "returns": [
+                            {
+                                "location": "memory",
+                                "typeDesc": {
+                                    "type": "StringType"
+                                }
+                            }
+                        ],
+                        "sighash": "06fdde03",
+                        "sourceBytes": {
+                            "begin": 2180,
+                            "size": 81
+                        },
+                        "stateMutability": "view",
+                        "visibility": "public"
+                    },
+                    {
+                        "contractName": "Token0",
+                        "fullArgs": [],
+                        "isLibrary": false,
+                        "name": "symbol",
+                        "notpayable": true,
+                        "originalFile": "lib/openzeppelin-contracts/contracts/token/ERC20/ERC20.sol",
+                        "paramNames": [],
+                        "returns": [
+                            {
+                                "location": "memory",
+                                "typeDesc": {
+                                    "type": "StringType"
+                                }
+                            }
+                        ],
+                        "sighash": "95d89b41",
+                        "sourceBytes": {
+                            "begin": 2374,
+                            "size": 85
+                        },
+                        "stateMutability": "view",
+                        "visibility": "public"
+                    },
+                    {
+                        "contractName": "Token0",
+                        "fullArgs": [],
+                        "isLibrary": false,
+                        "name": "totalSupply",
+                        "notpayable": true,
+                        "originalFile": "lib/openzeppelin-contracts/contracts/token/ERC20/ERC20.sol",
+                        "paramNames": [],
+                        "returns": [
+                            {
+                                "location": "stack",
+                                "typeDesc": {
+                                    "primitiveName": "uint256",
+                                    "type": "Primitive"
+                                }
+                            }
+                        ],
+                        "sighash": "18160ddd",
+                        "sourceBytes": {
+                            "begin": 3223,
+                            "size": 98
+                        },
+                        "stateMutability": "view",
+                        "visibility": "public"
+                    },
+                    {
+                        "contractName": "Token0",
+                        "fullArgs": [
+                            {
+                                "location": "stack",
+                                "typeDesc": {
+                                    "primitiveName": "address",
+                                    "type": "Primitive"
+                                }
+                            },
+                            {
+                                "location": "stack",
+                                "typeDesc": {
+                                    "primitiveName": "uint256",
+                                    "type": "Primitive"
+                                }
+                            }
+                        ],
+                        "isLibrary": false,
+                        "name": "transfer",
+                        "notpayable": true,
+                        "originalFile": "lib/openzeppelin-contracts/contracts/token/ERC20/ERC20.sol",
+                        "paramNames": [
+                            "recipient",
+                            "amount"
+                        ],
+                        "returns": [
+                            {
+                                "location": "stack",
+                                "typeDesc": {
+                                    "primitiveName": "bool",
+                                    "type": "Primitive"
+                                }
+                            }
+                        ],
+                        "sighash": "a9059cbb",
+                        "sourceBytes": {
+                            "begin": 3699,
+                            "size": 172
+                        },
+                        "stateMutability": "nonpayable",
+                        "visibility": "public"
+                    },
+                    {
+                        "contractName": "Token0",
+                        "fullArgs": [
+                            {
+                                "location": "stack",
+                                "typeDesc": {
+                                    "primitiveName": "address",
+                                    "type": "Primitive"
+                                }
+                            },
+                            {
+                                "location": "stack",
+                                "typeDesc": {
+                                    "primitiveName": "address",
+                                    "type": "Primitive"
+                                }
+                            },
+                            {
+                                "location": "stack",
+                                "typeDesc": {
+                                    "primitiveName": "uint256",
+                                    "type": "Primitive"
+                                }
+                            }
+                        ],
+                        "isLibrary": false,
+                        "name": "transferFrom",
+                        "notpayable": true,
+                        "originalFile": "lib/openzeppelin-contracts/contracts/token/ERC20/ERC20.sol",
+                        "paramNames": [
+                            "sender",
+                            "recipient",
+                            "amount"
+                        ],
+                        "returns": [
+                            {
+                                "location": "stack",
+                                "typeDesc": {
+                                    "primitiveName": "bool",
+                                    "type": "Primitive"
+                                }
+                            }
+                        ],
+                        "sighash": "23b872dd",
+                        "sourceBytes": {
+                            "begin": 4842,
+                            "size": 317
+                        },
+                        "stateMutability": "nonpayable",
+                        "visibility": "public"
+                    }
+                ],
+                "bytecode": "608060405234801561001057600080fd5b50600436106100a95760003560e01c80633950935111610071578063395093511461025857806370a08231146102bc57806395d89b4114610314578063a457c2d714610397578063a9059cbb146103fb578063dd62ed3e1461045f576100a9565b806306fdde03146100ae578063095ea7b31461013157806318160ddd1461019557806323b872dd146101b3578063313ce56714610237575b600080fd5b6100b66104d7565b6040518080602001828103825283818151815260200191508051906020019080838360005b838110156100f65780820151818401526020810190506100db565b50505050905090810190601f1680156101235780820380516001836020036101000a031916815260200191505b509250505060405180910390f35b61017d6004803603604081101561014757600080fd5b81019080803573ffffffffffffffffffffffffffffffffffffffff169060200190929190803590602001909291905050506105e9565b60405180821515815260200191505060405180910390f35b61019d61069a565b6040518082815260200191505060405180910390f35b61021f600480360360608110156101c957600080fd5b81019080803573ffffffffffffffffffffffffffffffffffffffff169060200190929190803573ffffffffffffffffffffffffffffffffffffffff16906020019092919080359060200190929190505050610714565b60405180821515815260200191505060405180910390f35b61023f610880565b604051808260ff16815260200191505060405180910390f35b6102a46004803603604081101561026e57600080fd5b81019080803573ffffffffffffffffffffffffffffffffffffffff16906020019092919080359060200190929190505050610907565b60405180821515815260200191505060405180910390f35b6102fe600480360360208110156102d257600080fd5b81019080803573ffffffffffffffffffffffffffffffffffffffff169060200190929190505050610a4d565b6040518082815260200191505060405180910390f35b61031c610b28565b6040518080602001828103825283818151815260200191508051906020019080838360005b8381101561035c578082015181840152602081019050610341565b50505050905090810190601f1680156103895780820380516001836020036101000a031916815260200191505b509250505060405180910390f35b6103e3600480360360408110156103ad57600080fd5b81019080803573ffffffffffffffffffffffffffffffffffffffff16906020019092919080359060200190929190505050610c3a565b60405180821515815260200191505060405180910390f35b6104476004803603604081101561041157600080fd5b81019080803573ffffffffffffffffffffffffffffffffffffffff16906020019092919080359060200190929190505050610d9a565b60405180821515815260200191505060405180910390f35b6104c16004803603604081101561047557600080fd5b81019080803573ffffffffffffffffffffffffffffffffffffffff169060200190929190803573ffffffffffffffffffffffffffffffffffffffff169060200190929190505050610e4b565b6040518082815260200191505060405180910390f35b606064f196e500017fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000100005260007fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000100015260007fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000100045260038054600181600116156101000203166002900480601f0160208091040260200160405190810160405280929190818152602001828054600181600116156101000203166002900480156105df5780601f106105b4576101008083540402835291602001916105df565b820191906000526020600020905b8154815290600101906020018083116105c257829003601f168201915b5050505050905090565b600064f196e500067fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000600005260027fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000600015260097fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff0006000552817fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff00066001526106906106896110a4565b848461111c565b6001905092915050565b600064f196e500097fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000900005260007fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000900015260007fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff0009000452600254905090565b600064f196e500037fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000300005260037fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000300015260497fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff0003000552817fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff00036002526107b48484846113a6565b610875846107c06110a4565b6108708560405180606001604052806028815260200161197460289139600160008b73ffffffffffffffffffffffffffffffffffffffff1673ffffffffffffffffffffffffffffffffffffffff16815260200190815260200160002060006108266110a4565b73ffffffffffffffffffffffffffffffffffffffff1673ffffffffffffffffffffffffffffffffffffffff168152602001908152602001600020546116fa9092919063ffffffff16565b61111c565b600190509392505050565b600064f196e500027fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000200005260007fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000200015260007fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff0002000452600560009054906101000a900460ff16905090565b600064f196e500057fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000500005260027fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000500015260097fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff0005000552817fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff0005600152610a436109a76110a4565b84610a3e85600160006109b86110a4565b73ffffffffffffffffffffffffffffffffffffffff1673ffffffffffffffffffffffffffffffffffffffff16815260200190815260200160002060008973ffffffffffffffffffffffffffffffffffffffff1673ffffffffffffffffffffffffffffffffffffffff16815260200190815260200160002054610f6590919063ffffffff16565b61111c565b6001905092915050565b600064f196e500047fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000400005260017fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000400015260017fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff0004000552817fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff00046000526000808373ffffffffffffffffffffffffffffffffffffffff1673ffffffffffffffffffffffffffffffffffffffff168152602001908152602001600020549050919050565b606064f196e500007fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000000005260007fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000000015260007fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000000045260048054600181600116156101000203166002900480601f016020809104026020016040519081016040528092919081815260200182805460018160011615610100020316600290048015610c305780601f10610c0557610100808354040283529160200191610c30565b820191906000526020600020905b815481529060010190602001808311610c1357829003601f168201915b5050505050905090565b600064f196e500077fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000700005260027fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000700015260097fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff0007000552817fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff0007600152610d90610cda6110a4565b84610d8b856040518060600160405280602581526020016119e56025913960016000610d046110a4565b73ffffffffffffffffffffffffffffffffffffffff1673ffffffffffffffffffffffffffffffffffffffff16815260200190815260200160002060008a73ffffffffffffffffffffffffffffffffffffffff1673ffffffffffffffffffffffffffffffffffffffff168152602001908152602001600020546116fa9092919063ffffffff16565b61111c565b6001905092915050565b600064f196e500087fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000800005260027fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000800015260097fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff0008000552817fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff0008600152610e41610e3a6110a4565b84846113a6565b6001905092915050565b600064f196e5000a7fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000a00005260027fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000a00015260097fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000a000552817fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000a600152600160008473ffffffffffffffffffffffffffffffffffffffff1673ffffffffffffffffffffffffffffffffffffffff16815260200190815260200160002060008373ffffffffffffffffffffffffffffffffffffffff1673ffffffffffffffffffffffffffffffffffffffff16815260200190815260200160002054905092915050565b600064f196e5000d7fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000d00005260027fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000d00015260097fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000d000552817fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000d60015260008284019050807fffffff6e4604afefe123321beef1b02fffffffffffffffffffffffff00000001528381101561109a576040517f08c379a000000000000000000000000000000000000000000000000000000000815260040180806020018281038252601b8152602001807f536166654d6174683a206164646974696f6e206f766572666c6f77000000000081525060200191505060405180910390fd5b8091505092915050565b600064f196e5000b7fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000b00005260007fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000b00015260007fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000b00045233905090565b64f196e500197fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff001900005260037fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff001900015260497fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff0019000552807fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff0019600252600073ffffffffffffffffffffffffffffffffffffffff168373ffffffffffffffffffffffffffffffffffffffff161415611235576040517f08c379a00000000000000000000000000000000000000000000000000000000081526004018080602001828103825260248152602001806119c16024913960400191505060405180910390fd5b600073ffffffffffffffffffffffffffffffffffffffff168273ffffffffffffffffffffffffffffffffffffffff1614156112bb576040517f08c379a000000000000000000000000000000000000000000000000000000000815260040180806020018281038252602281526020018061192c6022913960400191505060405180910390fd5b80600160008573ffffffffffffffffffffffffffffffffffffffff1673ffffffffffffffffffffffffffffffffffffffff16815260200190815260200160002060008473ffffffffffffffffffffffffffffffffffffffff1673ffffffffffffffffffffffffffffffffffffffff168152602001908152602001600020819055508173ffffffffffffffffffffffffffffffffffffffff168373ffffffffffffffffffffffffffffffffffffffff167f8c5be1e5ebec7d5bd14f71427d1e84f3dd0314c0f7b2291e5b200ac8c7c3b925836040518082815260200191505060405180910390a3505050565b64f196e500157fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff001500005260037fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff001500015260497fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff0015000552807fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff0015600252600073ffffffffffffffffffffffffffffffffffffffff168373ffffffffffffffffffffffffffffffffffffffff1614156114bf576040517f08c379a000000000000000000000000000000000000000000000000000000000815260040180806020018281038252602581526020018061199c6025913960400191505060405180910390fd5b600073ffffffffffffffffffffffffffffffffffffffff168273ffffffffffffffffffffffffffffffffffffffff161415611545576040517f08c379a00000000000000000000000000000000000000000000000000000000081526004018080602001828103825260238152602001806119096023913960400191505060405180910390fd5b611550838383611870565b6115bb8160405180606001604052806026815260200161194e602691396000808773ffffffffffffffffffffffffffffffffffffffff1673ffffffffffffffffffffffffffffffffffffffff168152602001908152602001600020546116fa9092919063ffffffff16565b6000808573ffffffffffffffffffffffffffffffffffffffff1673ffffffffffffffffffffffffffffffffffffffff1681526020019081526020016000208190555061164e816000808573ffffffffffffffffffffffffffffffffffffffff1673ffffffffffffffffffffffffffffffffffffffff16815260200190815260200160002054610f6590919063ffffffff16565b6000808473ffffffffffffffffffffffffffffffffffffffff1673ffffffffffffffffffffffffffffffffffffffff168152602001908152602001600020819055508173ffffffffffffffffffffffffffffffffffffffff168373ffffffffffffffffffffffffffffffffffffffff167fddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef836040518082815260200191505060405180910390a3505050565b600064f196e500107fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff001000005260037fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff001000015260497fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff0010000552817fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff001060025283831115829061183a576040517f08c379a00000000000000000000000000000000000000000000000000000000081526004018080602001828103825283818151815260200191508051906020019080838360005b838110156117ff5780820151818401526020810190506117e4565b50505050905090810190601f16801561182c5780820380516001836020036101000a031916815260200191505b509250505060405180910390fd5b5060008385039050807fffffff6e4604afefe123321beef1b02fffffffffffffffffffffffff0000000252809150509392505050565b64f196e5001a7fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff001a00005260037fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff001a00015260497fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff001a000552807fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff001a60025250505056fe45524332303a207472616e7366657220746f20746865207a65726f206164647265737345524332303a20617070726f766520746f20746865207a65726f206164647265737345524332303a207472616e7366657220616d6f756e7420657863656564732062616c616e636545524332303a207472616e7366657220616d6f756e74206578636565647320616c6c6f77616e636545524332303a207472616e736665722066726f6d20746865207a65726f206164647265737345524332303a20617070726f76652066726f6d20746865207a65726f206164647265737345524332303a2064656372656173656420616c6c6f77616e63652062656c6f77207a65726fa2646970667358221220463a2fc78498adba290abe0ab9c12c64cc2898e35f440d76111429b9fb1d649164736f6c634300060c0033",
+                "compilerName": "solc",
+                "compilerParameters": {
+                    "optimizerOn": false,
+                    "optimizerRuns": null,
+                    "type": "SolcParameters",
+                    "viaIR": false
+                },
+                "compilerVersion": "0.6.12",
+                "constructorBytecode": "60806040523480156200001157600080fd5b506040518060400160405280601181526020017f44616d6e56616c7561626c65546f6b656e0000000000000000000000000000008152506040518060400160405280600381526020017f44565400000000000000000000000000000000000000000000000000000000008152508160039080519060200190620000969291906200054f565b508060049080519060200190620000af9291906200054f565b506012600560006101000a81548160ff021916908360ff160217905550505062000100337fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff6200010660201b60201c565b620005f5565b64f196e500167fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff001600005260027fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff001600015260097fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff0016000552807fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff0016600152600073ffffffffffffffffffffffffffffffffffffffff168273ffffffffffffffffffffffffffffffffffffffff1614156200023d576040517f08c379a000000000000000000000000000000000000000000000000000000000815260040180806020018281038252601f8152602001807f45524332303a206d696e7420746f20746865207a65726f20616464726573730081525060200191505060405180910390fd5b62000251600083836200037760201b60201c565b6200026d816002546200040f60201b62000f651790919060201c565b600281905550620002cb816000808573ffffffffffffffffffffffffffffffffffffffff1673ffffffffffffffffffffffffffffffffffffffff168152602001908152602001600020546200040f60201b62000f651790919060201c565b6000808473ffffffffffffffffffffffffffffffffffffffff1673ffffffffffffffffffffffffffffffffffffffff168152602001908152602001600020819055508173ffffffffffffffffffffffffffffffffffffffff16600073ffffffffffffffffffffffffffffffffffffffff167fddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef836040518082815260200191505060405180910390a35050565b64f196e5001a7fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff001a00005260037fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff001a00015260497fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff001a000552807fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff001a600252505050565b600064f196e5000d7fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000d00005260027fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000d00015260097fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000d000552817fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000d60015260008284019050807fffffff6e4604afefe123321beef1b02fffffffffffffffffffffffff00000001528381101562000545576040517f08c379a000000000000000000000000000000000000000000000000000000000815260040180806020018281038252601b8152602001807f536166654d6174683a206164646974696f6e206f766572666c6f77000000000081525060200191505060405180910390fd5b8091505092915050565b828054600181600116156101000203166002900490600052602060002090601f016020900481019282601f106200059257805160ff1916838001178555620005c3565b82800160010185558215620005c3579182015b82811115620005c2578251825591602001919060010190620005a5565b5b509050620005d29190620005d6565b5090565b5b80821115620005f1576000816000905550600101620005d7565b5090565b611a3f80620006056000396000f3fe608060405234801561001057600080fd5b50600436106100a95760003560e01c80633950935111610071578063395093511461025857806370a08231146102bc57806395d89b4114610314578063a457c2d714610397578063a9059cbb146103fb578063dd62ed3e1461045f576100a9565b806306fdde03146100ae578063095ea7b31461013157806318160ddd1461019557806323b872dd146101b3578063313ce56714610237575b600080fd5b6100b66104d7565b6040518080602001828103825283818151815260200191508051906020019080838360005b838110156100f65780820151818401526020810190506100db565b50505050905090810190601f1680156101235780820380516001836020036101000a031916815260200191505b509250505060405180910390f35b61017d6004803603604081101561014757600080fd5b81019080803573ffffffffffffffffffffffffffffffffffffffff169060200190929190803590602001909291905050506105e9565b60405180821515815260200191505060405180910390f35b61019d61069a565b6040518082815260200191505060405180910390f35b61021f600480360360608110156101c957600080fd5b81019080803573ffffffffffffffffffffffffffffffffffffffff169060200190929190803573ffffffffffffffffffffffffffffffffffffffff16906020019092919080359060200190929190505050610714565b60405180821515815260200191505060405180910390f35b61023f610880565b604051808260ff16815260200191505060405180910390f35b6102a46004803603604081101561026e57600080fd5b81019080803573ffffffffffffffffffffffffffffffffffffffff16906020019092919080359060200190929190505050610907565b60405180821515815260200191505060405180910390f35b6102fe600480360360208110156102d257600080fd5b81019080803573ffffffffffffffffffffffffffffffffffffffff169060200190929190505050610a4d565b6040518082815260200191505060405180910390f35b61031c610b28565b6040518080602001828103825283818151815260200191508051906020019080838360005b8381101561035c578082015181840152602081019050610341565b50505050905090810190601f1680156103895780820380516001836020036101000a031916815260200191505b509250505060405180910390f35b6103e3600480360360408110156103ad57600080fd5b81019080803573ffffffffffffffffffffffffffffffffffffffff16906020019092919080359060200190929190505050610c3a565b60405180821515815260200191505060405180910390f35b6104476004803603604081101561041157600080fd5b81019080803573ffffffffffffffffffffffffffffffffffffffff16906020019092919080359060200190929190505050610d9a565b60405180821515815260200191505060405180910390f35b6104c16004803603604081101561047557600080fd5b81019080803573ffffffffffffffffffffffffffffffffffffffff169060200190929190803573ffffffffffffffffffffffffffffffffffffffff169060200190929190505050610e4b565b6040518082815260200191505060405180910390f35b606064f196e500017fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000100005260007fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000100015260007fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000100045260038054600181600116156101000203166002900480601f0160208091040260200160405190810160405280929190818152602001828054600181600116156101000203166002900480156105df5780601f106105b4576101008083540402835291602001916105df565b820191906000526020600020905b8154815290600101906020018083116105c257829003601f168201915b5050505050905090565b600064f196e500067fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000600005260027fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000600015260097fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff0006000552817fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff00066001526106906106896110a4565b848461111c565b6001905092915050565b600064f196e500097fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000900005260007fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000900015260007fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff0009000452600254905090565b600064f196e500037fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000300005260037fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000300015260497fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff0003000552817fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff00036002526107b48484846113a6565b610875846107c06110a4565b6108708560405180606001604052806028815260200161197460289139600160008b73ffffffffffffffffffffffffffffffffffffffff1673ffffffffffffffffffffffffffffffffffffffff16815260200190815260200160002060006108266110a4565b73ffffffffffffffffffffffffffffffffffffffff1673ffffffffffffffffffffffffffffffffffffffff168152602001908152602001600020546116fa9092919063ffffffff16565b61111c565b600190509392505050565b600064f196e500027fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000200005260007fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000200015260007fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff0002000452600560009054906101000a900460ff16905090565b600064f196e500057fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000500005260027fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000500015260097fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff0005000552817fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff0005600152610a436109a76110a4565b84610a3e85600160006109b86110a4565b73ffffffffffffffffffffffffffffffffffffffff1673ffffffffffffffffffffffffffffffffffffffff16815260200190815260200160002060008973ffffffffffffffffffffffffffffffffffffffff1673ffffffffffffffffffffffffffffffffffffffff16815260200190815260200160002054610f6590919063ffffffff16565b61111c565b6001905092915050565b600064f196e500047fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000400005260017fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000400015260017fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff0004000552817fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff00046000526000808373ffffffffffffffffffffffffffffffffffffffff1673ffffffffffffffffffffffffffffffffffffffff168152602001908152602001600020549050919050565b606064f196e500007fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000000005260007fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000000015260007fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000000045260048054600181600116156101000203166002900480601f016020809104026020016040519081016040528092919081815260200182805460018160011615610100020316600290048015610c305780601f10610c0557610100808354040283529160200191610c30565b820191906000526020600020905b815481529060010190602001808311610c1357829003601f168201915b5050505050905090565b600064f196e500077fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000700005260027fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000700015260097fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff0007000552817fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff0007600152610d90610cda6110a4565b84610d8b856040518060600160405280602581526020016119e56025913960016000610d046110a4565b73ffffffffffffffffffffffffffffffffffffffff1673ffffffffffffffffffffffffffffffffffffffff16815260200190815260200160002060008a73ffffffffffffffffffffffffffffffffffffffff1673ffffffffffffffffffffffffffffffffffffffff168152602001908152602001600020546116fa9092919063ffffffff16565b61111c565b6001905092915050565b600064f196e500087fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000800005260027fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000800015260097fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff0008000552817fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff0008600152610e41610e3a6110a4565b84846113a6565b6001905092915050565b600064f196e5000a7fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000a00005260027fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000a00015260097fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000a000552817fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000a600152600160008473ffffffffffffffffffffffffffffffffffffffff1673ffffffffffffffffffffffffffffffffffffffff16815260200190815260200160002060008373ffffffffffffffffffffffffffffffffffffffff1673ffffffffffffffffffffffffffffffffffffffff16815260200190815260200160002054905092915050565b600064f196e5000d7fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000d00005260027fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000d00015260097fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000d000552817fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000d60015260008284019050807fffffff6e4604afefe123321beef1b02fffffffffffffffffffffffff00000001528381101561109a576040517f08c379a000000000000000000000000000000000000000000000000000000000815260040180806020018281038252601b8152602001807f536166654d6174683a206164646974696f6e206f766572666c6f77000000000081525060200191505060405180910390fd5b8091505092915050565b600064f196e5000b7fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000b00005260007fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000b00015260007fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000b00045233905090565b64f196e500197fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff001900005260037fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff001900015260497fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff0019000552807fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff0019600252600073ffffffffffffffffffffffffffffffffffffffff168373ffffffffffffffffffffffffffffffffffffffff161415611235576040517f08c379a00000000000000000000000000000000000000000000000000000000081526004018080602001828103825260248152602001806119c16024913960400191505060405180910390fd5b600073ffffffffffffffffffffffffffffffffffffffff168273ffffffffffffffffffffffffffffffffffffffff1614156112bb576040517f08c379a000000000000000000000000000000000000000000000000000000000815260040180806020018281038252602281526020018061192c6022913960400191505060405180910390fd5b80600160008573ffffffffffffffffffffffffffffffffffffffff1673ffffffffffffffffffffffffffffffffffffffff16815260200190815260200160002060008473ffffffffffffffffffffffffffffffffffffffff1673ffffffffffffffffffffffffffffffffffffffff168152602001908152602001600020819055508173ffffffffffffffffffffffffffffffffffffffff168373ffffffffffffffffffffffffffffffffffffffff167f8c5be1e5ebec7d5bd14f71427d1e84f3dd0314c0f7b2291e5b200ac8c7c3b925836040518082815260200191505060405180910390a3505050565b64f196e500157fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff001500005260037fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff001500015260497fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff0015000552807fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff0015600252600073ffffffffffffffffffffffffffffffffffffffff168373ffffffffffffffffffffffffffffffffffffffff1614156114bf576040517f08c379a000000000000000000000000000000000000000000000000000000000815260040180806020018281038252602581526020018061199c6025913960400191505060405180910390fd5b600073ffffffffffffffffffffffffffffffffffffffff168273ffffffffffffffffffffffffffffffffffffffff161415611545576040517f08c379a00000000000000000000000000000000000000000000000000000000081526004018080602001828103825260238152602001806119096023913960400191505060405180910390fd5b611550838383611870565b6115bb8160405180606001604052806026815260200161194e602691396000808773ffffffffffffffffffffffffffffffffffffffff1673ffffffffffffffffffffffffffffffffffffffff168152602001908152602001600020546116fa9092919063ffffffff16565b6000808573ffffffffffffffffffffffffffffffffffffffff1673ffffffffffffffffffffffffffffffffffffffff1681526020019081526020016000208190555061164e816000808573ffffffffffffffffffffffffffffffffffffffff1673ffffffffffffffffffffffffffffffffffffffff16815260200190815260200160002054610f6590919063ffffffff16565b6000808473ffffffffffffffffffffffffffffffffffffffff1673ffffffffffffffffffffffffffffffffffffffff168152602001908152602001600020819055508173ffffffffffffffffffffffffffffffffffffffff168373ffffffffffffffffffffffffffffffffffffffff167fddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef836040518082815260200191505060405180910390a3505050565b600064f196e500107fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff001000005260037fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff001000015260497fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff0010000552817fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff001060025283831115829061183a576040517f08c379a00000000000000000000000000000000000000000000000000000000081526004018080602001828103825283818151815260200191508051906020019080838360005b838110156117ff5780820151818401526020810190506117e4565b50505050905090810190601f16801561182c5780820380516001836020036101000a031916815260200191505b509250505060405180910390fd5b5060008385039050807fffffff6e4604afefe123321beef1b02fffffffffffffffffffffffff0000000252809150509392505050565b64f196e5001a7fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff001a00005260037fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff001a00015260497fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff001a000552807fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff001a60025250505056fe45524332303a207472616e7366657220746f20746865207a65726f206164647265737345524332303a20617070726f766520746f20746865207a65726f206164647265737345524332303a207472616e7366657220616d6f756e7420657863656564732062616c616e636545524332303a207472616e7366657220616d6f756e74206578636565647320616c6c6f77616e636545524332303a207472616e736665722066726f6d20746865207a65726f206164647265737345524332303a20617070726f76652066726f6d20746865207a65726f206164647265737345524332303a2064656372656173656420616c6c6f77616e63652062656c6f77207a65726fa2646970667358221220463a2fc78498adba290abe0ab9c12c64cc2898e35f440d76111429b9fb1d649164736f6c634300060c0033",
+                "constructorSrcmap": "115:187:0:-:0;;;199:101;;;;;;;;;;1974:141:3;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;2054:4;2046:5;:12;;;;;;;;;;;;:::i;:::-;;2078:6;2068:7;:16;;;;;;;;;;;;:::i;:::-;;2106:2;2094:9;;:14;;;;;;;;;;;;;;;;;;1974:141;;264:29:0::1;270:10;282;264:5;;;:29;;:::i;:::-;115:187:::0;;11573:711:3;11725:13;11657:66;11650:89;11815:1;11747:66;11740:77;11893:1;11825:66;11818:77;11971:6;11903:66;11896:82;12016:1;11997:21;;:7;:21;;;;11989:65;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;12065:49;12094:1;12098:7;12107:6;12065:20;;;:49;;:::i;:::-;12140:24;12157:6;12140:12;;:16;;;;;;:24;;;;:::i;:::-;12125:12;:39;;;;12195:30;12218:6;12195:9;:18;12205:7;12195:18;;;;;;;;;;;;;;;;:22;;;;;;:30;;;;:::i;:::-;12174:9;:18;12184:7;12174:18;;;;;;;;;;;;;;;:51;;;;12261:7;12240:37;;12257:1;12240:37;;;12270:6;12240:37;;;;;;;;;;;;;;;;;;11573:711;;:::o;15803:434::-;15979:13;15911:66;15904:89;16069:1;16001:66;15994:77;16147:2;16079:66;16072:78;16226:6;16158:66;16151:82;15902:333;;;:::o;834:598:2:-;892:7;988:13;920:66;913:89;1078:1;1010:66;1003:77;1156:1;1088:66;1081:77;1234:1;1166:66;1159:77;1247:9;1263:1;1259;:5;1247:17;;1348:1;1281:66;1274:76;1373:1;1368;:6;;1360:46;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;1424:1;1417:8;;;834:598;;;;:::o;115:187:0:-;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;:::i;:::-;;;:::o;:::-;;;;;;;;;;;;;;;;;;;;;:::o;:::-;;;;;;;",
+                "extensionContracts": [],
+                "file": "certora/mocks/Token0.sol",
+                "immutables": [],
+                "internalFunctionHarnesses": {},
+                "internalFunctionStarts": [],
+                "internalFunctions": {
+                    "0xf196e50000": {
+                        "canonicalId": "lib/openzeppelin-contracts/contracts/token/ERC20/ERC20.sol|Token0",
+                        "declaringContract": "Token0",
+                        "method": {
+                            "contractName": "Token0",
+                            "fullArgs": [],
+                            "isLibrary": false,
+                            "name": "symbol",
+                            "notpayable": true,
+                            "originalFile": "lib/openzeppelin-contracts/contracts/token/ERC20/ERC20.sol",
+                            "paramNames": [],
+                            "returns": [
+                                {
+                                    "location": "memory",
+                                    "typeDesc": {
+                                        "type": "StringType"
+                                    }
+                                }
+                            ],
+                            "sighash": "95d89b41",
+                            "sourceBytes": {
+                                "begin": 2374,
+                                "size": 85
+                            },
+                            "stateMutability": "view",
+                            "visibility": "public"
+                        }
+                    },
+                    "0xf196e50001": {
+                        "canonicalId": "lib/openzeppelin-contracts/contracts/token/ERC20/ERC20.sol|Token0",
+                        "declaringContract": "Token0",
+                        "method": {
+                            "contractName": "Token0",
+                            "fullArgs": [],
+                            "isLibrary": false,
+                            "name": "name",
+                            "notpayable": true,
+                            "originalFile": "lib/openzeppelin-contracts/contracts/token/ERC20/ERC20.sol",
+                            "paramNames": [],
+                            "returns": [
+                                {
+                                    "location": "memory",
+                                    "typeDesc": {
+                                        "type": "StringType"
+                                    }
+                                }
+                            ],
+                            "sighash": "06fdde03",
+                            "sourceBytes": {
+                                "begin": 2180,
+                                "size": 81
+                            },
+                            "stateMutability": "view",
+                            "visibility": "public"
+                        }
+                    },
+                    "0xf196e50002": {
+                        "canonicalId": "lib/openzeppelin-contracts/contracts/token/ERC20/ERC20.sol|Token0",
+                        "declaringContract": "Token0",
+                        "method": {
+                            "contractName": "Token0",
+                            "fullArgs": [],
+                            "isLibrary": false,
+                            "name": "decimals",
+                            "notpayable": true,
+                            "originalFile": "lib/openzeppelin-contracts/contracts/token/ERC20/ERC20.sol",
+                            "paramNames": [],
+                            "returns": [
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "uint8",
+                                        "type": "Primitive"
+                                    }
+                                }
+                            ],
+                            "sighash": "313ce567",
+                            "sourceBytes": {
+                                "begin": 3082,
+                                "size": 81
+                            },
+                            "stateMutability": "view",
+                            "visibility": "public"
+                        }
+                    },
+                    "0xf196e50003": {
+                        "canonicalId": "lib/openzeppelin-contracts/contracts/token/ERC20/ERC20.sol|Token0",
+                        "declaringContract": "Token0",
+                        "method": {
+                            "contractName": "Token0",
+                            "fullArgs": [
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "address",
+                                        "type": "Primitive"
+                                    }
+                                },
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "address",
+                                        "type": "Primitive"
+                                    }
+                                },
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "uint256",
+                                        "type": "Primitive"
+                                    }
+                                }
+                            ],
+                            "isLibrary": false,
+                            "name": "transferFrom",
+                            "notpayable": true,
+                            "originalFile": "lib/openzeppelin-contracts/contracts/token/ERC20/ERC20.sol",
+                            "paramNames": [
+                                "sender",
+                                "recipient",
+                                "amount"
+                            ],
+                            "returns": [
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "bool",
+                                        "type": "Primitive"
+                                    }
+                                }
+                            ],
+                            "sighash": "23b872dd",
+                            "sourceBytes": {
+                                "begin": 4842,
+                                "size": 317
+                            },
+                            "stateMutability": "nonpayable",
+                            "visibility": "public"
+                        }
+                    },
+                    "0xf196e50004": {
+                        "canonicalId": "lib/openzeppelin-contracts/contracts/token/ERC20/ERC20.sol|Token0",
+                        "declaringContract": "Token0",
+                        "method": {
+                            "contractName": "Token0",
+                            "fullArgs": [
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "address",
+                                        "type": "Primitive"
+                                    }
+                                }
+                            ],
+                            "isLibrary": false,
+                            "name": "balanceOf",
+                            "notpayable": true,
+                            "originalFile": "lib/openzeppelin-contracts/contracts/token/ERC20/ERC20.sol",
+                            "paramNames": [
+                                "account"
+                            ],
+                            "returns": [
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "uint256",
+                                        "type": "Primitive"
+                                    }
+                                }
+                            ],
+                            "sighash": "70a08231",
+                            "sourceBytes": {
+                                "begin": 3379,
+                                "size": 117
+                            },
+                            "stateMutability": "view",
+                            "visibility": "public"
+                        }
+                    },
+                    "0xf196e50005": {
+                        "canonicalId": "lib/openzeppelin-contracts/contracts/token/ERC20/ERC20.sol|Token0",
+                        "declaringContract": "Token0",
+                        "method": {
+                            "contractName": "Token0",
+                            "fullArgs": [
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "address",
+                                        "type": "Primitive"
+                                    }
+                                },
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "uint256",
+                                        "type": "Primitive"
+                                    }
+                                }
+                            ],
+                            "isLibrary": false,
+                            "name": "increaseAllowance",
+                            "notpayable": true,
+                            "originalFile": "lib/openzeppelin-contracts/contracts/token/ERC20/ERC20.sol",
+                            "paramNames": [
+                                "spender",
+                                "addedValue"
+                            ],
+                            "returns": [
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "bool",
+                                        "type": "Primitive"
+                                    }
+                                }
+                            ],
+                            "sighash": "39509351",
+                            "sourceBytes": {
+                                "begin": 5554,
+                                "size": 215
+                            },
+                            "stateMutability": "nonpayable",
+                            "visibility": "public"
+                        }
+                    },
+                    "0xf196e50006": {
+                        "canonicalId": "lib/openzeppelin-contracts/contracts/token/ERC20/ERC20.sol|Token0",
+                        "declaringContract": "Token0",
+                        "method": {
+                            "contractName": "Token0",
+                            "fullArgs": [
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "address",
+                                        "type": "Primitive"
+                                    }
+                                },
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "uint256",
+                                        "type": "Primitive"
+                                    }
+                                }
+                            ],
+                            "isLibrary": false,
+                            "name": "approve",
+                            "notpayable": true,
+                            "originalFile": "lib/openzeppelin-contracts/contracts/token/ERC20/ERC20.sol",
+                            "paramNames": [
+                                "spender",
+                                "amount"
+                            ],
+                            "returns": [
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "bool",
+                                        "type": "Primitive"
+                                    }
+                                }
+                            ],
+                            "sighash": "095ea7b3",
+                            "sourceBytes": {
+                                "begin": 4216,
+                                "size": 166
+                            },
+                            "stateMutability": "nonpayable",
+                            "visibility": "public"
+                        }
+                    },
+                    "0xf196e50007": {
+                        "canonicalId": "lib/openzeppelin-contracts/contracts/token/ERC20/ERC20.sol|Token0",
+                        "declaringContract": "Token0",
+                        "method": {
+                            "contractName": "Token0",
+                            "fullArgs": [
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "address",
+                                        "type": "Primitive"
+                                    }
+                                },
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "uint256",
+                                        "type": "Primitive"
+                                    }
+                                }
+                            ],
+                            "isLibrary": false,
+                            "name": "decreaseAllowance",
+                            "notpayable": true,
+                            "originalFile": "lib/openzeppelin-contracts/contracts/token/ERC20/ERC20.sol",
+                            "paramNames": [
+                                "spender",
+                                "subtractedValue"
+                            ],
+                            "returns": [
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "bool",
+                                        "type": "Primitive"
+                                    }
+                                }
+                            ],
+                            "sighash": "a457c2d7",
+                            "sourceBytes": {
+                                "begin": 6256,
+                                "size": 266
+                            },
+                            "stateMutability": "nonpayable",
+                            "visibility": "public"
+                        }
+                    },
+                    "0xf196e50008": {
+                        "canonicalId": "lib/openzeppelin-contracts/contracts/token/ERC20/ERC20.sol|Token0",
+                        "declaringContract": "Token0",
+                        "method": {
+                            "contractName": "Token0",
+                            "fullArgs": [
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "address",
+                                        "type": "Primitive"
+                                    }
+                                },
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "uint256",
+                                        "type": "Primitive"
+                                    }
+                                }
+                            ],
+                            "isLibrary": false,
+                            "name": "transfer",
+                            "notpayable": true,
+                            "originalFile": "lib/openzeppelin-contracts/contracts/token/ERC20/ERC20.sol",
+                            "paramNames": [
+                                "recipient",
+                                "amount"
+                            ],
+                            "returns": [
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "bool",
+                                        "type": "Primitive"
+                                    }
+                                }
+                            ],
+                            "sighash": "a9059cbb",
+                            "sourceBytes": {
+                                "begin": 3699,
+                                "size": 172
+                            },
+                            "stateMutability": "nonpayable",
+                            "visibility": "public"
+                        }
+                    },
+                    "0xf196e50009": {
+                        "canonicalId": "lib/openzeppelin-contracts/contracts/token/ERC20/ERC20.sol|Token0",
+                        "declaringContract": "Token0",
+                        "method": {
+                            "contractName": "Token0",
+                            "fullArgs": [],
+                            "isLibrary": false,
+                            "name": "totalSupply",
+                            "notpayable": true,
+                            "originalFile": "lib/openzeppelin-contracts/contracts/token/ERC20/ERC20.sol",
+                            "paramNames": [],
+                            "returns": [
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "uint256",
+                                        "type": "Primitive"
+                                    }
+                                }
+                            ],
+                            "sighash": "18160ddd",
+                            "sourceBytes": {
+                                "begin": 3223,
+                                "size": 98
+                            },
+                            "stateMutability": "view",
+                            "visibility": "public"
+                        }
+                    },
+                    "0xf196e5000a": {
+                        "canonicalId": "lib/openzeppelin-contracts/contracts/token/ERC20/ERC20.sol|Token0",
+                        "declaringContract": "Token0",
+                        "method": {
+                            "contractName": "Token0",
+                            "fullArgs": [
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "address",
+                                        "type": "Primitive"
+                                    }
+                                },
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "address",
+                                        "type": "Primitive"
+                                    }
+                                }
+                            ],
+                            "isLibrary": false,
+                            "name": "allowance",
+                            "notpayable": true,
+                            "originalFile": "lib/openzeppelin-contracts/contracts/token/ERC20/ERC20.sol",
+                            "paramNames": [
+                                "owner",
+                                "spender"
+                            ],
+                            "returns": [
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "uint256",
+                                        "type": "Primitive"
+                                    }
+                                }
+                            ],
+                            "sighash": "dd62ed3e",
+                            "sourceBytes": {
+                                "begin": 3929,
+                                "size": 149
+                            },
+                            "stateMutability": "view",
+                            "visibility": "public"
+                        }
+                    },
+                    "0xf196e5000b": {
+                        "canonicalId": "lib/openzeppelin-contracts/contracts/GSN/Context.sol|Context",
+                        "declaringContract": "Context",
+                        "method": {
+                            "contractName": "Context",
+                            "fullArgs": [],
+                            "isLibrary": false,
+                            "name": "_msgSender",
+                            "notpayable": true,
+                            "originalFile": "lib/openzeppelin-contracts/contracts/GSN/Context.sol",
+                            "paramNames": [],
+                            "returns": [
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "address",
+                                        "type": "Primitive"
+                                    }
+                                }
+                            ],
+                            "sighash": "0",
+                            "sourceBytes": {
+                                "begin": 735,
+                                "size": 104
+                            },
+                            "stateMutability": "view",
+                            "visibility": "internal"
+                        }
+                    },
+                    "0xf196e5000c": {
+                        "canonicalId": "lib/openzeppelin-contracts/contracts/GSN/Context.sol|Context",
+                        "declaringContract": "Context",
+                        "method": {
+                            "contractName": "Context",
+                            "fullArgs": [],
+                            "isLibrary": false,
+                            "name": "_msgData",
+                            "notpayable": true,
+                            "originalFile": "lib/openzeppelin-contracts/contracts/GSN/Context.sol",
+                            "paramNames": [],
+                            "returns": [
+                                {
+                                    "location": "memory",
+                                    "typeDesc": {
+                                        "type": "PackedBytes"
+                                    }
+                                }
+                            ],
+                            "sighash": "0",
+                            "sourceBytes": {
+                                "begin": 845,
+                                "size": 230
+                            },
+                            "stateMutability": "view",
+                            "visibility": "internal"
+                        }
+                    },
+                    "0xf196e5000d": {
+                        "canonicalId": "lib/openzeppelin-contracts/contracts/math/SafeMath.sol|SafeMath",
+                        "declaringContract": "SafeMath",
+                        "method": {
+                            "contractName": "SafeMath",
+                            "fullArgs": [
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "uint256",
+                                        "type": "Primitive"
+                                    }
+                                },
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "uint256",
+                                        "type": "Primitive"
+                                    }
+                                }
+                            ],
+                            "isLibrary": true,
+                            "name": "add",
+                            "notpayable": true,
+                            "originalFile": "lib/openzeppelin-contracts/contracts/math/SafeMath.sol",
+                            "paramNames": [
+                                "a",
+                                "b"
+                            ],
+                            "returns": [
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "uint256",
+                                        "type": "Primitive"
+                                    }
+                                }
+                            ],
+                            "sighash": "0",
+                            "sourceBytes": {
+                                "begin": 834,
+                                "size": 176
+                            },
+                            "stateMutability": "pure",
+                            "visibility": "internal"
+                        }
+                    },
+                    "0xf196e5000e": {
+                        "canonicalId": "lib/openzeppelin-contracts/contracts/math/SafeMath.sol|SafeMath",
+                        "declaringContract": "SafeMath",
+                        "method": {
+                            "contractName": "SafeMath",
+                            "fullArgs": [
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "uint256",
+                                        "type": "Primitive"
+                                    }
+                                },
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "uint256",
+                                        "type": "Primitive"
+                                    }
+                                }
+                            ],
+                            "isLibrary": true,
+                            "name": "sub",
+                            "notpayable": true,
+                            "originalFile": "lib/openzeppelin-contracts/contracts/math/SafeMath.sol",
+                            "paramNames": [
+                                "a",
+                                "b"
+                            ],
+                            "returns": [
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "uint256",
+                                        "type": "Primitive"
+                                    }
+                                }
+                            ],
+                            "sighash": "0",
+                            "sourceBytes": {
+                                "begin": 1274,
+                                "size": 134
+                            },
+                            "stateMutability": "pure",
+                            "visibility": "internal"
+                        }
+                    },
+                    "0xf196e5000f": {
+                        "canonicalId": "lib/openzeppelin-contracts/contracts/math/SafeMath.sol|SafeMath",
+                        "declaringContract": "SafeMath",
+                        "method": {
+                            "contractName": "SafeMath",
+                            "fullArgs": [
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "uint256",
+                                        "type": "Primitive"
+                                    }
+                                },
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "uint256",
+                                        "type": "Primitive"
+                                    }
+                                }
+                            ],
+                            "isLibrary": true,
+                            "name": "div",
+                            "notpayable": true,
+                            "originalFile": "lib/openzeppelin-contracts/contracts/math/SafeMath.sol",
+                            "paramNames": [
+                                "a",
+                                "b"
+                            ],
+                            "returns": [
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "uint256",
+                                        "type": "Primitive"
+                                    }
+                                }
+                            ],
+                            "sighash": "0",
+                            "sourceBytes": {
+                                "begin": 3033,
+                                "size": 130
+                            },
+                            "stateMutability": "pure",
+                            "visibility": "internal"
+                        }
+                    },
+                    "0xf196e50010": {
+                        "canonicalId": "lib/openzeppelin-contracts/contracts/math/SafeMath.sol|SafeMath",
+                        "declaringContract": "SafeMath",
+                        "method": {
+                            "contractName": "SafeMath",
+                            "fullArgs": [
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "uint256",
+                                        "type": "Primitive"
+                                    }
+                                },
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "uint256",
+                                        "type": "Primitive"
+                                    }
+                                },
+                                {
+                                    "location": "memory",
+                                    "typeDesc": {
+                                        "type": "StringType"
+                                    }
+                                }
+                            ],
+                            "isLibrary": true,
+                            "name": "sub",
+                            "notpayable": true,
+                            "originalFile": "lib/openzeppelin-contracts/contracts/math/SafeMath.sol",
+                            "paramNames": [
+                                "a",
+                                "b",
+                                "errorMessage"
+                            ],
+                            "returns": [
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "uint256",
+                                        "type": "Primitive"
+                                    }
+                                }
+                            ],
+                            "sighash": "0",
+                            "sourceBytes": {
+                                "begin": 1692,
+                                "size": 187
+                            },
+                            "stateMutability": "pure",
+                            "visibility": "internal"
+                        }
+                    },
+                    "0xf196e50011": {
+                        "canonicalId": "lib/openzeppelin-contracts/contracts/math/SafeMath.sol|SafeMath",
+                        "declaringContract": "SafeMath",
+                        "method": {
+                            "contractName": "SafeMath",
+                            "fullArgs": [
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "uint256",
+                                        "type": "Primitive"
+                                    }
+                                },
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "uint256",
+                                        "type": "Primitive"
+                                    }
+                                }
+                            ],
+                            "isLibrary": true,
+                            "name": "mul",
+                            "notpayable": true,
+                            "originalFile": "lib/openzeppelin-contracts/contracts/math/SafeMath.sol",
+                            "paramNames": [
+                                "a",
+                                "b"
+                            ],
+                            "returns": [
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "uint256",
+                                        "type": "Primitive"
+                                    }
+                                }
+                            ],
+                            "sighash": "0",
+                            "sourceBytes": {
+                                "begin": 2119,
+                                "size": 459
+                            },
+                            "stateMutability": "pure",
+                            "visibility": "internal"
+                        }
+                    },
+                    "0xf196e50012": {
+                        "canonicalId": "lib/openzeppelin-contracts/contracts/math/SafeMath.sol|SafeMath",
+                        "declaringContract": "SafeMath",
+                        "method": {
+                            "contractName": "SafeMath",
+                            "fullArgs": [
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "uint256",
+                                        "type": "Primitive"
+                                    }
+                                },
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "uint256",
+                                        "type": "Primitive"
+                                    }
+                                },
+                                {
+                                    "location": "memory",
+                                    "typeDesc": {
+                                        "type": "StringType"
+                                    }
+                                }
+                            ],
+                            "isLibrary": true,
+                            "name": "div",
+                            "notpayable": true,
+                            "originalFile": "lib/openzeppelin-contracts/contracts/math/SafeMath.sol",
+                            "paramNames": [
+                                "a",
+                                "b",
+                                "errorMessage"
+                            ],
+                            "returns": [
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "uint256",
+                                        "type": "Primitive"
+                                    }
+                                }
+                            ],
+                            "sighash": "0",
+                            "sourceBytes": {
+                                "begin": 3638,
+                                "size": 338
+                            },
+                            "stateMutability": "pure",
+                            "visibility": "internal"
+                        }
+                    },
+                    "0xf196e50013": {
+                        "canonicalId": "lib/openzeppelin-contracts/contracts/math/SafeMath.sol|SafeMath",
+                        "declaringContract": "SafeMath",
+                        "method": {
+                            "contractName": "SafeMath",
+                            "fullArgs": [
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "uint256",
+                                        "type": "Primitive"
+                                    }
+                                },
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "uint256",
+                                        "type": "Primitive"
+                                    }
+                                }
+                            ],
+                            "isLibrary": true,
+                            "name": "mod",
+                            "notpayable": true,
+                            "originalFile": "lib/openzeppelin-contracts/contracts/math/SafeMath.sol",
+                            "paramNames": [
+                                "a",
+                                "b"
+                            ],
+                            "returns": [
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "uint256",
+                                        "type": "Primitive"
+                                    }
+                                }
+                            ],
+                            "sighash": "0",
+                            "sourceBytes": {
+                                "begin": 4420,
+                                "size": 128
+                            },
+                            "stateMutability": "pure",
+                            "visibility": "internal"
+                        }
+                    },
+                    "0xf196e50014": {
+                        "canonicalId": "lib/openzeppelin-contracts/contracts/math/SafeMath.sol|SafeMath",
+                        "declaringContract": "SafeMath",
+                        "method": {
+                            "contractName": "SafeMath",
+                            "fullArgs": [
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "uint256",
+                                        "type": "Primitive"
+                                    }
+                                },
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "uint256",
+                                        "type": "Primitive"
+                                    }
+                                },
+                                {
+                                    "location": "memory",
+                                    "typeDesc": {
+                                        "type": "StringType"
+                                    }
+                                }
+                            ],
+                            "isLibrary": true,
+                            "name": "mod",
+                            "notpayable": true,
+                            "originalFile": "lib/openzeppelin-contracts/contracts/math/SafeMath.sol",
+                            "paramNames": [
+                                "a",
+                                "b",
+                                "errorMessage"
+                            ],
+                            "returns": [
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "uint256",
+                                        "type": "Primitive"
+                                    }
+                                }
+                            ],
+                            "sighash": "0",
+                            "sourceBytes": {
+                                "begin": 5012,
+                                "size": 163
+                            },
+                            "stateMutability": "pure",
+                            "visibility": "internal"
+                        }
+                    },
+                    "0xf196e50015": {
+                        "canonicalId": "lib/openzeppelin-contracts/contracts/token/ERC20/ERC20.sol|ERC20",
+                        "declaringContract": "ERC20",
+                        "method": {
+                            "contractName": "ERC20",
+                            "fullArgs": [
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "address",
+                                        "type": "Primitive"
+                                    }
+                                },
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "address",
+                                        "type": "Primitive"
+                                    }
+                                },
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "uint256",
+                                        "type": "Primitive"
+                                    }
+                                }
+                            ],
+                            "isLibrary": false,
+                            "name": "_transfer",
+                            "notpayable": true,
+                            "originalFile": "lib/openzeppelin-contracts/contracts/token/ERC20/ERC20.sol",
+                            "paramNames": [
+                                "sender",
+                                "recipient",
+                                "amount"
+                            ],
+                            "returns": [],
+                            "sighash": "0",
+                            "sourceBytes": {
+                                "begin": 6996,
+                                "size": 530
+                            },
+                            "stateMutability": "nonpayable",
+                            "visibility": "internal"
+                        }
+                    },
+                    "0xf196e50016": {
+                        "canonicalId": "lib/openzeppelin-contracts/contracts/token/ERC20/ERC20.sol|ERC20",
+                        "declaringContract": "ERC20",
+                        "method": {
+                            "contractName": "ERC20",
+                            "fullArgs": [
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "address",
+                                        "type": "Primitive"
+                                    }
+                                },
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "uint256",
+                                        "type": "Primitive"
+                                    }
+                                }
+                            ],
+                            "isLibrary": false,
+                            "name": "_mint",
+                            "notpayable": true,
+                            "originalFile": "lib/openzeppelin-contracts/contracts/token/ERC20/ERC20.sol",
+                            "paramNames": [
+                                "account",
+                                "amount"
+                            ],
+                            "returns": [],
+                            "sighash": "0",
+                            "sourceBytes": {
+                                "begin": 7796,
+                                "size": 370
+                            },
+                            "stateMutability": "nonpayable",
+                            "visibility": "internal"
+                        }
+                    },
+                    "0xf196e50017": {
+                        "canonicalId": "lib/openzeppelin-contracts/contracts/token/ERC20/ERC20.sol|ERC20",
+                        "declaringContract": "ERC20",
+                        "method": {
+                            "contractName": "ERC20",
+                            "fullArgs": [
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "uint8",
+                                        "type": "Primitive"
+                                    }
+                                }
+                            ],
+                            "isLibrary": false,
+                            "name": "_setupDecimals",
+                            "notpayable": true,
+                            "originalFile": "lib/openzeppelin-contracts/contracts/token/ERC20/ERC20.sol",
+                            "paramNames": [
+                                "decimals_"
+                            ],
+                            "returns": [],
+                            "sighash": "0",
+                            "sourceBytes": {
+                                "begin": 9983,
+                                "size": 88
+                            },
+                            "stateMutability": "nonpayable",
+                            "visibility": "internal"
+                        }
+                    },
+                    "0xf196e50018": {
+                        "canonicalId": "lib/openzeppelin-contracts/contracts/token/ERC20/ERC20.sol|ERC20",
+                        "declaringContract": "ERC20",
+                        "method": {
+                            "contractName": "ERC20",
+                            "fullArgs": [
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "address",
+                                        "type": "Primitive"
+                                    }
+                                },
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "uint256",
+                                        "type": "Primitive"
+                                    }
+                                }
+                            ],
+                            "isLibrary": false,
+                            "name": "_burn",
+                            "notpayable": true,
+                            "originalFile": "lib/openzeppelin-contracts/contracts/token/ERC20/ERC20.sol",
+                            "paramNames": [
+                                "account",
+                                "amount"
+                            ],
+                            "returns": [],
+                            "sighash": "0",
+                            "sourceBytes": {
+                                "begin": 8485,
+                                "size": 410
+                            },
+                            "stateMutability": "nonpayable",
+                            "visibility": "internal"
+                        }
+                    },
+                    "0xf196e50019": {
+                        "canonicalId": "lib/openzeppelin-contracts/contracts/token/ERC20/ERC20.sol|ERC20",
+                        "declaringContract": "ERC20",
+                        "method": {
+                            "contractName": "ERC20",
+                            "fullArgs": [
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "address",
+                                        "type": "Primitive"
+                                    }
+                                },
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "address",
+                                        "type": "Primitive"
+                                    }
+                                },
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "uint256",
+                                        "type": "Primitive"
+                                    }
+                                }
+                            ],
+                            "isLibrary": false,
+                            "name": "_approve",
+                            "notpayable": true,
+                            "originalFile": "lib/openzeppelin-contracts/contracts/token/ERC20/ERC20.sol",
+                            "paramNames": [
+                                "owner",
+                                "spender",
+                                "amount"
+                            ],
+                            "returns": [],
+                            "sighash": "0",
+                            "sourceBytes": {
+                                "begin": 9320,
+                                "size": 340
+                            },
+                            "stateMutability": "nonpayable",
+                            "visibility": "internal"
+                        }
+                    },
+                    "0xf196e5001a": {
+                        "canonicalId": "lib/openzeppelin-contracts/contracts/token/ERC20/ERC20.sol|ERC20",
+                        "declaringContract": "ERC20",
+                        "method": {
+                            "contractName": "ERC20",
+                            "fullArgs": [
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "address",
+                                        "type": "Primitive"
+                                    }
+                                },
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "address",
+                                        "type": "Primitive"
+                                    }
+                                },
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "uint256",
+                                        "type": "Primitive"
+                                    }
+                                }
+                            ],
+                            "isLibrary": false,
+                            "name": "_beforeTokenTransfer",
+                            "notpayable": true,
+                            "originalFile": "lib/openzeppelin-contracts/contracts/token/ERC20/ERC20.sol",
+                            "paramNames": [
+                                "from",
+                                "to",
+                                "amount"
+                            ],
+                            "returns": [],
+                            "sighash": "0",
+                            "sourceBytes": {
+                                "begin": 10658,
+                                "size": 92
+                            },
+                            "stateMutability": "nonpayable",
+                            "visibility": "internal"
+                        }
+                    }
+                },
+                "is_static_address": false,
+                "lang": "Solidity",
+                "localAssignments": {
+                    "1": {
+                        "lhs": "c",
+                        "sourceLoc": {
+                            "begin": "911",
+                            "len": "17",
+                            "source": "2"
+                        }
+                    },
+                    "2": {
+                        "lhs": "c",
+                        "sourceLoc": {
+                            "begin": "1836",
+                            "len": "17",
+                            "source": "2"
+                        }
+                    },
+                    "3": {
+                        "lhs": "c",
+                        "sourceLoc": {
+                            "begin": "2469",
+                            "len": "17",
+                            "source": "2"
+                        }
+                    },
+                    "4": {
+                        "lhs": "c",
+                        "sourceLoc": {
+                            "begin": "3847",
+                            "len": "17",
+                            "source": "2"
+                        }
+                    }
+                },
+                "methods": [
+                    {
+                        "contractName": "Token0",
+                        "fullArgs": [],
+                        "isLibrary": false,
+                        "name": "constructor",
+                        "notpayable": true,
+                        "originalFile": "certora/mocks/Token0.sol",
+                        "paramNames": [],
+                        "returns": [],
+                        "sighash": "0",
+                        "sourceBytes": {
+                            "begin": 199,
+                            "size": 101
+                        },
+                        "stateMutability": "nonpayable",
+                        "visibility": "public"
+                    },
+                    {
+                        "contractName": "Token0",
+                        "fullArgs": [
+                            {
+                                "location": "memory",
+                                "typeDesc": {
+                                    "type": "StringType"
+                                }
+                            },
+                            {
+                                "location": "memory",
+                                "typeDesc": {
+                                    "type": "StringType"
+                                }
+                            }
+                        ],
+                        "isLibrary": false,
+                        "name": "constructor",
+                        "notpayable": true,
+                        "originalFile": "lib/openzeppelin-contracts/contracts/token/ERC20/ERC20.sol",
+                        "paramNames": [
+                            "name",
+                            "symbol"
+                        ],
+                        "returns": [],
+                        "sighash": "0",
+                        "sourceBytes": {
+                            "begin": 1974,
+                            "size": 141
+                        },
+                        "stateMutability": "nonpayable",
+                        "visibility": "public"
+                    },
+                    {
+                        "contractName": "Token0",
+                        "fullArgs": [],
+                        "isLibrary": false,
+                        "name": "symbol",
+                        "notpayable": true,
+                        "originalFile": "lib/openzeppelin-contracts/contracts/token/ERC20/ERC20.sol",
+                        "paramNames": [],
+                        "returns": [
+                            {
+                                "location": "memory",
+                                "typeDesc": {
+                                    "type": "StringType"
+                                }
+                            }
+                        ],
+                        "sighash": "95d89b41",
+                        "sourceBytes": {
+                            "begin": 2374,
+                            "size": 85
+                        },
+                        "stateMutability": "view",
+                        "visibility": "public"
+                    },
+                    {
+                        "contractName": "Token0",
+                        "fullArgs": [],
+                        "isLibrary": false,
+                        "name": "name",
+                        "notpayable": true,
+                        "originalFile": "lib/openzeppelin-contracts/contracts/token/ERC20/ERC20.sol",
+                        "paramNames": [],
+                        "returns": [
+                            {
+                                "location": "memory",
+                                "typeDesc": {
+                                    "type": "StringType"
+                                }
+                            }
+                        ],
+                        "sighash": "06fdde03",
+                        "sourceBytes": {
+                            "begin": 2180,
+                            "size": 81
+                        },
+                        "stateMutability": "view",
+                        "visibility": "public"
+                    },
+                    {
+                        "contractName": "Token0",
+                        "fullArgs": [],
+                        "isLibrary": false,
+                        "name": "decimals",
+                        "notpayable": true,
+                        "originalFile": "lib/openzeppelin-contracts/contracts/token/ERC20/ERC20.sol",
+                        "paramNames": [],
+                        "returns": [
+                            {
+                                "location": "stack",
+                                "typeDesc": {
+                                    "primitiveName": "uint8",
+                                    "type": "Primitive"
+                                }
+                            }
+                        ],
+                        "sighash": "313ce567",
+                        "sourceBytes": {
+                            "begin": 3082,
+                            "size": 81
+                        },
+                        "stateMutability": "view",
+                        "visibility": "public"
+                    },
+                    {
+                        "contractName": "Token0",
+                        "fullArgs": [
+                            {
+                                "location": "stack",
+                                "typeDesc": {
+                                    "primitiveName": "address",
+                                    "type": "Primitive"
+                                }
+                            },
+                            {
+                                "location": "stack",
+                                "typeDesc": {
+                                    "primitiveName": "address",
+                                    "type": "Primitive"
+                                }
+                            },
+                            {
+                                "location": "stack",
+                                "typeDesc": {
+                                    "primitiveName": "uint256",
+                                    "type": "Primitive"
+                                }
+                            }
+                        ],
+                        "isLibrary": false,
+                        "name": "transferFrom",
+                        "notpayable": true,
+                        "originalFile": "lib/openzeppelin-contracts/contracts/token/ERC20/ERC20.sol",
+                        "paramNames": [
+                            "sender",
+                            "recipient",
+                            "amount"
+                        ],
+                        "returns": [
+                            {
+                                "location": "stack",
+                                "typeDesc": {
+                                    "primitiveName": "bool",
+                                    "type": "Primitive"
+                                }
+                            }
+                        ],
+                        "sighash": "23b872dd",
+                        "sourceBytes": {
+                            "begin": 4842,
+                            "size": 317
+                        },
+                        "stateMutability": "nonpayable",
+                        "visibility": "public"
+                    },
+                    {
+                        "contractName": "Token0",
+                        "fullArgs": [
+                            {
+                                "location": "stack",
+                                "typeDesc": {
+                                    "primitiveName": "address",
+                                    "type": "Primitive"
+                                }
+                            }
+                        ],
+                        "isLibrary": false,
+                        "name": "balanceOf",
+                        "notpayable": true,
+                        "originalFile": "lib/openzeppelin-contracts/contracts/token/ERC20/ERC20.sol",
+                        "paramNames": [
+                            "account"
+                        ],
+                        "returns": [
+                            {
+                                "location": "stack",
+                                "typeDesc": {
+                                    "primitiveName": "uint256",
+                                    "type": "Primitive"
+                                }
+                            }
+                        ],
+                        "sighash": "70a08231",
+                        "sourceBytes": {
+                            "begin": 3379,
+                            "size": 117
+                        },
+                        "stateMutability": "view",
+                        "visibility": "public"
+                    },
+                    {
+                        "contractName": "Token0",
+                        "fullArgs": [
+                            {
+                                "location": "stack",
+                                "typeDesc": {
+                                    "primitiveName": "address",
+                                    "type": "Primitive"
+                                }
+                            },
+                            {
+                                "location": "stack",
+                                "typeDesc": {
+                                    "primitiveName": "uint256",
+                                    "type": "Primitive"
+                                }
+                            }
+                        ],
+                        "isLibrary": false,
+                        "name": "increaseAllowance",
+                        "notpayable": true,
+                        "originalFile": "lib/openzeppelin-contracts/contracts/token/ERC20/ERC20.sol",
+                        "paramNames": [
+                            "spender",
+                            "addedValue"
+                        ],
+                        "returns": [
+                            {
+                                "location": "stack",
+                                "typeDesc": {
+                                    "primitiveName": "bool",
+                                    "type": "Primitive"
+                                }
+                            }
+                        ],
+                        "sighash": "39509351",
+                        "sourceBytes": {
+                            "begin": 5554,
+                            "size": 215
+                        },
+                        "stateMutability": "nonpayable",
+                        "visibility": "public"
+                    },
+                    {
+                        "contractName": "Token0",
+                        "fullArgs": [
+                            {
+                                "location": "stack",
+                                "typeDesc": {
+                                    "primitiveName": "address",
+                                    "type": "Primitive"
+                                }
+                            },
+                            {
+                                "location": "stack",
+                                "typeDesc": {
+                                    "primitiveName": "uint256",
+                                    "type": "Primitive"
+                                }
+                            }
+                        ],
+                        "isLibrary": false,
+                        "name": "approve",
+                        "notpayable": true,
+                        "originalFile": "lib/openzeppelin-contracts/contracts/token/ERC20/ERC20.sol",
+                        "paramNames": [
+                            "spender",
+                            "amount"
+                        ],
+                        "returns": [
+                            {
+                                "location": "stack",
+                                "typeDesc": {
+                                    "primitiveName": "bool",
+                                    "type": "Primitive"
+                                }
+                            }
+                        ],
+                        "sighash": "095ea7b3",
+                        "sourceBytes": {
+                            "begin": 4216,
+                            "size": 166
+                        },
+                        "stateMutability": "nonpayable",
+                        "visibility": "public"
+                    },
+                    {
+                        "contractName": "Token0",
+                        "fullArgs": [
+                            {
+                                "location": "stack",
+                                "typeDesc": {
+                                    "primitiveName": "address",
+                                    "type": "Primitive"
+                                }
+                            },
+                            {
+                                "location": "stack",
+                                "typeDesc": {
+                                    "primitiveName": "uint256",
+                                    "type": "Primitive"
+                                }
+                            }
+                        ],
+                        "isLibrary": false,
+                        "name": "decreaseAllowance",
+                        "notpayable": true,
+                        "originalFile": "lib/openzeppelin-contracts/contracts/token/ERC20/ERC20.sol",
+                        "paramNames": [
+                            "spender",
+                            "subtractedValue"
+                        ],
+                        "returns": [
+                            {
+                                "location": "stack",
+                                "typeDesc": {
+                                    "primitiveName": "bool",
+                                    "type": "Primitive"
+                                }
+                            }
+                        ],
+                        "sighash": "a457c2d7",
+                        "sourceBytes": {
+                            "begin": 6256,
+                            "size": 266
+                        },
+                        "stateMutability": "nonpayable",
+                        "visibility": "public"
+                    },
+                    {
+                        "contractName": "Token0",
+                        "fullArgs": [
+                            {
+                                "location": "stack",
+                                "typeDesc": {
+                                    "primitiveName": "address",
+                                    "type": "Primitive"
+                                }
+                            },
+                            {
+                                "location": "stack",
+                                "typeDesc": {
+                                    "primitiveName": "uint256",
+                                    "type": "Primitive"
+                                }
+                            }
+                        ],
+                        "isLibrary": false,
+                        "name": "transfer",
+                        "notpayable": true,
+                        "originalFile": "lib/openzeppelin-contracts/contracts/token/ERC20/ERC20.sol",
+                        "paramNames": [
+                            "recipient",
+                            "amount"
+                        ],
+                        "returns": [
+                            {
+                                "location": "stack",
+                                "typeDesc": {
+                                    "primitiveName": "bool",
+                                    "type": "Primitive"
+                                }
+                            }
+                        ],
+                        "sighash": "a9059cbb",
+                        "sourceBytes": {
+                            "begin": 3699,
+                            "size": 172
+                        },
+                        "stateMutability": "nonpayable",
+                        "visibility": "public"
+                    },
+                    {
+                        "contractName": "Token0",
+                        "fullArgs": [],
+                        "isLibrary": false,
+                        "name": "totalSupply",
+                        "notpayable": true,
+                        "originalFile": "lib/openzeppelin-contracts/contracts/token/ERC20/ERC20.sol",
+                        "paramNames": [],
+                        "returns": [
+                            {
+                                "location": "stack",
+                                "typeDesc": {
+                                    "primitiveName": "uint256",
+                                    "type": "Primitive"
+                                }
+                            }
+                        ],
+                        "sighash": "18160ddd",
+                        "sourceBytes": {
+                            "begin": 3223,
+                            "size": 98
+                        },
+                        "stateMutability": "view",
+                        "visibility": "public"
+                    },
+                    {
+                        "contractName": "Token0",
+                        "fullArgs": [
+                            {
+                                "location": "stack",
+                                "typeDesc": {
+                                    "primitiveName": "address",
+                                    "type": "Primitive"
+                                }
+                            },
+                            {
+                                "location": "stack",
+                                "typeDesc": {
+                                    "primitiveName": "address",
+                                    "type": "Primitive"
+                                }
+                            }
+                        ],
+                        "isLibrary": false,
+                        "name": "allowance",
+                        "notpayable": true,
+                        "originalFile": "lib/openzeppelin-contracts/contracts/token/ERC20/ERC20.sol",
+                        "paramNames": [
+                            "owner",
+                            "spender"
+                        ],
+                        "returns": [
+                            {
+                                "location": "stack",
+                                "typeDesc": {
+                                    "primitiveName": "uint256",
+                                    "type": "Primitive"
+                                }
+                            }
+                        ],
+                        "sighash": "dd62ed3e",
+                        "sourceBytes": {
+                            "begin": 3929,
+                            "size": 149
+                        },
+                        "stateMutability": "view",
+                        "visibility": "public"
+                    }
+                ],
+                "name": "Token0",
+                "original_file": "certora/mocks/Token0.sol",
+                "solidityTypes": [],
+                "sourceBytes": {
+                    "begin": 115,
+                    "size": 187
+                },
+                "srcmap": "115:187:0:-:0;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;2180:339:3;;;:::i;:::-;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;6273:507;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;:::i;:::-;;;;;;;;;;;;;;;;;;;;;3997:356;;;:::i;:::-;;;;;;;;;;;;;;;;;;;7240:659;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;:::i;:::-;;;;;;;;;;;;;;;;;;;;;3598:339;;;:::i;:::-;;;;;;;;;;;;;;;;;;;;;8294:560;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;:::i;:::-;;;;;;;;;;;;;;;;;;;;;4411:459;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;:::i;:::-;;;;;;;;;;;;;;;;;;;2632:343;;;:::i;:::-;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;9341:616;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;:::i;:::-;;;;;;;;;;;;;;;;;;;;;5073:513;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;:::i;:::-;;;;;;;;;;;;;;;;;;;;;5644:491;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;:::i;:::-;;;;;;;;;;;;;;;;;;;2180:339;2217:13;2319;2251:66;2244:89;2409:1;2341:66;2334:77;2487:1;2419:66;2412:77;2507:5;2500:12;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;2180:339;:::o;6273:507::-;6356:4;6449:13;6381:66;6374:89;6539:1;6471:66;6464:77;6617:1;6549:66;6542:77;6695:6;6627:66;6620:82;6713:39;6722:12;:10;:12::i;:::-;6736:7;6745:6;6713:8;:39::i;:::-;6769:4;6762:11;;6273:507;;;;:::o;3997:356::-;4050:7;4146:13;4078:66;4071:89;4236:1;4168:66;4161:77;4314:1;4246:66;4239:77;4334:12;;4327:19;;3997:356;:::o;7240:659::-;7346:4;7439:13;7371:66;7364:89;7529:1;7461:66;7454:77;7607:2;7539:66;7532:78;7686:6;7618:66;7611:82;7704:36;7714:6;7722:9;7733:6;7704:9;:36::i;:::-;7750:121;7759:6;7767:12;:10;:12::i;:::-;7781:89;7819:6;7781:89;;;;;;;;;;;;;;;;;:11;:19;7793:6;7781:19;;;;;;;;;;;;;;;:33;7801:12;:10;:12::i;:::-;7781:33;;;;;;;;;;;;;;;;:37;;:89;;;;;:::i;:::-;7750:8;:121::i;:::-;7888:4;7881:11;;7240:659;;;;;:::o;3598:339::-;3639:5;3733:13;3665:66;3658:89;3823:1;3755:66;3748:77;3901:1;3833:66;3826:77;3921:9;;;;;;;;;;;3914:16;;3598:339;:::o;8294:560::-;8382:4;8475:13;8407:66;8400:89;8565:1;8497:66;8490:77;8643:1;8575:66;8568:77;8721:10;8653:66;8646:86;8743:83;8752:12;:10;:12::i;:::-;8766:7;8775:50;8814:10;8775:11;:25;8787:12;:10;:12::i;:::-;8775:25;;;;;;;;;;;;;;;:34;8801:7;8775:34;;;;;;;;;;;;;;;;:38;;:50;;;;:::i;:::-;8743:8;:83::i;:::-;8843:4;8836:11;;8294:560;;;;:::o;4411:459::-;4477:7;4573:13;4505:66;4498:89;4663:1;4595:66;4588:77;4741:1;4673:66;4666:77;4819:7;4751:66;4744:83;4845:9;:18;4855:7;4845:18;;;;;;;;;;;;;;;;4838:25;;4411:459;;;:::o;2632:343::-;2671:13;2773;2705:66;2698:89;2863:1;2795:66;2788:77;2941:1;2873:66;2866:77;2961:7;2954:14;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;2632:343;:::o;9341:616::-;9434:4;9527:13;9459:66;9452:89;9617:1;9549:66;9542:77;9695:1;9627:66;9620:77;9773:15;9705:66;9698:91;9800:129;9809:12;:10;:12::i;:::-;9823:7;9832:96;9871:15;9832:96;;;;;;;;;;;;;;;;;:11;:25;9844:12;:10;:12::i;:::-;9832:25;;;;;;;;;;;;;;;:34;9858:7;9832:34;;;;;;;;;;;;;;;;:38;;:96;;;;;:::i;:::-;9800:8;:129::i;:::-;9946:4;9939:11;;9341:616;;;;:::o;5073:513::-;5159:4;5252:13;5184:66;5177:89;5342:1;5274:66;5267:77;5420:1;5352:66;5345:77;5498:6;5430:66;5423:82;5516:42;5526:12;:10;:12::i;:::-;5540:9;5551:6;5516:9;:42::i;:::-;5575:4;5568:11;;5073:513;;;;:::o;5644:491::-;5733:7;5829:13;5761:66;5754:89;5919:1;5851:66;5844:77;5997:1;5929:66;5922:77;6075:7;6007:66;6000:83;6101:11;:18;6113:5;6101:18;;;;;;;;;;;;;;;:27;6120:7;6101:27;;;;;;;;;;;;;;;;6094:34;;5644:491;;;;:::o;834:598:2:-;892:7;988:13;920:66;913:89;1078:1;1010:66;1003:77;1156:1;1088:66;1081:77;1234:1;1166:66;1159:77;1247:9;1263:1;1259;:5;1247:17;;1348:1;1281:66;1274:76;1373:1;1368;:6;;1360:46;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;1424:1;1417:8;;;834:598;;;;:::o;735:362:1:-;788:15;892:13;824:66;817:89;982:1;914:66;907:77;1060:1;992:66;985:77;1080:10;1073:17;;735:362;:::o;13779:682:3:-;13949:13;13881:66;13874:89;14039:1;13971:66;13964:77;14117:2;14049:66;14042:78;14196:6;14128:66;14121:82;14239:1;14222:19;;:5;:19;;;;14214:68;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;14319:1;14300:21;;:7;:21;;;;14292:68;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;14401:6;14371:11;:18;14383:5;14371:18;;;;;;;;;;;;;;;:27;14390:7;14371:27;;;;;;;;;;;;;;;:36;;;;14438:7;14422:32;;14431:5;14422:32;;;14447:6;14422:32;;;;;;;;;;;;;;;;;;13779:682;;;:::o;10431:872::-;10605:13;10537:66;10530:89;10695:1;10627:66;10620:77;10773:2;10705:66;10698:78;10852:6;10784:66;10777:82;10896:1;10878:20;;:6;:20;;;;10870:70;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;10979:1;10958:23;;:9;:23;;;;10950:71;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;11032:47;11053:6;11061:9;11072:6;11032:20;:47::i;:::-;11110:71;11132:6;11110:71;;;;;;;;;;;;;;;;;:9;:17;11120:6;11110:17;;;;;;;;;;;;;;;;:21;;:71;;;;;:::i;:::-;11090:9;:17;11100:6;11090:17;;;;;;;;;;;;;;;:91;;;;11214:32;11239:6;11214:9;:20;11224:9;11214:20;;;;;;;;;;;;;;;;:24;;:32;;;;:::i;:::-;11191:9;:20;11201:9;11191:20;;;;;;;;;;;;;;;:55;;;;11278:9;11261:35;;11270:6;11261:35;;;11289:6;11261:35;;;;;;;;;;;;;;;;;;10431:872;;;:::o;2450:621:2:-;2536:7;2632:13;2564:66;2557:89;2722:1;2654:66;2647:77;2800:2;2732:66;2725:78;2879:12;2811:66;2804:88;2916:1;2911;:6;;2919:12;2903:29;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;2942:9;2958:1;2954;:5;2942:17;;3043:1;2976:66;2969:76;3063:1;3056:8;;;2450:621;;;;;:::o;15803:434:3:-;15979:13;15911:66;15904:89;16069:1;16001:66;15994:77;16147:2;16079:66;16072:78;16226:6;16158:66;16151:82;15902:333;;;:::o",
+                "storageLayout": {
+                    "storage": [
+                        {
+                            "astId": 44,
+                            "contract": "/Users/chingtat/Desktop/auditing/damn-vulnerable-defi/.certora_internal/25_09_07_10_11_04_475/.certora_sources/certora/mocks/Token0.sol:Token0",
+                            "descriptor": {
+                                "annotations": [
+                                    {
+                                        "numberOfBytes": "32",
+                                        "type": "StorageAnnotation"
+                                    }
+                                ],
+                                "mappingKeyType": {
+                                    "annotations": [
+                                        {
+                                            "numberOfBytes": "20",
+                                            "type": "StorageAnnotation"
+                                        }
+                                    ],
+                                    "primitiveName": "address",
+                                    "type": "Primitive"
+                                },
+                                "mappingValueType": {
+                                    "annotations": [
+                                        {
+                                            "numberOfBytes": "32",
+                                            "type": "StorageAnnotation"
+                                        }
+                                    ],
+                                    "primitiveName": "uint256",
+                                    "type": "Primitive"
+                                },
+                                "type": "Mapping"
+                            },
+                            "label": "_balances",
+                            "offset": 0,
+                            "slot": "0",
+                            "type": "t_mapping(t_address,t_uint256)"
+                        },
+                        {
+                            "astId": 50,
+                            "contract": "/Users/chingtat/Desktop/auditing/damn-vulnerable-defi/.certora_internal/25_09_07_10_11_04_475/.certora_sources/certora/mocks/Token0.sol:Token0",
+                            "descriptor": {
+                                "annotations": [
+                                    {
+                                        "numberOfBytes": "32",
+                                        "type": "StorageAnnotation"
+                                    }
+                                ],
+                                "mappingKeyType": {
+                                    "annotations": [
+                                        {
+                                            "numberOfBytes": "20",
+                                            "type": "StorageAnnotation"
+                                        }
+                                    ],
+                                    "primitiveName": "address",
+                                    "type": "Primitive"
+                                },
+                                "mappingValueType": {
+                                    "annotations": [
+                                        {
+                                            "numberOfBytes": "32",
+                                            "type": "StorageAnnotation"
+                                        }
+                                    ],
+                                    "mappingKeyType": {
+                                        "annotations": [
+                                            {
+                                                "numberOfBytes": "20",
+                                                "type": "StorageAnnotation"
+                                            }
+                                        ],
+                                        "primitiveName": "address",
+                                        "type": "Primitive"
+                                    },
+                                    "mappingValueType": {
+                                        "annotations": [
+                                            {
+                                                "numberOfBytes": "32",
+                                                "type": "StorageAnnotation"
+                                            }
+                                        ],
+                                        "primitiveName": "uint256",
+                                        "type": "Primitive"
+                                    },
+                                    "type": "Mapping"
+                                },
+                                "type": "Mapping"
+                            },
+                            "label": "_allowances",
+                            "offset": 0,
+                            "slot": "1",
+                            "type": "t_mapping(t_address,t_mapping(t_address,t_uint256))"
+                        },
+                        {
+                            "astId": 52,
+                            "contract": "/Users/chingtat/Desktop/auditing/damn-vulnerable-defi/.certora_internal/25_09_07_10_11_04_475/.certora_sources/certora/mocks/Token0.sol:Token0",
+                            "descriptor": {
+                                "annotations": [
+                                    {
+                                        "numberOfBytes": "32",
+                                        "type": "StorageAnnotation"
+                                    }
+                                ],
+                                "primitiveName": "uint256",
+                                "type": "Primitive"
+                            },
+                            "label": "_totalSupply",
+                            "offset": 0,
+                            "slot": "2",
+                            "type": "t_uint256"
+                        },
+                        {
+                            "astId": 54,
+                            "contract": "/Users/chingtat/Desktop/auditing/damn-vulnerable-defi/.certora_internal/25_09_07_10_11_04_475/.certora_sources/certora/mocks/Token0.sol:Token0",
+                            "descriptor": {
+                                "annotations": [
+                                    {
+                                        "numberOfBytes": "32",
+                                        "type": "StorageAnnotation"
+                                    }
+                                ],
+                                "type": "StringType"
+                            },
+                            "label": "_name",
+                            "offset": 0,
+                            "slot": "3",
+                            "type": "t_string_storage"
+                        },
+                        {
+                            "astId": 56,
+                            "contract": "/Users/chingtat/Desktop/auditing/damn-vulnerable-defi/.certora_internal/25_09_07_10_11_04_475/.certora_sources/certora/mocks/Token0.sol:Token0",
+                            "descriptor": {
+                                "annotations": [
+                                    {
+                                        "numberOfBytes": "32",
+                                        "type": "StorageAnnotation"
+                                    }
+                                ],
+                                "type": "StringType"
+                            },
+                            "label": "_symbol",
+                            "offset": 0,
+                            "slot": "4",
+                            "type": "t_string_storage"
+                        },
+                        {
+                            "astId": 58,
+                            "contract": "/Users/chingtat/Desktop/auditing/damn-vulnerable-defi/.certora_internal/25_09_07_10_11_04_475/.certora_sources/certora/mocks/Token0.sol:Token0",
+                            "descriptor": {
+                                "annotations": [
+                                    {
+                                        "numberOfBytes": "1",
+                                        "type": "StorageAnnotation"
+                                    }
+                                ],
+                                "primitiveName": "uint8",
+                                "type": "Primitive"
+                            },
+                            "label": "_decimals",
+                            "offset": 0,
+                            "slot": "5",
+                            "type": "t_uint8"
+                        }
+                    ],
+                    "types": {
+                        "t_address": {
+                            "encoding": "inplace",
+                            "label": "address",
+                            "numberOfBytes": "20"
+                        },
+                        "t_mapping(t_address,t_mapping(t_address,t_uint256))": {
+                            "encoding": "mapping",
+                            "key": "t_address",
+                            "label": "mapping(address => mapping(address => uint256))",
+                            "numberOfBytes": "32",
+                            "value": "t_mapping(t_address,t_uint256)"
+                        },
+                        "t_mapping(t_address,t_uint256)": {
+                            "encoding": "mapping",
+                            "key": "t_address",
+                            "label": "mapping(address => uint256)",
+                            "numberOfBytes": "32",
+                            "value": "t_uint256"
+                        },
+                        "t_string_storage": {
+                            "encoding": "bytes",
+                            "label": "string",
+                            "numberOfBytes": "32"
+                        },
+                        "t_uint256": {
+                            "encoding": "inplace",
+                            "label": "uint256",
+                            "numberOfBytes": "32"
+                        },
+                        "t_uint8": {
+                            "encoding": "inplace",
+                            "label": "uint8",
+                            "numberOfBytes": "1"
+                        }
+                    }
+                },
+                "transientStorageLayout": null,
+                "varmap": ""
+            }
+        ],
+        "legacyStructLinking": {},
+        "library_addresses": [],
+        "origSourceDir": ".pre_autofinders.0",
+        "primary_contract": "Token0",
+        "primary_contract_address": "00000000ce4604a0000000000000000000000005",
+        "prototypeFor": [],
+        "sdc_name": "Token0.sol_0",
+        "sourceDir": ".post_autofinders.0",
+        "srclist": {
+            "0": "certora/mocks/Token0.sol",
+            "1": "lib/openzeppelin-contracts/contracts/GSN/Context.sol",
+            "2": "lib/openzeppelin-contracts/contracts/math/SafeMath.sol",
+            "3": "lib/openzeppelin-contracts/contracts/token/ERC20/ERC20.sol",
+            "4": "lib/openzeppelin-contracts/contracts/token/ERC20/IERC20.sol",
+            "5": "lib/openzeppelin-contracts/contracts/utils/Address.sol"
+        },
+        "state": {},
+        "structLinkingInfo": {}
+    },
+    "TrusterLenderPool_00000000ce4604a000000000000000000000000d": {
+        "contracts": [
+            {
+                "address": "00000000ce4604a000000000000000000000000d",
+                "allMethods": [
+                    {
+                        "contractName": "TrusterLenderPool",
+                        "fullArgs": [
+                            {
+                                "location": "stack",
+                                "typeDesc": {
+                                    "primitiveName": "address",
+                                    "type": "Primitive"
+                                }
+                            }
+                        ],
+                        "isLibrary": false,
+                        "name": "constructor",
+                        "notpayable": true,
+                        "originalFile": "contracts/truster/TrusterLenderPool.sol",
+                        "paramNames": [
+                            "tokenAddress"
+                        ],
+                        "returns": [],
+                        "sighash": "0",
+                        "sourceBytes": {
+                            "begin": 234,
+                            "size": 99
+                        },
+                        "stateMutability": "nonpayable",
+                        "visibility": "public"
+                    },
+                    {
+                        "contractName": "TrusterLenderPool",
+                        "fullArgs": [],
+                        "isLibrary": false,
+                        "name": "damnValuableToken",
+                        "notpayable": true,
+                        "originalFile": "contracts/truster/TrusterLenderPool.sol",
+                        "paramNames": [],
+                        "returns": [
+                            {
+                                "location": "stack",
+                                "typeDesc": {
+                                    "contractName": "IERC20",
+                                    "type": "Contract"
+                                }
+                            }
+                        ],
+                        "sighash": "154c5b0b",
+                        "sourceBytes": {
+                            "begin": 196,
+                            "size": 31
+                        },
+                        "stateMutability": "view",
+                        "visibility": "external"
+                    },
+                    {
+                        "contractName": "TrusterLenderPool",
+                        "fullArgs": [
+                            {
+                                "location": "stack",
+                                "typeDesc": {
+                                    "primitiveName": "uint256",
+                                    "type": "Primitive"
+                                }
+                            },
+                            {
+                                "location": "stack",
+                                "typeDesc": {
+                                    "primitiveName": "address",
+                                    "type": "Primitive"
+                                }
+                            },
+                            {
+                                "location": "stack",
+                                "typeDesc": {
+                                    "primitiveName": "address",
+                                    "type": "Primitive"
+                                }
+                            },
+                            {
+                                "location": "calldata",
+                                "typeDesc": {
+                                    "type": "PackedBytes"
+                                }
+                            }
+                        ],
+                        "isLibrary": false,
+                        "name": "flashLoan",
+                        "notpayable": true,
+                        "originalFile": "contracts/truster/TrusterLenderPool.sol",
+                        "paramNames": [
+                            "borrowAmount",
+                            "borrower",
+                            "target",
+                            "data"
+                        ],
+                        "returns": [],
+                        "sighash": "ab19e0c0",
+                        "sourceBytes": {
+                            "begin": 339,
+                            "size": 661
+                        },
+                        "stateMutability": "nonpayable",
+                        "visibility": "external"
+                    }
+                ],
+                "bytecode": "608060405234801561001057600080fd5b50600436106100365760003560e01c8063154c5b0b1461003b578063ab19e0c01461006f575b600080fd5b610043610132565b604051808273ffffffffffffffffffffffffffffffffffffffff16815260200191505060405180910390f35b6101306004803603608081101561008557600080fd5b8101908080359060200190929190803573ffffffffffffffffffffffffffffffffffffffff169060200190929190803573ffffffffffffffffffffffffffffffffffffffff169060200190929190803590602001906401000000008111156100ec57600080fd5b8201836020820111156100fe57600080fd5b8035906020019184600183028401116401000000008311171561012057600080fd5b9091929391929390505050610158565b005b600060019054906101000a900473ffffffffffffffffffffffffffffffffffffffff1681565b60008054906101000a900460ff166101d8576040517f08c379a000000000000000000000000000000000000000000000000000000000815260040180806020018281038252601f8152602001807f5265656e7472616e637947756172643a207265656e7472616e742063616c6c0081525060200191505060405180910390fd5b60008060006101000a81548160ff02191690831515021790555060008060019054906101000a900473ffffffffffffffffffffffffffffffffffffffff1673ffffffffffffffffffffffffffffffffffffffff166370a08231306040518263ffffffff1660e01b8152600401808273ffffffffffffffffffffffffffffffffffffffff16815260200191505060206040518083038186803b15801561027c57600080fd5b505afa158015610290573d6000803e3d6000fd5b505050506040513d60208110156102a657600080fd5b81019080805190602001909291905050509050807fffffff6e4604afefe123321beef1b02fffffffffffffffffffffffff000000015285811015610352576040517f08c379a00000000000000000000000000000000000000000000000000000000081526004018080602001828103825260198152602001807f4e6f7420656e6f75676820746f6b656e7320696e20706f6f6c0000000000000081525060200191505060405180910390fd5b600060019054906101000a900473ffffffffffffffffffffffffffffffffffffffff1673ffffffffffffffffffffffffffffffffffffffff1663a9059cbb86886040518363ffffffff1660e01b8152600401808373ffffffffffffffffffffffffffffffffffffffff16815260200182815260200192505050602060405180830381600087803b1580156103e557600080fd5b505af11580156103f9573d6000803e3d6000fd5b505050506040513d602081101561040f57600080fd5b81019080805190602001909291905050505060008473ffffffffffffffffffffffffffffffffffffffff1684846040518083838082843780830192505050925050506000604051808303816000865af19150503d806000811461048e576040519150601f19603f3d011682016040523d82523d6000602084013e610493565b606091505b5050905060007fffffff6e4604afefe123321beef1b02fffffffffffffffffffffffff00010002528061052e576040517f08c379a00000000000000000000000000000000000000000000000000000000081526004018080602001828103825260148152602001807f45787465726e616c2063616c6c206661696c656400000000000000000000000081525060200191505060405180910390fd5b60008060019054906101000a900473ffffffffffffffffffffffffffffffffffffffff1673ffffffffffffffffffffffffffffffffffffffff166370a08231306040518263ffffffff1660e01b8152600401808273ffffffffffffffffffffffffffffffffffffffff16815260200191505060206040518083038186803b1580156105b857600080fd5b505afa1580156105cc573d6000803e3d6000fd5b505050506040513d60208110156105e257600080fd5b81019080805190602001909291905050509050807fffffff6e4604afefe123321beef1b02fffffffffffffffffffffffff00000003528281101561068e576040517f08c379a00000000000000000000000000000000000000000000000000000000081526004018080602001828103825260208152602001807f466c617368206c6f616e206861736e2774206265656e2070616964206261636b81525060200191505060405180910390fd5b50505060016000806101000a81548160ff021916908315150217905550505050505056fea2646970667358221220c9c673e874a47f09485a14af25d5c9f7d91cf639267228716b3448366c48d09d64736f6c634300060c0033",
+                "compilerName": "solc",
+                "compilerParameters": {
+                    "optimizerOn": false,
+                    "optimizerRuns": null,
+                    "type": "SolcParameters",
+                    "viaIR": false
+                },
+                "compilerVersion": "0.6.12",
+                "constructorBytecode": "608060405234801561001057600080fd5b506040516107973803806107978339818101604052602081101561003357600080fd5b810190808051906020019092919050505060016000806101000a81548160ff02191690831515021790555080600060016101000a81548173ffffffffffffffffffffffffffffffffffffffff021916908373ffffffffffffffffffffffffffffffffffffffff160217905550506106e8806100af6000396000f3fe608060405234801561001057600080fd5b50600436106100365760003560e01c8063154c5b0b1461003b578063ab19e0c01461006f575b600080fd5b610043610132565b604051808273ffffffffffffffffffffffffffffffffffffffff16815260200191505060405180910390f35b6101306004803603608081101561008557600080fd5b8101908080359060200190929190803573ffffffffffffffffffffffffffffffffffffffff169060200190929190803573ffffffffffffffffffffffffffffffffffffffff169060200190929190803590602001906401000000008111156100ec57600080fd5b8201836020820111156100fe57600080fd5b8035906020019184600183028401116401000000008311171561012057600080fd5b9091929391929390505050610158565b005b600060019054906101000a900473ffffffffffffffffffffffffffffffffffffffff1681565b60008054906101000a900460ff166101d8576040517f08c379a000000000000000000000000000000000000000000000000000000000815260040180806020018281038252601f8152602001807f5265656e7472616e637947756172643a207265656e7472616e742063616c6c0081525060200191505060405180910390fd5b60008060006101000a81548160ff02191690831515021790555060008060019054906101000a900473ffffffffffffffffffffffffffffffffffffffff1673ffffffffffffffffffffffffffffffffffffffff166370a08231306040518263ffffffff1660e01b8152600401808273ffffffffffffffffffffffffffffffffffffffff16815260200191505060206040518083038186803b15801561027c57600080fd5b505afa158015610290573d6000803e3d6000fd5b505050506040513d60208110156102a657600080fd5b81019080805190602001909291905050509050807fffffff6e4604afefe123321beef1b02fffffffffffffffffffffffff000000015285811015610352576040517f08c379a00000000000000000000000000000000000000000000000000000000081526004018080602001828103825260198152602001807f4e6f7420656e6f75676820746f6b656e7320696e20706f6f6c0000000000000081525060200191505060405180910390fd5b600060019054906101000a900473ffffffffffffffffffffffffffffffffffffffff1673ffffffffffffffffffffffffffffffffffffffff1663a9059cbb86886040518363ffffffff1660e01b8152600401808373ffffffffffffffffffffffffffffffffffffffff16815260200182815260200192505050602060405180830381600087803b1580156103e557600080fd5b505af11580156103f9573d6000803e3d6000fd5b505050506040513d602081101561040f57600080fd5b81019080805190602001909291905050505060008473ffffffffffffffffffffffffffffffffffffffff1684846040518083838082843780830192505050925050506000604051808303816000865af19150503d806000811461048e576040519150601f19603f3d011682016040523d82523d6000602084013e610493565b606091505b5050905060007fffffff6e4604afefe123321beef1b02fffffffffffffffffffffffff00010002528061052e576040517f08c379a00000000000000000000000000000000000000000000000000000000081526004018080602001828103825260148152602001807f45787465726e616c2063616c6c206661696c656400000000000000000000000081525060200191505060405180910390fd5b60008060019054906101000a900473ffffffffffffffffffffffffffffffffffffffff1673ffffffffffffffffffffffffffffffffffffffff166370a08231306040518263ffffffff1660e01b8152600401808273ffffffffffffffffffffffffffffffffffffffff16815260200191505060206040518083038186803b1580156105b857600080fd5b505afa1580156105cc573d6000803e3d6000fd5b505050506040513d60208110156105e257600080fd5b81019080805190602001909291905050509050807fffffff6e4604afefe123321beef1b02fffffffffffffffffffffffff00000003528281101561068e576040517f08c379a00000000000000000000000000000000000000000000000000000000081526004018080602001828103825260208152602001807f466c617368206c6f616e206861736e2774206265656e2070616964206261636b81525060200191505060405180910390fd5b50505060016000806101000a81548160ff021916908315150217905550505050505056fea2646970667358221220c9c673e874a47f09485a14af25d5c9f7d91cf639267228716b3448366c48d09d64736f6c634300060c0033",
+                "constructorSrcmap": "143:1141:0:-:0;;;234:99;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;1298:4:2;1284:11;;:18;;;;;;;;;;;;;;;;;;313:12:0;286:17;;:40;;;;;;;;;;;;;;;;;;234:99;143:1141;;;;;;",
+                "extensionContracts": [],
+                "file": "contracts/truster/TrusterLenderPool.sol",
+                "immutables": [],
+                "internalFunctionHarnesses": {},
+                "internalFunctionStarts": [],
+                "internalFunctions": {},
+                "is_static_address": false,
+                "lang": "Solidity",
+                "localAssignments": {
+                    "1": {
+                        "lhs": "balanceBefore",
+                        "sourceLoc": {
+                            "begin": "525",
+                            "len": "66",
+                            "source": "0"
+                        }
+                    },
+                    "2": {
+                        "lhs": "success,_",
+                        "sourceLoc": {
+                            "begin": "747",
+                            "len": "36",
+                            "source": "0"
+                        }
+                    },
+                    "3": {
+                        "lhs": "balanceAfter",
+                        "sourceLoc": {
+                            "begin": "844",
+                            "len": "65",
+                            "source": "0"
+                        }
+                    }
+                },
+                "methods": [
+                    {
+                        "contractName": "TrusterLenderPool",
+                        "fullArgs": [
+                            {
+                                "location": "stack",
+                                "typeDesc": {
+                                    "primitiveName": "address",
+                                    "type": "Primitive"
+                                }
+                            }
+                        ],
+                        "isLibrary": false,
+                        "name": "constructor",
+                        "notpayable": true,
+                        "originalFile": "contracts/truster/TrusterLenderPool.sol",
+                        "paramNames": [
+                            "tokenAddress"
+                        ],
+                        "returns": [],
+                        "sighash": "0",
+                        "sourceBytes": {
+                            "begin": 234,
+                            "size": 99
+                        },
+                        "stateMutability": "nonpayable",
+                        "visibility": "public"
+                    },
+                    {
+                        "contractName": "TrusterLenderPool",
+                        "fullArgs": [],
+                        "isLibrary": false,
+                        "name": "damnValuableToken",
+                        "notpayable": true,
+                        "originalFile": "contracts/truster/TrusterLenderPool.sol",
+                        "paramNames": [],
+                        "returns": [
+                            {
+                                "location": "stack",
+                                "typeDesc": {
+                                    "contractName": "IERC20",
+                                    "type": "Contract"
+                                }
+                            }
+                        ],
+                        "sighash": "154c5b0b",
+                        "sourceBytes": {
+                            "begin": 196,
+                            "size": 31
+                        },
+                        "stateMutability": "view",
+                        "visibility": "external"
+                    },
+                    {
+                        "contractName": "TrusterLenderPool",
+                        "fullArgs": [
+                            {
+                                "location": "stack",
+                                "typeDesc": {
+                                    "primitiveName": "uint256",
+                                    "type": "Primitive"
+                                }
+                            },
+                            {
+                                "location": "stack",
+                                "typeDesc": {
+                                    "primitiveName": "address",
+                                    "type": "Primitive"
+                                }
+                            },
+                            {
+                                "location": "stack",
+                                "typeDesc": {
+                                    "primitiveName": "address",
+                                    "type": "Primitive"
+                                }
+                            },
+                            {
+                                "location": "calldata",
+                                "typeDesc": {
+                                    "type": "PackedBytes"
+                                }
+                            }
+                        ],
+                        "isLibrary": false,
+                        "name": "flashLoan",
+                        "notpayable": true,
+                        "originalFile": "contracts/truster/TrusterLenderPool.sol",
+                        "paramNames": [
+                            "borrowAmount",
+                            "borrower",
+                            "target",
+                            "data"
+                        ],
+                        "returns": [],
+                        "sighash": "ab19e0c0",
+                        "sourceBytes": {
+                            "begin": 339,
+                            "size": 661
+                        },
+                        "stateMutability": "nonpayable",
+                        "visibility": "external"
+                    }
+                ],
+                "name": "TrusterLenderPool",
+                "original_file": "contracts/truster/TrusterLenderPool.sol",
+                "solidityTypes": [],
+                "sourceBytes": {
+                    "begin": 143,
+                    "size": 860
+                },
+                "srcmap": "143:1141:0:-:0;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;196:31;;;:::i;:::-;;;;;;;;;;;;;;;;;;;;;339:942;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;:::i;:::-;;196:31;;;;;;;;;;;;;:::o;339:942::-;1797:11:2;;;;;;;;;;1789:55;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;1933:5;1919:11;;:19;;;;;;;;;;;;;;;;;;525:21:0::1;549:17:::0;::::1;;;;;;;;;;:27;;;585:4;549:42;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;::::0;::::1;;;;;;;;;;;;::::0;::::1;;;;;;;;;;;;;;;;;;;::::0;::::1;;;;;;;;;;;;;;;;;;525:66;;675:13;608:66;601:88;724:12;707:13;:29;;699:67;;;;;;;;;;;;;;;;;;;;;;;;;;;::::0;::::1;;;;;;;;;;;;;785:17;;;;;;;;;;;:26;;;812:8;822:12;785:50;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;::::0;::::1;;;;;;;;;;;;::::0;::::1;;;;;;;;;;;;;;;;;;;::::0;::::1;;;;;;;;;;;;;;;;;;;846:12;864:6;:11;;876:4;;864:17;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;845:36;;;965:1;898:66;891:76;985:7;977:40;;;;;;;;;;;;;;;;;;;;;;;;;;;::::0;::::1;;;;;;;;;;;;;1028:20;1051:17:::0;::::1;;;;;;;;;;:27;;;1087:4;1051:42;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;::::0;::::1;;;;;;;;;;;;::::0;::::1;;;;;;;;;;;;;;;;;;;::::0;::::1;;;;;;;;;;;;;;;;;;1028:65;;1177:12;1110:66;1103:87;1224:13;1208:12;:29;;1200:74;;;;;;;;;;;;;;;;;;;;;;;;;;;::::0;::::1;;;;;;;;;;;;;1949:1:2;;;2107:4:::0;2093:11;;:18;;;;;;;;;;;;;;;;;;339:942:0;;;;;:::o",
+                "storageLayout": {
+                    "storage": [
+                        {
+                            "astId": 173,
+                            "contract": "/Users/chingtat/Desktop/auditing/damn-vulnerable-defi/.certora_internal/25_09_07_10_11_04_475/.certora_sources/contracts/truster/TrusterLenderPool.sol:TrusterLenderPool",
+                            "descriptor": {
+                                "annotations": [
+                                    {
+                                        "numberOfBytes": "1",
+                                        "type": "StorageAnnotation"
+                                    }
+                                ],
+                                "primitiveName": "bool",
+                                "type": "Primitive"
+                            },
+                            "label": "_notEntered",
+                            "offset": 0,
+                            "slot": "0",
+                            "type": "t_bool"
+                        },
+                        {
+                            "astId": 7,
+                            "contract": "/Users/chingtat/Desktop/auditing/damn-vulnerable-defi/.certora_internal/25_09_07_10_11_04_475/.certora_sources/contracts/truster/TrusterLenderPool.sol:TrusterLenderPool",
+                            "descriptor": {
+                                "annotations": [
+                                    {
+                                        "numberOfBytes": "20",
+                                        "type": "StorageAnnotation"
+                                    }
+                                ],
+                                "contractName": "IERC20",
+                                "type": "Contract"
+                            },
+                            "label": "damnValuableToken",
+                            "offset": 1,
+                            "slot": "0",
+                            "type": "t_contract(IERC20)168"
+                        }
+                    ],
+                    "types": {
+                        "t_bool": {
+                            "encoding": "inplace",
+                            "label": "bool",
+                            "numberOfBytes": "1"
+                        },
+                        "t_contract(IERC20)168": {
+                            "encoding": "inplace",
+                            "label": "contract IERC20",
+                            "numberOfBytes": "20"
+                        }
+                    }
+                },
+                "transientStorageLayout": null,
+                "varmap": ""
+            }
+        ],
+        "legacyStructLinking": {},
+        "library_addresses": [],
+        "origSourceDir": ".pre_autofinders.1",
+        "primary_contract": "TrusterLenderPool",
+        "primary_contract_address": "00000000ce4604a000000000000000000000000d",
+        "prototypeFor": [],
+        "sdc_name": "TrusterLenderPool.sol_1",
+        "sourceDir": ".post_autofinders.1",
+        "srclist": {
+            "0": "contracts/truster/TrusterLenderPool.sol",
+            "1": "lib/openzeppelin-contracts/contracts/token/ERC20/IERC20.sol",
+            "2": "lib/openzeppelin-contracts/contracts/utils/ReentrancyGuard.sol"
+        },
+        "state": {
+            "0": "00000000ce4604a0000000000000000000000005"
+        },
+        "structLinkingInfo": {}
+    }
+}

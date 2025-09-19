@@ -1,0 +1,8 @@
+{
+    "importFilesToOrigRelpaths": {},
+    "primary_contract": "Exchange",
+    "specfile": "certora/specs/compromised.spec",
+    "specfileOrigRelpath": "certora/specs/compromised.spec",
+    "specfilesToImportDecls": {},
+    "type": "spec"
+}

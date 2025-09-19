@@ -1,0 +1,17 @@
+{
+    "topics": [
+        {
+            "name": "type_check",
+            "messages": [
+                {
+                    "message": "Error in spec file (the-rewarder-modular.spec:45:1): Syntax error: unexpected token near `}`",
+                    "location": []
+                },
+                {
+                    "message": "Error in spec file (the-rewarder-modular.spec:53:1): Syntax error: unexpected token near `}`",
+                    "location": []
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,8 @@
+{
+    "importFilesToOrigRelpaths": {},
+    "primary_contract": "ReceiverUnstoppable",
+    "specfile": "/Users/chingtat/Desktop/auditing/damn-vulnerable-defi/certora/specs/unstoppable.spec",
+    "specfileOrigRelpath": "certora/specs/unstoppable.spec",
+    "specfilesToImportDecls": {},
+    "type": "spec"
+}

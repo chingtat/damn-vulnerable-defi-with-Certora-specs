@@ -1,0 +1,1559 @@
+{
+    "FlashLoanReceiver_00000000ce4604a0000000000000000000000003": {
+        "contracts": [
+            {
+                "address": "00000000ce4604a0000000000000000000000003",
+                "allMethods": [
+                    {
+                        "contractName": "FlashLoanReceiver",
+                        "fullArgs": [],
+                        "isLibrary": false,
+                        "name": "_executeActionDuringFlashLoan",
+                        "notpayable": true,
+                        "originalFile": null,
+                        "paramNames": [],
+                        "returns": [],
+                        "sighash": "0",
+                        "sourceBytes": null,
+                        "stateMutability": "nonpayable",
+                        "visibility": "internal"
+                    },
+                    {
+                        "contractName": "FlashLoanReceiver",
+                        "fullArgs": [
+                            {
+                                "location": "stack",
+                                "typeDesc": {
+                                    "primitiveName": "address",
+                                    "type": "Primitive"
+                                }
+                            }
+                        ],
+                        "isLibrary": false,
+                        "name": "constructor",
+                        "notpayable": true,
+                        "originalFile": "contracts/naive-receiver/FlashLoanReceiver.sol",
+                        "paramNames": [
+                            "poolAddress"
+                        ],
+                        "returns": [],
+                        "sighash": "0",
+                        "sourceBytes": {
+                            "begin": 270,
+                            "size": 83
+                        },
+                        "stateMutability": "nonpayable",
+                        "visibility": "public"
+                    },
+                    {
+                        "contractName": "FlashLoanReceiver",
+                        "fullArgs": [
+                            {
+                                "location": "stack",
+                                "typeDesc": {
+                                    "primitiveName": "uint256",
+                                    "type": "Primitive"
+                                }
+                            }
+                        ],
+                        "isLibrary": false,
+                        "name": "receiveEther",
+                        "notpayable": false,
+                        "originalFile": "contracts/naive-receiver/FlashLoanReceiver.sol",
+                        "paramNames": [
+                            "fee"
+                        ],
+                        "returns": [],
+                        "sighash": "1efa4ec0",
+                        "sourceBytes": {
+                            "begin": 412,
+                            "size": 394
+                        },
+                        "stateMutability": "payable",
+                        "visibility": "public"
+                    }
+                ],
+                "bytecode": "6080604052600436106100225760003560e01c80631efa4ec01461002e57610029565b3661002957005b600080fd5b61005a6004803603602081101561004457600080fd5b810190808035906020019092919050505061005c565b005b64f196e500017fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000100005260017fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000100015260017fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff0001000552807fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000160005260008054906101000a900473ffffffffffffffffffffffffffffffffffffffff1673ffffffffffffffffffffffffffffffffffffffff163373ffffffffffffffffffffffffffffffffffffffff16146101b0576040517f08c379a00000000000000000000000000000000000000000000000000000000081526004018080602001828103825260138152602001807f53656e646572206d75737420626520706f6f6c0000000000000000000000000081525060200191505060405180910390fd5b60006101c582346102b590919063ffffffff16565b9050807fffffff6e4604afefe123321beef1b02fffffffffffffffffffffffff000000015280471015610260576040517f08c379a00000000000000000000000000000000000000000000000000000000081526004018080602001828103825260178152602001807f43616e6e6f7420626f72726f772074686174206d75636800000000000000000081525060200191505060405180910390fd5b6102686103f4565b6102b18160008054906101000a900473ffffffffffffffffffffffffffffffffffffffff1673ffffffffffffffffffffffffffffffffffffffff1661046690919063ffffffff16565b5050565b600064f196e500027fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000200005260027fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000200015260097fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff0002000552817fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000260015260008284019050807fffffff6e4604afefe123321beef1b02fffffffffffffffffffffffff0000000252838110156103ea576040517f08c379a000000000000000000000000000000000000000000000000000000000815260040180806020018281038252601b8152602001807f536166654d6174683a206164646974696f6e206f766572666c6f77000000000081525060200191505060405180910390fd5b8091505092915050565b64f196e500007fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000000005260007fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000000015260007fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff0000000452565b64f196e5000b7fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000b00005260027fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000b00015260097fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000b000552807fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000b6001528047101561056f576040517f08c379a000000000000000000000000000000000000000000000000000000000815260040180806020018281038252601d8152602001807f416464726573733a20696e73756666696369656e742062616c616e636500000081525060200191505060405180910390fd5b60008273ffffffffffffffffffffffffffffffffffffffff168260405180600001905060006040518083038185875af1925050503d80600081146105cf576040519150601f19603f3d011682016040523d82523d6000602084013e6105d4565b606091505b5050905060007fffffff6e4604afefe123321beef1b02fffffffffffffffffffffffff000100085280610652576040517f08c379a000000000000000000000000000000000000000000000000000000000815260040180806020018281038252603a815260200180610658603a913960400191505060405180910390fd5b50505056fe416464726573733a20756e61626c6520746f2073656e642076616c75652c20726563697069656e74206d61792068617665207265766572746564a2646970667358221220c778760af2cadf554c74334124474af2ed871d0edec1aa6660ab526ce36b333d64736f6c634300060c0033",
+                "compilerName": "solc",
+                "compilerParameters": {
+                    "optimizerOn": false,
+                    "optimizerRuns": null,
+                    "type": "SolcParameters",
+                    "viaIR": false
+                },
+                "compilerVersion": "0.6.12",
+                "constructorBytecode": "608060405234801561001057600080fd5b5060405161075b38038061075b8339818101604052602081101561003357600080fd5b8101908080519060200190929190505050806000806101000a81548173ffffffffffffffffffffffffffffffffffffffff021916908373ffffffffffffffffffffffffffffffffffffffff160217905550506106c7806100946000396000f3fe6080604052600436106100225760003560e01c80631efa4ec01461002e57610029565b3661002957005b600080fd5b61005a6004803603602081101561004457600080fd5b810190808035906020019092919050505061005c565b005b64f196e500017fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000100005260017fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000100015260017fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff0001000552807fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000160005260008054906101000a900473ffffffffffffffffffffffffffffffffffffffff1673ffffffffffffffffffffffffffffffffffffffff163373ffffffffffffffffffffffffffffffffffffffff16146101b0576040517f08c379a00000000000000000000000000000000000000000000000000000000081526004018080602001828103825260138152602001807f53656e646572206d75737420626520706f6f6c0000000000000000000000000081525060200191505060405180910390fd5b60006101c582346102b590919063ffffffff16565b9050807fffffff6e4604afefe123321beef1b02fffffffffffffffffffffffff000000015280471015610260576040517f08c379a00000000000000000000000000000000000000000000000000000000081526004018080602001828103825260178152602001807f43616e6e6f7420626f72726f772074686174206d75636800000000000000000081525060200191505060405180910390fd5b6102686103f4565b6102b18160008054906101000a900473ffffffffffffffffffffffffffffffffffffffff1673ffffffffffffffffffffffffffffffffffffffff1661046690919063ffffffff16565b5050565b600064f196e500027fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000200005260027fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000200015260097fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff0002000552817fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000260015260008284019050807fffffff6e4604afefe123321beef1b02fffffffffffffffffffffffff0000000252838110156103ea576040517f08c379a000000000000000000000000000000000000000000000000000000000815260040180806020018281038252601b8152602001807f536166654d6174683a206164646974696f6e206f766572666c6f77000000000081525060200191505060405180910390fd5b8091505092915050565b64f196e500007fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000000005260007fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000000015260007fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff0000000452565b64f196e5000b7fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000b00005260027fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000b00015260097fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000b000552807fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000b6001528047101561056f576040517f08c379a000000000000000000000000000000000000000000000000000000000815260040180806020018281038252601d8152602001807f416464726573733a20696e73756666696369656e742062616c616e636500000081525060200191505060405180910390fd5b60008273ffffffffffffffffffffffffffffffffffffffff168260405180600001905060006040518083038185875af1925050503d80600081146105cf576040519150601f19603f3d011682016040523d82523d6000602084013e6105d4565b606091505b5050905060007fffffff6e4604afefe123321beef1b02fffffffffffffffffffffffff000100085280610652576040517f08c379a000000000000000000000000000000000000000000000000000000000815260040180806020018281038252603a815260200180610658603a913960400191505060405180910390fd5b50505056fe416464726573733a20756e61626c6520746f2073656e642076616c75652c20726563697069656e74206d61792068617665207265766572746564a2646970667358221220c778760af2cadf554c74334124474af2ed871d0edec1aa6660ab526ce36b333d64736f6c634300060c0033",
+                "constructorSrcmap": "130:1558:0:-:0;;;270:83;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;335:11;328:4;;:18;;;;;;;;;;;;;;;;;;270:83;130:1558;;;;;;",
+                "extensionContracts": [],
+                "file": "contracts/naive-receiver/FlashLoanReceiver.sol",
+                "immutables": [],
+                "internalFunctionHarnesses": {},
+                "internalFunctionStarts": [],
+                "internalFunctions": {
+                    "0xf196e50000": {
+                        "canonicalId": "contracts/naive-receiver/FlashLoanReceiver.sol|FlashLoanReceiver",
+                        "declaringContract": "FlashLoanReceiver",
+                        "method": {
+                            "contractName": "FlashLoanReceiver",
+                            "fullArgs": [],
+                            "isLibrary": false,
+                            "name": "_executeActionDuringFlashLoan",
+                            "notpayable": true,
+                            "originalFile": "contracts/naive-receiver/FlashLoanReceiver.sol",
+                            "paramNames": [],
+                            "returns": [],
+                            "sighash": "0",
+                            "sourceBytes": {
+                                "begin": 871,
+                                "size": 53
+                            },
+                            "stateMutability": "nonpayable",
+                            "visibility": "internal"
+                        }
+                    },
+                    "0xf196e50001": {
+                        "canonicalId": "contracts/naive-receiver/FlashLoanReceiver.sol|FlashLoanReceiver",
+                        "declaringContract": "FlashLoanReceiver",
+                        "method": {
+                            "contractName": "FlashLoanReceiver",
+                            "fullArgs": [
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "uint256",
+                                        "type": "Primitive"
+                                    }
+                                }
+                            ],
+                            "isLibrary": false,
+                            "name": "receiveEther",
+                            "notpayable": false,
+                            "originalFile": "contracts/naive-receiver/FlashLoanReceiver.sol",
+                            "paramNames": [
+                                "fee"
+                            ],
+                            "returns": [],
+                            "sighash": "1efa4ec0",
+                            "sourceBytes": {
+                                "begin": 412,
+                                "size": 394
+                            },
+                            "stateMutability": "payable",
+                            "visibility": "public"
+                        }
+                    },
+                    "0xf196e50002": {
+                        "canonicalId": "lib/openzeppelin-contracts/contracts/math/SafeMath.sol|SafeMath",
+                        "declaringContract": "SafeMath",
+                        "method": {
+                            "contractName": "SafeMath",
+                            "fullArgs": [
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "uint256",
+                                        "type": "Primitive"
+                                    }
+                                },
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "uint256",
+                                        "type": "Primitive"
+                                    }
+                                }
+                            ],
+                            "isLibrary": true,
+                            "name": "add",
+                            "notpayable": true,
+                            "originalFile": "lib/openzeppelin-contracts/contracts/math/SafeMath.sol",
+                            "paramNames": [
+                                "a",
+                                "b"
+                            ],
+                            "returns": [
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "uint256",
+                                        "type": "Primitive"
+                                    }
+                                }
+                            ],
+                            "sighash": "0",
+                            "sourceBytes": {
+                                "begin": 834,
+                                "size": 176
+                            },
+                            "stateMutability": "pure",
+                            "visibility": "internal"
+                        }
+                    },
+                    "0xf196e50003": {
+                        "canonicalId": "lib/openzeppelin-contracts/contracts/math/SafeMath.sol|SafeMath",
+                        "declaringContract": "SafeMath",
+                        "method": {
+                            "contractName": "SafeMath",
+                            "fullArgs": [
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "uint256",
+                                        "type": "Primitive"
+                                    }
+                                },
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "uint256",
+                                        "type": "Primitive"
+                                    }
+                                }
+                            ],
+                            "isLibrary": true,
+                            "name": "sub",
+                            "notpayable": true,
+                            "originalFile": "lib/openzeppelin-contracts/contracts/math/SafeMath.sol",
+                            "paramNames": [
+                                "a",
+                                "b"
+                            ],
+                            "returns": [
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "uint256",
+                                        "type": "Primitive"
+                                    }
+                                }
+                            ],
+                            "sighash": "0",
+                            "sourceBytes": {
+                                "begin": 1274,
+                                "size": 134
+                            },
+                            "stateMutability": "pure",
+                            "visibility": "internal"
+                        }
+                    },
+                    "0xf196e50004": {
+                        "canonicalId": "lib/openzeppelin-contracts/contracts/math/SafeMath.sol|SafeMath",
+                        "declaringContract": "SafeMath",
+                        "method": {
+                            "contractName": "SafeMath",
+                            "fullArgs": [
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "uint256",
+                                        "type": "Primitive"
+                                    }
+                                },
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "uint256",
+                                        "type": "Primitive"
+                                    }
+                                }
+                            ],
+                            "isLibrary": true,
+                            "name": "div",
+                            "notpayable": true,
+                            "originalFile": "lib/openzeppelin-contracts/contracts/math/SafeMath.sol",
+                            "paramNames": [
+                                "a",
+                                "b"
+                            ],
+                            "returns": [
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "uint256",
+                                        "type": "Primitive"
+                                    }
+                                }
+                            ],
+                            "sighash": "0",
+                            "sourceBytes": {
+                                "begin": 3033,
+                                "size": 130
+                            },
+                            "stateMutability": "pure",
+                            "visibility": "internal"
+                        }
+                    },
+                    "0xf196e50005": {
+                        "canonicalId": "lib/openzeppelin-contracts/contracts/math/SafeMath.sol|SafeMath",
+                        "declaringContract": "SafeMath",
+                        "method": {
+                            "contractName": "SafeMath",
+                            "fullArgs": [
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "uint256",
+                                        "type": "Primitive"
+                                    }
+                                },
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "uint256",
+                                        "type": "Primitive"
+                                    }
+                                },
+                                {
+                                    "location": "memory",
+                                    "typeDesc": {
+                                        "type": "StringType"
+                                    }
+                                }
+                            ],
+                            "isLibrary": true,
+                            "name": "sub",
+                            "notpayable": true,
+                            "originalFile": "lib/openzeppelin-contracts/contracts/math/SafeMath.sol",
+                            "paramNames": [
+                                "a",
+                                "b",
+                                "errorMessage"
+                            ],
+                            "returns": [
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "uint256",
+                                        "type": "Primitive"
+                                    }
+                                }
+                            ],
+                            "sighash": "0",
+                            "sourceBytes": {
+                                "begin": 1692,
+                                "size": 187
+                            },
+                            "stateMutability": "pure",
+                            "visibility": "internal"
+                        }
+                    },
+                    "0xf196e50006": {
+                        "canonicalId": "lib/openzeppelin-contracts/contracts/math/SafeMath.sol|SafeMath",
+                        "declaringContract": "SafeMath",
+                        "method": {
+                            "contractName": "SafeMath",
+                            "fullArgs": [
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "uint256",
+                                        "type": "Primitive"
+                                    }
+                                },
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "uint256",
+                                        "type": "Primitive"
+                                    }
+                                }
+                            ],
+                            "isLibrary": true,
+                            "name": "mul",
+                            "notpayable": true,
+                            "originalFile": "lib/openzeppelin-contracts/contracts/math/SafeMath.sol",
+                            "paramNames": [
+                                "a",
+                                "b"
+                            ],
+                            "returns": [
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "uint256",
+                                        "type": "Primitive"
+                                    }
+                                }
+                            ],
+                            "sighash": "0",
+                            "sourceBytes": {
+                                "begin": 2119,
+                                "size": 459
+                            },
+                            "stateMutability": "pure",
+                            "visibility": "internal"
+                        }
+                    },
+                    "0xf196e50007": {
+                        "canonicalId": "lib/openzeppelin-contracts/contracts/math/SafeMath.sol|SafeMath",
+                        "declaringContract": "SafeMath",
+                        "method": {
+                            "contractName": "SafeMath",
+                            "fullArgs": [
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "uint256",
+                                        "type": "Primitive"
+                                    }
+                                },
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "uint256",
+                                        "type": "Primitive"
+                                    }
+                                },
+                                {
+                                    "location": "memory",
+                                    "typeDesc": {
+                                        "type": "StringType"
+                                    }
+                                }
+                            ],
+                            "isLibrary": true,
+                            "name": "div",
+                            "notpayable": true,
+                            "originalFile": "lib/openzeppelin-contracts/contracts/math/SafeMath.sol",
+                            "paramNames": [
+                                "a",
+                                "b",
+                                "errorMessage"
+                            ],
+                            "returns": [
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "uint256",
+                                        "type": "Primitive"
+                                    }
+                                }
+                            ],
+                            "sighash": "0",
+                            "sourceBytes": {
+                                "begin": 3638,
+                                "size": 338
+                            },
+                            "stateMutability": "pure",
+                            "visibility": "internal"
+                        }
+                    },
+                    "0xf196e50008": {
+                        "canonicalId": "lib/openzeppelin-contracts/contracts/math/SafeMath.sol|SafeMath",
+                        "declaringContract": "SafeMath",
+                        "method": {
+                            "contractName": "SafeMath",
+                            "fullArgs": [
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "uint256",
+                                        "type": "Primitive"
+                                    }
+                                },
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "uint256",
+                                        "type": "Primitive"
+                                    }
+                                }
+                            ],
+                            "isLibrary": true,
+                            "name": "mod",
+                            "notpayable": true,
+                            "originalFile": "lib/openzeppelin-contracts/contracts/math/SafeMath.sol",
+                            "paramNames": [
+                                "a",
+                                "b"
+                            ],
+                            "returns": [
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "uint256",
+                                        "type": "Primitive"
+                                    }
+                                }
+                            ],
+                            "sighash": "0",
+                            "sourceBytes": {
+                                "begin": 4420,
+                                "size": 128
+                            },
+                            "stateMutability": "pure",
+                            "visibility": "internal"
+                        }
+                    },
+                    "0xf196e50009": {
+                        "canonicalId": "lib/openzeppelin-contracts/contracts/math/SafeMath.sol|SafeMath",
+                        "declaringContract": "SafeMath",
+                        "method": {
+                            "contractName": "SafeMath",
+                            "fullArgs": [
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "uint256",
+                                        "type": "Primitive"
+                                    }
+                                },
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "uint256",
+                                        "type": "Primitive"
+                                    }
+                                },
+                                {
+                                    "location": "memory",
+                                    "typeDesc": {
+                                        "type": "StringType"
+                                    }
+                                }
+                            ],
+                            "isLibrary": true,
+                            "name": "mod",
+                            "notpayable": true,
+                            "originalFile": "lib/openzeppelin-contracts/contracts/math/SafeMath.sol",
+                            "paramNames": [
+                                "a",
+                                "b",
+                                "errorMessage"
+                            ],
+                            "returns": [
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "uint256",
+                                        "type": "Primitive"
+                                    }
+                                }
+                            ],
+                            "sighash": "0",
+                            "sourceBytes": {
+                                "begin": 5012,
+                                "size": 163
+                            },
+                            "stateMutability": "pure",
+                            "visibility": "internal"
+                        }
+                    },
+                    "0xf196e5000a": {
+                        "canonicalId": "lib/openzeppelin-contracts/contracts/utils/Address.sol|Address",
+                        "declaringContract": "Address",
+                        "method": {
+                            "contractName": "Address",
+                            "fullArgs": [
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "address",
+                                        "type": "Primitive"
+                                    }
+                                }
+                            ],
+                            "isLibrary": true,
+                            "name": "isContract",
+                            "notpayable": true,
+                            "originalFile": "lib/openzeppelin-contracts/contracts/utils/Address.sol",
+                            "paramNames": [
+                                "account"
+                            ],
+                            "returns": [
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "bool",
+                                        "type": "Primitive"
+                                    }
+                                }
+                            ],
+                            "sighash": "0",
+                            "sourceBytes": {
+                                "begin": 685,
+                                "size": 610
+                            },
+                            "stateMutability": "view",
+                            "visibility": "internal"
+                        }
+                    },
+                    "0xf196e5000b": {
+                        "canonicalId": "lib/openzeppelin-contracts/contracts/utils/Address.sol|Address",
+                        "declaringContract": "Address",
+                        "method": {
+                            "contractName": "Address",
+                            "fullArgs": [
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "address",
+                                        "type": "Primitive"
+                                    }
+                                },
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "uint256",
+                                        "type": "Primitive"
+                                    }
+                                }
+                            ],
+                            "isLibrary": true,
+                            "name": "sendValue",
+                            "notpayable": true,
+                            "originalFile": "lib/openzeppelin-contracts/contracts/utils/Address.sol",
+                            "paramNames": [
+                                "recipient",
+                                "amount"
+                            ],
+                            "returns": [],
+                            "sighash": "0",
+                            "sourceBytes": {
+                                "begin": 2212,
+                                "size": 391
+                            },
+                            "stateMutability": "nonpayable",
+                            "visibility": "internal"
+                        }
+                    }
+                },
+                "is_static_address": false,
+                "lang": "Solidity",
+                "localAssignments": {
+                    "1": {
+                        "lhs": "amountToBeRepaid",
+                        "sourceLoc": {
+                            "begin": "533",
+                            "len": "45",
+                            "source": "0"
+                        }
+                    },
+                    "2": {
+                        "lhs": "c",
+                        "sourceLoc": {
+                            "begin": "911",
+                            "len": "17",
+                            "source": "1"
+                        }
+                    },
+                    "3": {
+                        "lhs": "c",
+                        "sourceLoc": {
+                            "begin": "1836",
+                            "len": "17",
+                            "source": "1"
+                        }
+                    },
+                    "4": {
+                        "lhs": "c",
+                        "sourceLoc": {
+                            "begin": "2469",
+                            "len": "17",
+                            "source": "1"
+                        }
+                    },
+                    "5": {
+                        "lhs": "c",
+                        "sourceLoc": {
+                            "begin": "3847",
+                            "len": "17",
+                            "source": "1"
+                        }
+                    },
+                    "6": {
+                        "lhs": "codehash",
+                        "sourceLoc": {
+                            "begin": "1003",
+                            "len": "16",
+                            "source": "2"
+                        }
+                    },
+                    "7": {
+                        "lhs": "accountHash",
+                        "sourceLoc": {
+                            "begin": "1029",
+                            "len": "88",
+                            "source": "2"
+                        }
+                    },
+                    "8": {
+                        "lhs": "success,_",
+                        "sourceLoc": {
+                            "begin": "2454",
+                            "len": "54",
+                            "source": "2"
+                        }
+                    }
+                },
+                "methods": [
+                    {
+                        "contractName": "FlashLoanReceiver",
+                        "fullArgs": [
+                            {
+                                "location": "stack",
+                                "typeDesc": {
+                                    "primitiveName": "address",
+                                    "type": "Primitive"
+                                }
+                            }
+                        ],
+                        "isLibrary": false,
+                        "name": "constructor",
+                        "notpayable": true,
+                        "originalFile": "contracts/naive-receiver/FlashLoanReceiver.sol",
+                        "paramNames": [
+                            "poolAddress"
+                        ],
+                        "returns": [],
+                        "sighash": "0",
+                        "sourceBytes": {
+                            "begin": 270,
+                            "size": 83
+                        },
+                        "stateMutability": "nonpayable",
+                        "visibility": "public"
+                    },
+                    {
+                        "contractName": "FlashLoanReceiver",
+                        "fullArgs": [
+                            {
+                                "location": "stack",
+                                "typeDesc": {
+                                    "primitiveName": "uint256",
+                                    "type": "Primitive"
+                                }
+                            }
+                        ],
+                        "isLibrary": false,
+                        "name": "receiveEther",
+                        "notpayable": false,
+                        "originalFile": "contracts/naive-receiver/FlashLoanReceiver.sol",
+                        "paramNames": [
+                            "fee"
+                        ],
+                        "returns": [],
+                        "sighash": "1efa4ec0",
+                        "sourceBytes": {
+                            "begin": 412,
+                            "size": 394
+                        },
+                        "stateMutability": "payable",
+                        "visibility": "public"
+                    }
+                ],
+                "name": "FlashLoanReceiver",
+                "original_file": "contracts/naive-receiver/FlashLoanReceiver.sol",
+                "solidityTypes": [],
+                "sourceBytes": {
+                    "begin": 130,
+                    "size": 861
+                },
+                "srcmap": "130:1558:0:-:0;;;;;;;;;;;;;;;;;;;;;;;;;;;;412:833;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;:::i;:::-;;;549:13;481:66;474:89;639:1;571:66;564:77;717:1;649:66;642:77;795:3;727:66;720:79;832:4;;;;;;;;;;818:18;;:10;:18;;;810:50;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;871:24;898:18;912:3;898:9;:13;;:18;;;;:::i;:::-;871:45;;1000:16;933:66;926:91;1061:16;1036:21;:41;;1028:77;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;1124:31;:29;:31::i;:::-;1206:32;1221:16;1206:4;;;;;;;;;;:14;;;;:32;;;;:::i;:::-;412:833;;:::o;834:598:1:-;892:7;988:13;920:66;913:89;1078:1;1010:66;1003:77;1156:1;1088:66;1081:77;1234:1;1166:66;1159:77;1247:9;1263:1;1259;:5;1247:17;;1348:1;1281:66;1274:76;1373:1;1368;:6;;1360:46;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;1424:1;1417:8;;;834:598;;;;:::o;1310:311:0:-;1447:13;1379:66;1372:89;1537:1;1469:66;1462:77;1615:1;1547:66;1540:77;1370:249::o;2743:818:2:-;2901:13;2833:66;2826:89;2991:1;2923:66;2916:77;3069:1;3001:66;2994:77;3147:6;3079:66;3072:82;3198:6;3173:21;:31;;3165:73;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;3327:12;3345:9;:14;;3368:6;3345:35;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;3326:54;;;3464:1;3397:66;3390:76;3484:7;3476:78;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;2743:818;;;:::o",
+                "storageLayout": {
+                    "storage": [
+                        {
+                            "astId": 11,
+                            "contract": "/Users/chingtat/Desktop/auditing/damn-vulnerable-defi/.certora_internal/25_09_07_06_39_22_788/.certora_sources/contracts/naive-receiver/FlashLoanReceiver.sol:FlashLoanReceiver",
+                            "descriptor": {
+                                "annotations": [
+                                    {
+                                        "numberOfBytes": "20",
+                                        "type": "StorageAnnotation"
+                                    }
+                                ],
+                                "primitiveName": "address",
+                                "type": "Primitive"
+                            },
+                            "label": "pool",
+                            "offset": 0,
+                            "slot": "0",
+                            "type": "t_address_payable"
+                        }
+                    ],
+                    "types": {
+                        "t_address_payable": {
+                            "encoding": "inplace",
+                            "label": "address payable",
+                            "numberOfBytes": "20"
+                        }
+                    }
+                },
+                "transientStorageLayout": null,
+                "varmap": ""
+            }
+        ],
+        "legacyStructLinking": {},
+        "library_addresses": [],
+        "origSourceDir": ".pre_autofinders.0",
+        "primary_contract": "FlashLoanReceiver",
+        "primary_contract_address": "00000000ce4604a0000000000000000000000003",
+        "prototypeFor": [],
+        "sdc_name": "FlashLoanReceiver.sol_0",
+        "sourceDir": ".post_autofinders.0",
+        "srclist": {
+            "0": "contracts/naive-receiver/FlashLoanReceiver.sol",
+            "1": "lib/openzeppelin-contracts/contracts/math/SafeMath.sol",
+            "2": "lib/openzeppelin-contracts/contracts/utils/Address.sol"
+        },
+        "state": {
+            "0": "00000000ce4604a000000000000000000000000a"
+        },
+        "structLinkingInfo": {}
+    },
+    "NaiveReceiverLenderPool_00000000ce4604a000000000000000000000000a": {
+        "contracts": [
+            {
+                "address": "00000000ce4604a000000000000000000000000a",
+                "allMethods": [
+                    {
+                        "contractName": "NaiveReceiverLenderPool",
+                        "fullArgs": [],
+                        "isLibrary": false,
+                        "name": "fixedFee",
+                        "notpayable": true,
+                        "originalFile": "contracts/naive-receiver/NaiveReceiverLenderPool.sol",
+                        "paramNames": [],
+                        "returns": [
+                            {
+                                "location": "stack",
+                                "typeDesc": {
+                                    "primitiveName": "uint256",
+                                    "type": "Primitive"
+                                }
+                            }
+                        ],
+                        "sighash": "91792d5b",
+                        "sourceBytes": {
+                            "begin": 394,
+                            "size": 85
+                        },
+                        "stateMutability": "pure",
+                        "visibility": "external"
+                    },
+                    {
+                        "contractName": "NaiveReceiverLenderPool",
+                        "fullArgs": [
+                            {
+                                "location": "stack",
+                                "typeDesc": {
+                                    "primitiveName": "address",
+                                    "type": "Primitive"
+                                }
+                            },
+                            {
+                                "location": "stack",
+                                "typeDesc": {
+                                    "primitiveName": "uint256",
+                                    "type": "Primitive"
+                                }
+                            }
+                        ],
+                        "isLibrary": false,
+                        "name": "flashLoan",
+                        "notpayable": true,
+                        "originalFile": "contracts/naive-receiver/NaiveReceiverLenderPool.sol",
+                        "paramNames": [
+                            "borrower",
+                            "borrowAmount"
+                        ],
+                        "returns": [],
+                        "sighash": "9d9e465c",
+                        "sourceBytes": {
+                            "begin": 485,
+                            "size": 765
+                        },
+                        "stateMutability": "nonpayable",
+                        "visibility": "external"
+                    }
+                ],
+                "bytecode": "60806040526004361061002d5760003560e01c806391792d5b146100395780639d9e465c1461006457610034565b3661003457005b600080fd5b34801561004557600080fd5b5061004e6100bf565b6040518082815260200191505060405180910390f35b34801561007057600080fd5b506100bd6004803603604081101561008757600080fd5b81019080803573ffffffffffffffffffffffffffffffffffffffff169060200190929190803590602001909291905050506100cf565b005b6000670de0b6b3a7640000905090565b60008054906101000a900460ff1661014f576040517f08c379a000000000000000000000000000000000000000000000000000000000815260040180806020018281038252601f8152602001807f5265656e7472616e637947756172643a207265656e7472616e742063616c6c0081525060200191505060405180910390fd5b60008060006101000a81548160ff0219169083151502179055506000479050807fffffff6e4604afefe123321beef1b02fffffffffffffffffffffffff000000015281811015610207576040517f08c379a00000000000000000000000000000000000000000000000000000000081526004018080602001828103825260168152602001807f4e6f7420656e6f7567682045544820696e20706f6f6c0000000000000000000081525060200191505060405180910390fd5b6102268373ffffffffffffffffffffffffffffffffffffffff16610510565b61027b576040517f08c379a00000000000000000000000000000000000000000000000000000000081526004018080602001828103825260248152602001806107756024913960400191505060405180910390fd5b60008373ffffffffffffffffffffffffffffffffffffffff1683670de0b6b3a7640000604051602401808281526020019150506040516020818303038152906040527f1efa4ec0000000000000000000000000000000000000000000000000000000007bffffffffffffffffffffffffffffffffffffffffffffffffffffffff19166020820180517bffffffffffffffffffffffffffffffffffffffffffffffffffffffff83818316178352505050506040518082805190602001908083835b6020831061035e578051825260208201915060208101905060208303925061033b565b6001836020036101000a03801982511681845116808217855250505050505090500191505060006040518083038185875af1925050503d80600081146103c0576040519150601f19603f3d011682016040523d82523d6000602084013e6103c5565b606091505b5050905060007fffffff6e4604afefe123321beef1b02fffffffffffffffffffffffff000100025280610460576040517f08c379a00000000000000000000000000000000000000000000000000000000081526004018080602001828103825260148152602001807f45787465726e616c2063616c6c206661696c656400000000000000000000000081525060200191505060405180910390fd5b61047b670de0b6b3a76400008361063590919063ffffffff16565b4710156104f0576040517f08c379a00000000000000000000000000000000000000000000000000000000081526004018080602001828103825260208152602001807f466c617368206c6f616e206861736e2774206265656e2070616964206261636b81525060200191505060405180910390fd5b505060016000806101000a81548160ff0219169083151502179055505050565b600064f196e500147fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff001400005260017fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff001400015260017fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff0014000552817fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff00146000526000807fffffff6e4604afefe123321beef1b02fffffffffffffffffffffffff000000075260007fc5d2460186f7233c927e7db2dcc703c0e500b653ca82273b7bfad8045d85a47060001b9050807fffffff6e4604afefe123321beef1b02fffffffffffffffffffffffff0000000852833f915080821415801561062c57506000801b8214155b92505050919050565b600064f196e5000c7fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000c00005260027fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000c00015260097fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000c000552817fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000c60015260008284019050807fffffff6e4604afefe123321beef1b02fffffffffffffffffffffffff00000003528381101561076a576040517f08c379a000000000000000000000000000000000000000000000000000000000815260040180806020018281038252601b8152602001807f536166654d6174683a206164646974696f6e206f766572666c6f77000000000081525060200191505060405180910390fd5b809150509291505056fe426f72726f776572206d7573742062652061206465706c6f79656420636f6e7472616374a2646970667358221220d4ca4b6798b4c81f667f309baea847626447e67e9518eac92430bf9441e9b40a64736f6c634300060c0033",
+                "compilerName": "solc",
+                "compilerParameters": {
+                    "optimizerOn": false,
+                    "optimizerRuns": null,
+                    "type": "SolcParameters",
+                    "viaIR": false
+                },
+                "compilerVersion": "0.6.12",
+                "constructorBytecode": "608060405234801561001057600080fd5b5060016000806101000a81548160ff0219169083151502179055506107ce8061003a6000396000f3fe60806040526004361061002d5760003560e01c806391792d5b146100395780639d9e465c1461006457610034565b3661003457005b600080fd5b34801561004557600080fd5b5061004e6100bf565b6040518082815260200191505060405180910390f35b34801561007057600080fd5b506100bd6004803603604081101561008757600080fd5b81019080803573ffffffffffffffffffffffffffffffffffffffff169060200190929190803590602001909291905050506100cf565b005b6000670de0b6b3a7640000905090565b60008054906101000a900460ff1661014f576040517f08c379a000000000000000000000000000000000000000000000000000000000815260040180806020018281038252601f8152602001807f5265656e7472616e637947756172643a207265656e7472616e742063616c6c0081525060200191505060405180910390fd5b60008060006101000a81548160ff0219169083151502179055506000479050807fffffff6e4604afefe123321beef1b02fffffffffffffffffffffffff000000015281811015610207576040517f08c379a00000000000000000000000000000000000000000000000000000000081526004018080602001828103825260168152602001807f4e6f7420656e6f7567682045544820696e20706f6f6c0000000000000000000081525060200191505060405180910390fd5b6102268373ffffffffffffffffffffffffffffffffffffffff16610510565b61027b576040517f08c379a00000000000000000000000000000000000000000000000000000000081526004018080602001828103825260248152602001806107756024913960400191505060405180910390fd5b60008373ffffffffffffffffffffffffffffffffffffffff1683670de0b6b3a7640000604051602401808281526020019150506040516020818303038152906040527f1efa4ec0000000000000000000000000000000000000000000000000000000007bffffffffffffffffffffffffffffffffffffffffffffffffffffffff19166020820180517bffffffffffffffffffffffffffffffffffffffffffffffffffffffff83818316178352505050506040518082805190602001908083835b6020831061035e578051825260208201915060208101905060208303925061033b565b6001836020036101000a03801982511681845116808217855250505050505090500191505060006040518083038185875af1925050503d80600081146103c0576040519150601f19603f3d011682016040523d82523d6000602084013e6103c5565b606091505b5050905060007fffffff6e4604afefe123321beef1b02fffffffffffffffffffffffff000100025280610460576040517f08c379a00000000000000000000000000000000000000000000000000000000081526004018080602001828103825260148152602001807f45787465726e616c2063616c6c206661696c656400000000000000000000000081525060200191505060405180910390fd5b61047b670de0b6b3a76400008361063590919063ffffffff16565b4710156104f0576040517f08c379a00000000000000000000000000000000000000000000000000000000081526004018080602001828103825260208152602001807f466c617368206c6f616e206861736e2774206265656e2070616964206261636b81525060200191505060405180910390fd5b505060016000806101000a81548160ff0219169083151502179055505050565b600064f196e500147fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff001400005260017fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff001400015260017fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff0014000552817fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff00146000526000807fffffff6e4604afefe123321beef1b02fffffffffffffffffffffffff000000075260007fc5d2460186f7233c927e7db2dcc703c0e500b653ca82273b7bfad8045d85a47060001b9050807fffffff6e4604afefe123321beef1b02fffffffffffffffffffffffff0000000852833f915080821415801561062c57506000801b8214155b92505050919050565b600064f196e5000c7fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000c00005260027fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000c00015260097fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000c000552817fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000c60015260008284019050807fffffff6e4604afefe123321beef1b02fffffffffffffffffffffffff00000003528381101561076a576040517f08c379a000000000000000000000000000000000000000000000000000000000815260040180806020018281038252601b8152602001807f536166654d6174683a206164646974696f6e206f766572666c6f77000000000081525060200191505060405180910390fd5b809150509291505056fe426f72726f776572206d7573742062652061206465706c6f79656420636f6e7472616374a2646970667358221220d4ca4b6798b4c81f667f309baea847626447e67e9518eac92430bf9441e9b40a64736f6c634300060c0033",
+                "constructorSrcmap": "190:1311:0:-:0;;;;;;;;;;;;;1298:4:3;1284:11;;:18;;;;;;;;;;;;;;;;;;190:1311:0;;;;;;",
+                "extensionContracts": [],
+                "file": "contracts/naive-receiver/NaiveReceiverLenderPool.sol",
+                "immutables": [],
+                "internalFunctionHarnesses": {},
+                "internalFunctionStarts": [],
+                "internalFunctions": {
+                    "0xf196e5000c": {
+                        "canonicalId": "lib/openzeppelin-contracts/contracts/math/SafeMath.sol|SafeMath",
+                        "declaringContract": "SafeMath",
+                        "method": {
+                            "contractName": "SafeMath",
+                            "fullArgs": [
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "uint256",
+                                        "type": "Primitive"
+                                    }
+                                },
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "uint256",
+                                        "type": "Primitive"
+                                    }
+                                }
+                            ],
+                            "isLibrary": true,
+                            "name": "add",
+                            "notpayable": true,
+                            "originalFile": "lib/openzeppelin-contracts/contracts/math/SafeMath.sol",
+                            "paramNames": [
+                                "a",
+                                "b"
+                            ],
+                            "returns": [
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "uint256",
+                                        "type": "Primitive"
+                                    }
+                                }
+                            ],
+                            "sighash": "0",
+                            "sourceBytes": {
+                                "begin": 834,
+                                "size": 176
+                            },
+                            "stateMutability": "pure",
+                            "visibility": "internal"
+                        }
+                    },
+                    "0xf196e5000d": {
+                        "canonicalId": "lib/openzeppelin-contracts/contracts/math/SafeMath.sol|SafeMath",
+                        "declaringContract": "SafeMath",
+                        "method": {
+                            "contractName": "SafeMath",
+                            "fullArgs": [
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "uint256",
+                                        "type": "Primitive"
+                                    }
+                                },
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "uint256",
+                                        "type": "Primitive"
+                                    }
+                                }
+                            ],
+                            "isLibrary": true,
+                            "name": "sub",
+                            "notpayable": true,
+                            "originalFile": "lib/openzeppelin-contracts/contracts/math/SafeMath.sol",
+                            "paramNames": [
+                                "a",
+                                "b"
+                            ],
+                            "returns": [
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "uint256",
+                                        "type": "Primitive"
+                                    }
+                                }
+                            ],
+                            "sighash": "0",
+                            "sourceBytes": {
+                                "begin": 1274,
+                                "size": 134
+                            },
+                            "stateMutability": "pure",
+                            "visibility": "internal"
+                        }
+                    },
+                    "0xf196e5000e": {
+                        "canonicalId": "lib/openzeppelin-contracts/contracts/math/SafeMath.sol|SafeMath",
+                        "declaringContract": "SafeMath",
+                        "method": {
+                            "contractName": "SafeMath",
+                            "fullArgs": [
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "uint256",
+                                        "type": "Primitive"
+                                    }
+                                },
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "uint256",
+                                        "type": "Primitive"
+                                    }
+                                }
+                            ],
+                            "isLibrary": true,
+                            "name": "div",
+                            "notpayable": true,
+                            "originalFile": "lib/openzeppelin-contracts/contracts/math/SafeMath.sol",
+                            "paramNames": [
+                                "a",
+                                "b"
+                            ],
+                            "returns": [
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "uint256",
+                                        "type": "Primitive"
+                                    }
+                                }
+                            ],
+                            "sighash": "0",
+                            "sourceBytes": {
+                                "begin": 3033,
+                                "size": 130
+                            },
+                            "stateMutability": "pure",
+                            "visibility": "internal"
+                        }
+                    },
+                    "0xf196e5000f": {
+                        "canonicalId": "lib/openzeppelin-contracts/contracts/math/SafeMath.sol|SafeMath",
+                        "declaringContract": "SafeMath",
+                        "method": {
+                            "contractName": "SafeMath",
+                            "fullArgs": [
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "uint256",
+                                        "type": "Primitive"
+                                    }
+                                },
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "uint256",
+                                        "type": "Primitive"
+                                    }
+                                },
+                                {
+                                    "location": "memory",
+                                    "typeDesc": {
+                                        "type": "StringType"
+                                    }
+                                }
+                            ],
+                            "isLibrary": true,
+                            "name": "sub",
+                            "notpayable": true,
+                            "originalFile": "lib/openzeppelin-contracts/contracts/math/SafeMath.sol",
+                            "paramNames": [
+                                "a",
+                                "b",
+                                "errorMessage"
+                            ],
+                            "returns": [
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "uint256",
+                                        "type": "Primitive"
+                                    }
+                                }
+                            ],
+                            "sighash": "0",
+                            "sourceBytes": {
+                                "begin": 1692,
+                                "size": 187
+                            },
+                            "stateMutability": "pure",
+                            "visibility": "internal"
+                        }
+                    },
+                    "0xf196e50010": {
+                        "canonicalId": "lib/openzeppelin-contracts/contracts/math/SafeMath.sol|SafeMath",
+                        "declaringContract": "SafeMath",
+                        "method": {
+                            "contractName": "SafeMath",
+                            "fullArgs": [
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "uint256",
+                                        "type": "Primitive"
+                                    }
+                                },
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "uint256",
+                                        "type": "Primitive"
+                                    }
+                                }
+                            ],
+                            "isLibrary": true,
+                            "name": "mul",
+                            "notpayable": true,
+                            "originalFile": "lib/openzeppelin-contracts/contracts/math/SafeMath.sol",
+                            "paramNames": [
+                                "a",
+                                "b"
+                            ],
+                            "returns": [
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "uint256",
+                                        "type": "Primitive"
+                                    }
+                                }
+                            ],
+                            "sighash": "0",
+                            "sourceBytes": {
+                                "begin": 2119,
+                                "size": 459
+                            },
+                            "stateMutability": "pure",
+                            "visibility": "internal"
+                        }
+                    },
+                    "0xf196e50011": {
+                        "canonicalId": "lib/openzeppelin-contracts/contracts/math/SafeMath.sol|SafeMath",
+                        "declaringContract": "SafeMath",
+                        "method": {
+                            "contractName": "SafeMath",
+                            "fullArgs": [
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "uint256",
+                                        "type": "Primitive"
+                                    }
+                                },
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "uint256",
+                                        "type": "Primitive"
+                                    }
+                                },
+                                {
+                                    "location": "memory",
+                                    "typeDesc": {
+                                        "type": "StringType"
+                                    }
+                                }
+                            ],
+                            "isLibrary": true,
+                            "name": "div",
+                            "notpayable": true,
+                            "originalFile": "lib/openzeppelin-contracts/contracts/math/SafeMath.sol",
+                            "paramNames": [
+                                "a",
+                                "b",
+                                "errorMessage"
+                            ],
+                            "returns": [
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "uint256",
+                                        "type": "Primitive"
+                                    }
+                                }
+                            ],
+                            "sighash": "0",
+                            "sourceBytes": {
+                                "begin": 3638,
+                                "size": 338
+                            },
+                            "stateMutability": "pure",
+                            "visibility": "internal"
+                        }
+                    },
+                    "0xf196e50012": {
+                        "canonicalId": "lib/openzeppelin-contracts/contracts/math/SafeMath.sol|SafeMath",
+                        "declaringContract": "SafeMath",
+                        "method": {
+                            "contractName": "SafeMath",
+                            "fullArgs": [
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "uint256",
+                                        "type": "Primitive"
+                                    }
+                                },
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "uint256",
+                                        "type": "Primitive"
+                                    }
+                                }
+                            ],
+                            "isLibrary": true,
+                            "name": "mod",
+                            "notpayable": true,
+                            "originalFile": "lib/openzeppelin-contracts/contracts/math/SafeMath.sol",
+                            "paramNames": [
+                                "a",
+                                "b"
+                            ],
+                            "returns": [
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "uint256",
+                                        "type": "Primitive"
+                                    }
+                                }
+                            ],
+                            "sighash": "0",
+                            "sourceBytes": {
+                                "begin": 4420,
+                                "size": 128
+                            },
+                            "stateMutability": "pure",
+                            "visibility": "internal"
+                        }
+                    },
+                    "0xf196e50013": {
+                        "canonicalId": "lib/openzeppelin-contracts/contracts/math/SafeMath.sol|SafeMath",
+                        "declaringContract": "SafeMath",
+                        "method": {
+                            "contractName": "SafeMath",
+                            "fullArgs": [
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "uint256",
+                                        "type": "Primitive"
+                                    }
+                                },
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "uint256",
+                                        "type": "Primitive"
+                                    }
+                                },
+                                {
+                                    "location": "memory",
+                                    "typeDesc": {
+                                        "type": "StringType"
+                                    }
+                                }
+                            ],
+                            "isLibrary": true,
+                            "name": "mod",
+                            "notpayable": true,
+                            "originalFile": "lib/openzeppelin-contracts/contracts/math/SafeMath.sol",
+                            "paramNames": [
+                                "a",
+                                "b",
+                                "errorMessage"
+                            ],
+                            "returns": [
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "uint256",
+                                        "type": "Primitive"
+                                    }
+                                }
+                            ],
+                            "sighash": "0",
+                            "sourceBytes": {
+                                "begin": 5012,
+                                "size": 163
+                            },
+                            "stateMutability": "pure",
+                            "visibility": "internal"
+                        }
+                    },
+                    "0xf196e50014": {
+                        "canonicalId": "lib/openzeppelin-contracts/contracts/utils/Address.sol|Address",
+                        "declaringContract": "Address",
+                        "method": {
+                            "contractName": "Address",
+                            "fullArgs": [
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "address",
+                                        "type": "Primitive"
+                                    }
+                                }
+                            ],
+                            "isLibrary": true,
+                            "name": "isContract",
+                            "notpayable": true,
+                            "originalFile": "lib/openzeppelin-contracts/contracts/utils/Address.sol",
+                            "paramNames": [
+                                "account"
+                            ],
+                            "returns": [
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "bool",
+                                        "type": "Primitive"
+                                    }
+                                }
+                            ],
+                            "sighash": "0",
+                            "sourceBytes": {
+                                "begin": 685,
+                                "size": 610
+                            },
+                            "stateMutability": "view",
+                            "visibility": "internal"
+                        }
+                    },
+                    "0xf196e50015": {
+                        "canonicalId": "lib/openzeppelin-contracts/contracts/utils/Address.sol|Address",
+                        "declaringContract": "Address",
+                        "method": {
+                            "contractName": "Address",
+                            "fullArgs": [
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "address",
+                                        "type": "Primitive"
+                                    }
+                                },
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "uint256",
+                                        "type": "Primitive"
+                                    }
+                                }
+                            ],
+                            "isLibrary": true,
+                            "name": "sendValue",
+                            "notpayable": true,
+                            "originalFile": "lib/openzeppelin-contracts/contracts/utils/Address.sol",
+                            "paramNames": [
+                                "recipient",
+                                "amount"
+                            ],
+                            "returns": [],
+                            "sighash": "0",
+                            "sourceBytes": {
+                                "begin": 2212,
+                                "size": 391
+                            },
+                            "stateMutability": "nonpayable",
+                            "visibility": "internal"
+                        }
+                    }
+                },
+                "is_static_address": false,
+                "lang": "Solidity",
+                "localAssignments": {
+                    "1": {
+                        "lhs": "balanceBefore",
+                        "sourceLoc": {
+                            "begin": "585",
+                            "len": "45",
+                            "source": "0"
+                        }
+                    },
+                    "2": {
+                        "lhs": "success,_",
+                        "sourceLoc": {
+                            "begin": "860",
+                            "len": "182",
+                            "source": "0"
+                        }
+                    },
+                    "3": {
+                        "lhs": "c",
+                        "sourceLoc": {
+                            "begin": "911",
+                            "len": "17",
+                            "source": "1"
+                        }
+                    },
+                    "4": {
+                        "lhs": "c",
+                        "sourceLoc": {
+                            "begin": "1836",
+                            "len": "17",
+                            "source": "1"
+                        }
+                    },
+                    "5": {
+                        "lhs": "c",
+                        "sourceLoc": {
+                            "begin": "2469",
+                            "len": "17",
+                            "source": "1"
+                        }
+                    },
+                    "6": {
+                        "lhs": "c",
+                        "sourceLoc": {
+                            "begin": "3847",
+                            "len": "17",
+                            "source": "1"
+                        }
+                    },
+                    "7": {
+                        "lhs": "codehash",
+                        "sourceLoc": {
+                            "begin": "1003",
+                            "len": "16",
+                            "source": "2"
+                        }
+                    },
+                    "8": {
+                        "lhs": "accountHash",
+                        "sourceLoc": {
+                            "begin": "1029",
+                            "len": "88",
+                            "source": "2"
+                        }
+                    },
+                    "9": {
+                        "lhs": "success,_",
+                        "sourceLoc": {
+                            "begin": "2454",
+                            "len": "54",
+                            "source": "2"
+                        }
+                    }
+                },
+                "methods": [
+                    {
+                        "contractName": "NaiveReceiverLenderPool",
+                        "fullArgs": [],
+                        "isLibrary": false,
+                        "name": "fixedFee",
+                        "notpayable": true,
+                        "originalFile": "contracts/naive-receiver/NaiveReceiverLenderPool.sol",
+                        "paramNames": [],
+                        "returns": [
+                            {
+                                "location": "stack",
+                                "typeDesc": {
+                                    "primitiveName": "uint256",
+                                    "type": "Primitive"
+                                }
+                            }
+                        ],
+                        "sighash": "91792d5b",
+                        "sourceBytes": {
+                            "begin": 394,
+                            "size": 85
+                        },
+                        "stateMutability": "pure",
+                        "visibility": "external"
+                    },
+                    {
+                        "contractName": "NaiveReceiverLenderPool",
+                        "fullArgs": [
+                            {
+                                "location": "stack",
+                                "typeDesc": {
+                                    "primitiveName": "address",
+                                    "type": "Primitive"
+                                }
+                            },
+                            {
+                                "location": "stack",
+                                "typeDesc": {
+                                    "primitiveName": "uint256",
+                                    "type": "Primitive"
+                                }
+                            }
+                        ],
+                        "isLibrary": false,
+                        "name": "flashLoan",
+                        "notpayable": true,
+                        "originalFile": "contracts/naive-receiver/NaiveReceiverLenderPool.sol",
+                        "paramNames": [
+                            "borrower",
+                            "borrowAmount"
+                        ],
+                        "returns": [],
+                        "sighash": "9d9e465c",
+                        "sourceBytes": {
+                            "begin": 485,
+                            "size": 765
+                        },
+                        "stateMutability": "nonpayable",
+                        "visibility": "external"
+                    }
+                ],
+                "name": "NaiveReceiverLenderPool",
+                "original_file": "contracts/naive-receiver/NaiveReceiverLenderPool.sol",
+                "solidityTypes": [],
+                "sourceBytes": {
+                    "begin": 190,
+                    "size": 1127
+                },
+                "srcmap": "190:1311:0:-:0;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;394:85;;;;;;;;;;;;;:::i;:::-;;;;;;;;;;;;;;;;;;;485:949;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;:::i;:::-;;394:85;437:7;349;456:16;;394:85;:::o;485:949::-;1797:11:3;;;;;;;;;;1789:55;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;1933:5;1919:11;;:19;;;;;;;;;;;;;;;;;;585:21:0::1;609;585:45;;714:13;647:66;640:88;763:12;746:13;:29;;738:64;;;;;;;;;;;;;;;;;;;;;;;;;;;::::0;::::1;;;;;;;;;;;;;822:30;830:8;822:28;;;:30::i;:::-;814:79;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;959:12;977:8;:13;;998:12;349:7;1025:105;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;977:163;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;958:182;;;1224:1;1157:66;1150:76;1244:7;1236:40;;;;;;;;;;;;;;;;;;;;;;;;;;;::::0;::::1;;;;;;;;;;;;;1341:28;349:7;1341:13;:17;;:28;;;;:::i;:::-;1316:21;:53;;1295:132;;;;;;;;;;;;;;;;;;;;;;;;;;;::::0;::::1;;;;;;;;;;;;;1949:1:3;;2107:4:::0;2093:11;;:18;;;;;;;;;;;;;;;;;;485:949:0;;:::o;685:1141:2:-;745:4;838:13;770:66;763:89;928:1;860:66;853:77;1006:1;938:66;931:77;1084:7;1016:66;1009:83;1345:16;1445:8;1378:66;1371:83;1464:19;1486:66;1464:88;;;;1636:11;1569:66;1562:86;1749:7;1737:20;1725:32;;1788:11;1776:8;:23;;:42;;;;;1815:3;1803:15;;:8;:15;;1776:42;1768:51;;;;685:1141;;;:::o;834:598:1:-;892:7;988:13;920:66;913:89;1078:1;1010:66;1003:77;1156:1;1088:66;1081:77;1234:1;1166:66;1159:77;1247:9;1263:1;1259;:5;1247:17;;1348:1;1281:66;1274:76;1373:1;1368;:6;;1360:46;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;1424:1;1417:8;;;834:598;;;;:::o",
+                "storageLayout": {
+                    "storage": [
+                        {
+                            "astId": 379,
+                            "contract": "/Users/chingtat/Desktop/auditing/damn-vulnerable-defi/.certora_internal/25_09_07_06_39_22_788/.certora_sources/contracts/naive-receiver/NaiveReceiverLenderPool.sol:NaiveReceiverLenderPool",
+                            "descriptor": {
+                                "annotations": [
+                                    {
+                                        "numberOfBytes": "1",
+                                        "type": "StorageAnnotation"
+                                    }
+                                ],
+                                "primitiveName": "bool",
+                                "type": "Primitive"
+                            },
+                            "label": "_notEntered",
+                            "offset": 0,
+                            "slot": "0",
+                            "type": "t_bool"
+                        }
+                    ],
+                    "types": {
+                        "t_bool": {
+                            "encoding": "inplace",
+                            "label": "bool",
+                            "numberOfBytes": "1"
+                        }
+                    }
+                },
+                "transientStorageLayout": null,
+                "varmap": ""
+            }
+        ],
+        "legacyStructLinking": {},
+        "library_addresses": [],
+        "origSourceDir": ".pre_autofinders.1",
+        "primary_contract": "NaiveReceiverLenderPool",
+        "primary_contract_address": "00000000ce4604a000000000000000000000000a",
+        "prototypeFor": [],
+        "sdc_name": "NaiveReceiverLenderPool.sol_1",
+        "sourceDir": ".post_autofinders.1",
+        "srclist": {
+            "0": "contracts/naive-receiver/NaiveReceiverLenderPool.sol",
+            "1": "lib/openzeppelin-contracts/contracts/math/SafeMath.sol",
+            "2": "lib/openzeppelin-contracts/contracts/utils/Address.sol",
+            "3": "lib/openzeppelin-contracts/contracts/utils/ReentrancyGuard.sol"
+        },
+        "state": {},
+        "structLinkingInfo": {}
+    }
+}

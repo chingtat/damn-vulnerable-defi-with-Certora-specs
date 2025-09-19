@@ -1,0 +1,15 @@
+Saving last configuration file to .certora_internal/25_09_16_07_19_36_356/run.conf
+There is no TAC file. Going to script CertoraProver/certoraBuild.py to main_with_args()
+main build cache key computed based on {'files': ['contracts/compromised/DamnValuableNFT.sol', 'contracts/compromised/Exchange.sol', 'contracts/compromised/TrustfulOracle.sol', 'contracts/compromised/TrustfulOracleInitializer.sol'], 'link': ['Exchange:oracle=TrustfulOracle', 'Exchange:token=DamnValuableNFT'], 'package_version_for_build_cache': 'certora-cli 8.1.1', 'packages': ['@openzeppelin=lib/openzeppelin-contracts'], 'packages_path': 'node_modules', 'solc': 'solc', 'solc_allow_path': 'contracts', 'test_condition': 'True'}
+Creating dir /Users/chingtat/Desktop/auditing/damn-vulnerable-defi/.certora_internal/25_09_16_07_19_36_356/.certora_config
+In /Users/chingtat/Desktop/auditing/damn-vulnerable-defi/certora/specs/compromised.spec, found the imports: []
+copying spec file /Users/chingtat/Desktop/auditing/damn-vulnerable-defi/certora/specs/compromised.spec to /Users/chingtat/Desktop/auditing/damn-vulnerable-defi/.certora_internal/25_09_16_07_19_36_356/.certora_sources/.0_compromised.spec.spec
+writing /Users/chingtat/Desktop/auditing/damn-vulnerable-defi/.certora_internal/25_09_16_07_19_36_356/.certora_verify.json
+Failed to run Certora Prover locally. Please check the errors below for problems in the specifications (.spec files) or the prover_args defined in the .conf file.
+[main] ERROR ALWAYS - Found errors in certora/specs/compromised.spec:
+[main] ERROR ALWAYS - Error in spec file (compromised.spec:8:65): method must contain visibility annotation
+[main] ERROR ALWAYS - Error in spec file (compromised.spec:9:54): method must contain visibility annotation
+[main] ERROR ALWAYS - Error in spec file (compromised.spec:10:59): method must contain visibility annotation
+[main] ERROR ALWAYS - Error in spec file (compromised.spec:11:70): method must contain visibility annotation
+[main] ERROR ALWAYS - Error in spec file (compromised.spec:12:36): method must contain visibility annotation
+build failed

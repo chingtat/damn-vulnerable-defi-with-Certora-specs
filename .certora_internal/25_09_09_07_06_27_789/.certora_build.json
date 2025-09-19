@@ -1,0 +1,359 @@
+{
+    "SideEntranceLenderPool_00000000ce4604a0000000000000000000000004": {
+        "contracts": [
+            {
+                "address": "00000000ce4604a0000000000000000000000004",
+                "allMethods": [
+                    {
+                        "contractName": "SideEntranceLenderPool",
+                        "fullArgs": [],
+                        "isLibrary": false,
+                        "name": "deposit",
+                        "notpayable": false,
+                        "originalFile": "contracts/side-entrance/SideEntranceLenderPool.sol",
+                        "paramNames": [],
+                        "returns": [],
+                        "sighash": "d0e30db0",
+                        "sourceBytes": {
+                            "begin": 288,
+                            "size": 86
+                        },
+                        "stateMutability": "payable",
+                        "visibility": "external"
+                    },
+                    {
+                        "contractName": "SideEntranceLenderPool",
+                        "fullArgs": [
+                            {
+                                "location": "stack",
+                                "typeDesc": {
+                                    "primitiveName": "uint256",
+                                    "type": "Primitive"
+                                }
+                            }
+                        ],
+                        "isLibrary": false,
+                        "name": "flashLoan",
+                        "notpayable": true,
+                        "originalFile": "contracts/side-entrance/SideEntranceLenderPool.sol",
+                        "paramNames": [
+                            "amount"
+                        ],
+                        "returns": [],
+                        "sighash": "9ab603b9",
+                        "sourceBytes": {
+                            "begin": 561,
+                            "size": 358
+                        },
+                        "stateMutability": "nonpayable",
+                        "visibility": "external"
+                    },
+                    {
+                        "contractName": "SideEntranceLenderPool",
+                        "fullArgs": [],
+                        "isLibrary": false,
+                        "name": "withdraw",
+                        "notpayable": true,
+                        "originalFile": "contracts/side-entrance/SideEntranceLenderPool.sol",
+                        "paramNames": [],
+                        "returns": [],
+                        "sighash": "3ccfd60b",
+                        "sourceBytes": {
+                            "begin": 380,
+                            "size": 175
+                        },
+                        "stateMutability": "nonpayable",
+                        "visibility": "external"
+                    }
+                ],
+                "bytecode": "6080604052600436106100345760003560e01c80633ccfd60b146100395780639ab603b914610050578063d0e30db01461008b575b600080fd5b34801561004557600080fd5b5061004e610095565b005b34801561005c57600080fd5b506100896004803603602081101561007357600080fd5b810190808035906020019092919050505061016b565b005b6100936102e4565b005b60008060003373ffffffffffffffffffffffffffffffffffffffff1673ffffffffffffffffffffffffffffffffffffffff168152602001908152602001600020549050807fffffff6e4604afefe123321beef1b02fffffffffffffffffffffffff000000015260008060003373ffffffffffffffffffffffffffffffffffffffff1673ffffffffffffffffffffffffffffffffffffffff16815260200190815260200160002081905550610168813373ffffffffffffffffffffffffffffffffffffffff1661033290919063ffffffff16565b50565b6000479050807fffffff6e4604afefe123321beef1b02fffffffffffffffffffffffff000000025281811015610209576040517f08c379a00000000000000000000000000000000000000000000000000000000081526004018080602001828103825260198152602001807f4e6f7420656e6f7567682045544820696e2062616c616e63650000000000000081525060200191505060405180910390fd5b3373ffffffffffffffffffffffffffffffffffffffff166361461954836040518263ffffffff1660e01b81526004016000604051808303818588803b15801561025157600080fd5b505af1158015610265573d6000803e3d6000fd5b5050505050804710156102e0576040517f08c379a00000000000000000000000000000000000000000000000000000000081526004018080602001828103825260208152602001807f466c617368206c6f616e206861736e2774206265656e2070616964206261636b81525060200191505060405180910390fd5b5050565b346000803373ffffffffffffffffffffffffffffffffffffffff1673ffffffffffffffffffffffffffffffffffffffff16815260200190815260200160002060008282540192505081905550565b64f196e500017fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000100005260027fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000100015260097fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff0001000552807fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff00016001528047101561043b576040517f08c379a000000000000000000000000000000000000000000000000000000000815260040180806020018281038252601d8152602001807f416464726573733a20696e73756666696369656e742062616c616e636500000081525060200191505060405180910390fd5b60008273ffffffffffffffffffffffffffffffffffffffff168260405180600001905060006040518083038185875af1925050503d806000811461049b576040519150601f19603f3d011682016040523d82523d6000602084013e6104a0565b606091505b5050905060007fffffff6e4604afefe123321beef1b02fffffffffffffffffffffffff00010005528061051e576040517f08c379a000000000000000000000000000000000000000000000000000000000815260040180806020018281038252603a815260200180610524603a913960400191505060405180910390fd5b50505056fe416464726573733a20756e61626c6520746f2073656e642076616c75652c20726563697069656e74206d61792068617665207265766572746564a2646970667358221220f015d107fd7d6211278e20abc0763679ccf7add5f1188765371576905163e40f64736f6c634300060c0033",
+                "compilerName": "solc",
+                "compilerParameters": {
+                    "optimizerOn": false,
+                    "optimizerRuns": null,
+                    "type": "SolcParameters",
+                    "viaIR": false
+                },
+                "compilerVersion": "0.6.12",
+                "constructorBytecode": "608060405234801561001057600080fd5b50610593806100206000396000f3fe6080604052600436106100345760003560e01c80633ccfd60b146100395780639ab603b914610050578063d0e30db01461008b575b600080fd5b34801561004557600080fd5b5061004e610095565b005b34801561005c57600080fd5b506100896004803603602081101561007357600080fd5b810190808035906020019092919050505061016b565b005b6100936102e4565b005b60008060003373ffffffffffffffffffffffffffffffffffffffff1673ffffffffffffffffffffffffffffffffffffffff168152602001908152602001600020549050807fffffff6e4604afefe123321beef1b02fffffffffffffffffffffffff000000015260008060003373ffffffffffffffffffffffffffffffffffffffff1673ffffffffffffffffffffffffffffffffffffffff16815260200190815260200160002081905550610168813373ffffffffffffffffffffffffffffffffffffffff1661033290919063ffffffff16565b50565b6000479050807fffffff6e4604afefe123321beef1b02fffffffffffffffffffffffff000000025281811015610209576040517f08c379a00000000000000000000000000000000000000000000000000000000081526004018080602001828103825260198152602001807f4e6f7420656e6f7567682045544820696e2062616c616e63650000000000000081525060200191505060405180910390fd5b3373ffffffffffffffffffffffffffffffffffffffff166361461954836040518263ffffffff1660e01b81526004016000604051808303818588803b15801561025157600080fd5b505af1158015610265573d6000803e3d6000fd5b5050505050804710156102e0576040517f08c379a00000000000000000000000000000000000000000000000000000000081526004018080602001828103825260208152602001807f466c617368206c6f616e206861736e2774206265656e2070616964206261636b81525060200191505060405180910390fd5b5050565b346000803373ffffffffffffffffffffffffffffffffffffffff1673ffffffffffffffffffffffffffffffffffffffff16815260200190815260200160002060008282540192505081905550565b64f196e500017fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000100005260027fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000100015260097fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff0001000552807fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff00016001528047101561043b576040517f08c379a000000000000000000000000000000000000000000000000000000000815260040180806020018281038252601d8152602001807f416464726573733a20696e73756666696369656e742062616c616e636500000081525060200191505060405180910390fd5b60008273ffffffffffffffffffffffffffffffffffffffff168260405180600001905060006040518083038185875af1925050503d806000811461049b576040519150601f19603f3d011682016040523d82523d6000602084013e6104a0565b606091505b5050905060007fffffff6e4604afefe123321beef1b02fffffffffffffffffffffffff00010005528061051e576040517f08c379a000000000000000000000000000000000000000000000000000000000815260040180806020018281038252603a815260200180610524603a913960400191505060405180910390fd5b50505056fe416464726573733a20756e61626c6520746f2073656e642076616c75652c20726563697069656e74206d61792068617665207265766572746564a2646970667358221220f015d107fd7d6211278e20abc0763679ccf7add5f1188765371576905163e40f64736f6c634300060c0033",
+                "constructorSrcmap": "158:962:0:-:0;;;;;;;;;;;;;;;;;;;",
+                "extensionContracts": [],
+                "file": "contracts/side-entrance/SideEntranceLenderPool.sol",
+                "immutables": [],
+                "internalFunctionHarnesses": {},
+                "internalFunctionStarts": [],
+                "internalFunctions": {
+                    "0xf196e50000": {
+                        "canonicalId": "lib/openzeppelin-contracts/contracts/utils/Address.sol|Address",
+                        "declaringContract": "Address",
+                        "method": {
+                            "contractName": "Address",
+                            "fullArgs": [
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "address",
+                                        "type": "Primitive"
+                                    }
+                                }
+                            ],
+                            "isLibrary": true,
+                            "name": "isContract",
+                            "notpayable": true,
+                            "originalFile": "lib/openzeppelin-contracts/contracts/utils/Address.sol",
+                            "paramNames": [
+                                "account"
+                            ],
+                            "returns": [
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "bool",
+                                        "type": "Primitive"
+                                    }
+                                }
+                            ],
+                            "sighash": "0",
+                            "sourceBytes": {
+                                "begin": 685,
+                                "size": 610
+                            },
+                            "stateMutability": "view",
+                            "visibility": "internal"
+                        }
+                    },
+                    "0xf196e50001": {
+                        "canonicalId": "lib/openzeppelin-contracts/contracts/utils/Address.sol|Address",
+                        "declaringContract": "Address",
+                        "method": {
+                            "contractName": "Address",
+                            "fullArgs": [
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "address",
+                                        "type": "Primitive"
+                                    }
+                                },
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "uint256",
+                                        "type": "Primitive"
+                                    }
+                                }
+                            ],
+                            "isLibrary": true,
+                            "name": "sendValue",
+                            "notpayable": true,
+                            "originalFile": "lib/openzeppelin-contracts/contracts/utils/Address.sol",
+                            "paramNames": [
+                                "recipient",
+                                "amount"
+                            ],
+                            "returns": [],
+                            "sighash": "0",
+                            "sourceBytes": {
+                                "begin": 2212,
+                                "size": 391
+                            },
+                            "stateMutability": "nonpayable",
+                            "visibility": "internal"
+                        }
+                    }
+                },
+                "is_static_address": false,
+                "lang": "Solidity",
+                "localAssignments": {
+                    "1": {
+                        "lhs": "amountToWithdraw",
+                        "sourceLoc": {
+                            "begin": "419",
+                            "len": "47",
+                            "source": "0"
+                        }
+                    },
+                    "2": {
+                        "lhs": "balanceBefore",
+                        "sourceLoc": {
+                            "begin": "615",
+                            "len": "45",
+                            "source": "0"
+                        }
+                    },
+                    "3": {
+                        "lhs": "codehash",
+                        "sourceLoc": {
+                            "begin": "1003",
+                            "len": "16",
+                            "source": "1"
+                        }
+                    },
+                    "4": {
+                        "lhs": "accountHash",
+                        "sourceLoc": {
+                            "begin": "1029",
+                            "len": "88",
+                            "source": "1"
+                        }
+                    },
+                    "5": {
+                        "lhs": "success,_",
+                        "sourceLoc": {
+                            "begin": "2454",
+                            "len": "54",
+                            "source": "1"
+                        }
+                    }
+                },
+                "methods": [
+                    {
+                        "contractName": "SideEntranceLenderPool",
+                        "fullArgs": [],
+                        "isLibrary": false,
+                        "name": "deposit",
+                        "notpayable": false,
+                        "originalFile": "contracts/side-entrance/SideEntranceLenderPool.sol",
+                        "paramNames": [],
+                        "returns": [],
+                        "sighash": "d0e30db0",
+                        "sourceBytes": {
+                            "begin": 288,
+                            "size": 86
+                        },
+                        "stateMutability": "payable",
+                        "visibility": "external"
+                    },
+                    {
+                        "contractName": "SideEntranceLenderPool",
+                        "fullArgs": [
+                            {
+                                "location": "stack",
+                                "typeDesc": {
+                                    "primitiveName": "uint256",
+                                    "type": "Primitive"
+                                }
+                            }
+                        ],
+                        "isLibrary": false,
+                        "name": "flashLoan",
+                        "notpayable": true,
+                        "originalFile": "contracts/side-entrance/SideEntranceLenderPool.sol",
+                        "paramNames": [
+                            "amount"
+                        ],
+                        "returns": [],
+                        "sighash": "9ab603b9",
+                        "sourceBytes": {
+                            "begin": 561,
+                            "size": 358
+                        },
+                        "stateMutability": "nonpayable",
+                        "visibility": "external"
+                    },
+                    {
+                        "contractName": "SideEntranceLenderPool",
+                        "fullArgs": [],
+                        "isLibrary": false,
+                        "name": "withdraw",
+                        "notpayable": true,
+                        "originalFile": "contracts/side-entrance/SideEntranceLenderPool.sol",
+                        "paramNames": [],
+                        "returns": [],
+                        "sighash": "3ccfd60b",
+                        "sourceBytes": {
+                            "begin": 380,
+                            "size": 175
+                        },
+                        "stateMutability": "nonpayable",
+                        "visibility": "external"
+                    }
+                ],
+                "name": "SideEntranceLenderPool",
+                "original_file": "contracts/side-entrance/SideEntranceLenderPool.sol",
+                "solidityTypes": [],
+                "sourceBytes": {
+                    "begin": 158,
+                    "size": 763
+                },
+                "srcmap": "158:962:0:-:0;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;380:276;;;;;;;;;;;;;:::i;:::-;;662:456;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;:::i;:::-;;288:86;;;:::i;:::-;;380:276;419:24;446:8;:20;455:10;446:20;;;;;;;;;;;;;;;;419:47;;550:16;483:66;476:91;600:1;577:8;:20;586:10;577:20;;;;;;;;;;;;;;;:24;;;;611:38;632:16;611:10;:20;;;;:38;;;;:::i;:::-;380:276;:::o;662:456::-;716:21;740;716:45;;845:13;778:66;771:88;894:6;877:13;:23;;869:61;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;973:10;949:43;;;1000:6;949:60;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;1053:13;1028:21;:38;;1020:83;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;662:456;;:::o;288:86::-;358:9;334:8;:20;343:10;334:20;;;;;;;;;;;;;;;;:33;;;;;;;;;;;288:86::o;2743:818:1:-;2901:13;2833:66;2826:89;2991:1;2923:66;2916:77;3069:1;3001:66;2994:77;3147:6;3079:66;3072:82;3198:6;3173:21;:31;;3165:73;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;3327:12;3345:9;:14;;3368:6;3345:35;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;3326:54;;;3464:1;3397:66;3390:76;3484:7;3476:78;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;2743:818;;;:::o",
+                "storageLayout": {
+                    "storage": [
+                        {
+                            "astId": 13,
+                            "contract": "/Users/chingtat/Desktop/auditing/damn-vulnerable-defi/.certora_internal/25_09_09_07_06_27_789/.certora_sources/contracts/side-entrance/SideEntranceLenderPool.sol:SideEntranceLenderPool",
+                            "descriptor": {
+                                "annotations": [
+                                    {
+                                        "numberOfBytes": "32",
+                                        "type": "StorageAnnotation"
+                                    }
+                                ],
+                                "mappingKeyType": {
+                                    "annotations": [
+                                        {
+                                            "numberOfBytes": "20",
+                                            "type": "StorageAnnotation"
+                                        }
+                                    ],
+                                    "primitiveName": "address",
+                                    "type": "Primitive"
+                                },
+                                "mappingValueType": {
+                                    "annotations": [
+                                        {
+                                            "numberOfBytes": "32",
+                                            "type": "StorageAnnotation"
+                                        }
+                                    ],
+                                    "primitiveName": "uint256",
+                                    "type": "Primitive"
+                                },
+                                "type": "Mapping"
+                            },
+                            "label": "balances",
+                            "offset": 0,
+                            "slot": "0",
+                            "type": "t_mapping(t_address,t_uint256)"
+                        }
+                    ],
+                    "types": {
+                        "t_address": {
+                            "encoding": "inplace",
+                            "label": "address",
+                            "numberOfBytes": "20"
+                        },
+                        "t_mapping(t_address,t_uint256)": {
+                            "encoding": "mapping",
+                            "key": "t_address",
+                            "label": "mapping(address => uint256)",
+                            "numberOfBytes": "32",
+                            "value": "t_uint256"
+                        },
+                        "t_uint256": {
+                            "encoding": "inplace",
+                            "label": "uint256",
+                            "numberOfBytes": "32"
+                        }
+                    }
+                },
+                "transientStorageLayout": null,
+                "varmap": ""
+            }
+        ],
+        "legacyStructLinking": {},
+        "library_addresses": [],
+        "origSourceDir": ".pre_autofinders.0",
+        "primary_contract": "SideEntranceLenderPool",
+        "primary_contract_address": "00000000ce4604a0000000000000000000000004",
+        "prototypeFor": [],
+        "sdc_name": "SideEntranceLenderPool.sol_0",
+        "sourceDir": ".post_autofinders.0",
+        "srclist": {
+            "0": "contracts/side-entrance/SideEntranceLenderPool.sol",
+            "1": "lib/openzeppelin-contracts/contracts/utils/Address.sol"
+        },
+        "state": {},
+        "structLinkingInfo": {}
+    }
+}

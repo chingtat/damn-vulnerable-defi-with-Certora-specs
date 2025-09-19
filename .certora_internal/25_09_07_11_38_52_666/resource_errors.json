@@ -1,0 +1,13 @@
+{
+    "topics": [
+        {
+            "name": "type_check",
+            "messages": [
+                {
+                    "message": "Error in spec file (truster.spec:16:84): Syntax error: unexpected token near `DISPATCHER`",
+                    "location": []
+                }
+            ]
+        }
+    ]
+}

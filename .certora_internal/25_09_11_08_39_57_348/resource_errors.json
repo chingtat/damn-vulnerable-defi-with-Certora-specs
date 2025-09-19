@@ -1,0 +1,13 @@
+{
+    "topics": [
+        {
+            "name": "type_check",
+            "messages": [
+                {
+                    "message": "Error in spec file (the-rewarder-modular.spec:405:15): Syntax error: unexpected token near `;`",
+                    "location": []
+                }
+            ]
+        }
+    ]
+}

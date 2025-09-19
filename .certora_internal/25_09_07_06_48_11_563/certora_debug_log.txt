@@ -1,0 +1,154 @@
+Saving last configuration file to .certora_internal/25_09_07_06_48_11_563/run.conf
+There is no TAC file. Going to script CertoraProver/certoraBuild.py to main_with_args()
+main build cache key computed based on {'files': ['contracts/naive-receiver/FlashLoanReceiver.sol', 'contracts/naive-receiver/NaiveReceiverLenderPool.sol'], 'link': ['FlashLoanReceiver:pool=NaiveReceiverLenderPool'], 'package_version_for_build_cache': 'certora-cli 8.1.1', 'packages': ['@openzeppelin=lib/openzeppelin-contracts'], 'packages_path': 'node_modules', 'solc': 'solc', 'solc_allow_path': 'contracts', 'test_condition': 'True'}
+Creating dir /Users/chingtat/Desktop/auditing/damn-vulnerable-defi/.certora_internal/25_09_07_06_48_11_563/.certora_config
+In /Users/chingtat/Desktop/auditing/damn-vulnerable-defi/certora/specs/naive-receiver.spec, found the imports: []
+copying spec file /Users/chingtat/Desktop/auditing/damn-vulnerable-defi/certora/specs/naive-receiver.spec to /Users/chingtat/Desktop/auditing/damn-vulnerable-defi/.certora_internal/25_09_07_06_48_11_563/.certora_sources/.0_naive-receiver.spec.spec
+writing /Users/chingtat/Desktop/auditing/damn-vulnerable-defi/.certora_internal/25_09_07_06_48_11_563/.certora_verify.json
+
+building file contracts/naive-receiver/FlashLoanReceiver.sol
+Running cmd solc --version
+stdout, stderr = .certora_internal/25_09_07_06_48_11_563/.certora_config/version_check_solc.stdout, .certora_internal/25_09_07_06_48_11_563/.certora_config/version_check_solc.stderr
+Exitcode 0
+Solc run solc --version time: 0.2142
+Running cmd solc -o ".certora_internal/25_09_07_06_48_11_563/.certora_config/FlashLoanReceiver.sol_0/" --overwrite --allow-paths "contracts",.,"lib/openzeppelin-contracts" --standard-json
+stdout, stderr = .certora_internal/25_09_07_06_48_11_563/.certora_config/FlashLoanReceiver.sol_0.standard.stdout.json, .certora_internal/25_09_07_06_48_11_563/.certora_config/FlashLoanReceiver.sol_0.standard.stderr.json
+Exitcode 0
+Solc run solc -o ".certora_internal/25_09_07_06_48_11_563/.certora_config/FlashLoanReceiver.sol_0/" --overwrite --allow-paths "contracts",.,"lib/openzeppelin-contracts" --standard-json time: 0.2028
+reading standard json data from .certora_internal/25_09_07_06_48_11_563/.certora_config/FlashLoanReceiver.sol_0.standard.stdout.json
+collecting worklist for /Users/chingtat/Desktop/auditing/damn-vulnerable-defi/contracts/naive-receiver/FlashLoanReceiver.sol
+Processing dependencies from file /Users/chingtat/Desktop/auditing/damn-vulnerable-defi/contracts/naive-receiver/FlashLoanReceiver.sol
+available keys: dict_keys(['/Users/chingtat/Desktop/auditing/damn-vulnerable-defi/contracts/naive-receiver/FlashLoanReceiver.sol', 'lib/openzeppelin-contracts/contracts/math/SafeMath.sol', 'lib/openzeppelin-contracts/contracts/utils/Address.sol'])
+Adding internal link ref /Users/chingtat/Desktop/auditing/damn-vulnerable-defi/lib/openzeppelin-contracts/contracts/utils/Address.sol to worklist
+Adding internal link ref /Users/chingtat/Desktop/auditing/damn-vulnerable-defi/lib/openzeppelin-contracts/contracts/math/SafeMath.sol to worklist
+Processing dependencies from file /Users/chingtat/Desktop/auditing/damn-vulnerable-defi/lib/openzeppelin-contracts/contracts/math/SafeMath.sol
+available keys: dict_keys(['/Users/chingtat/Desktop/auditing/damn-vulnerable-defi/contracts/naive-receiver/FlashLoanReceiver.sol', 'lib/openzeppelin-contracts/contracts/math/SafeMath.sol', 'lib/openzeppelin-contracts/contracts/utils/Address.sol'])
+Processing dependencies from file /Users/chingtat/Desktop/auditing/damn-vulnerable-defi/lib/openzeppelin-contracts/contracts/utils/Address.sol
+available keys: dict_keys(['/Users/chingtat/Desktop/auditing/damn-vulnerable-defi/contracts/naive-receiver/FlashLoanReceiver.sol', 'lib/openzeppelin-contracts/contracts/math/SafeMath.sol', 'lib/openzeppelin-contracts/contracts/utils/Address.sol'])
+Contracts in FlashLoanReceiver.sol_0 (file contracts/naive-receiver/FlashLoanReceiver.sol): ['FlashLoanReceiver']
+Contracts with their chosen addresses: [(274184521717934524641157099916833587200, '/Users/chingtat/Desktop/auditing/damn-vulnerable-defi/contracts/naive-receiver/FlashLoanReceiver.sol:FlashLoanReceiver'), (274184521717934524641157099916833587201, 'lib/openzeppelin-contracts/contracts/math/SafeMath.sol:SafeMath'), (274184521717934524641157099916833587202, 'lib/openzeppelin-contracts/contracts/utils/Address.sol:Address')]
+Working on contract FlashLoanReceiver
+Working on contract FlashLoanReceiver
+Working on contract SafeMath
+Working on contract SafeMath
+Working on contract Address
+Working on contract Address
+For contracts of primary FlashLoanReceiver
+finding primary contract address of /Users/chingtat/Desktop/auditing/damn-vulnerable-defi/contracts/naive-receiver/FlashLoanReceiver.sol:FlashLoanReceiver in [(274184521717934524641157099916833587200, '/Users/chingtat/Desktop/auditing/damn-vulnerable-defi/contracts/naive-receiver/FlashLoanReceiver.sol:FlashLoanReceiver'), (274184521717934524641157099916833587201, 'lib/openzeppelin-contracts/contracts/math/SafeMath.sol:SafeMath'), (274184521717934524641157099916833587202, 'lib/openzeppelin-contracts/contracts/utils/Address.sol:Address')]
+Contracts in SDC FlashLoanReceiver.sol_0: ['FlashLoanReceiver', 'SafeMath', 'Address']
+Building source tree
+Copying /Users/chingtat/Desktop/auditing/damn-vulnerable-defi/foundry.toml to .certora_internal/25_09_07_06_48_11_563/.certora_sources/foundry.toml
+Copying /Users/chingtat/Desktop/auditing/damn-vulnerable-defi/contracts/naive-receiver/FlashLoanReceiver.sol to .certora_internal/25_09_07_06_48_11_563/.certora_sources/contracts/naive-receiver/FlashLoanReceiver.sol
+Copying /Users/chingtat/Desktop/auditing/damn-vulnerable-defi/remappings.txt to .certora_internal/25_09_07_06_48_11_563/.certora_sources/remappings.txt
+Copying /Users/chingtat/Desktop/auditing/damn-vulnerable-defi/contracts/naive-receiver/NaiveReceiverLenderPool.sol to .certora_internal/25_09_07_06_48_11_563/.certora_sources/contracts/naive-receiver/NaiveReceiverLenderPool.sol
+Copying /Users/chingtat/Desktop/auditing/damn-vulnerable-defi/certora/specs/naive-receiver.spec to .certora_internal/25_09_07_06_48_11_563/.certora_sources/certora/specs/naive-receiver.spec
+Copying /Users/chingtat/Desktop/auditing/damn-vulnerable-defi/lib/openzeppelin-contracts/contracts/math/SafeMath.sol to .certora_internal/25_09_07_06_48_11_563/.certora_sources/lib/openzeppelin-contracts/contracts/math/SafeMath.sol
+Copying /Users/chingtat/Desktop/auditing/damn-vulnerable-defi/package.json to .certora_internal/25_09_07_06_48_11_563/.certora_sources/package.json
+Copying /Users/chingtat/Desktop/auditing/damn-vulnerable-defi/lib/openzeppelin-contracts/contracts/utils/Address.sol to .certora_internal/25_09_07_06_48_11_563/.certora_sources/lib/openzeppelin-contracts/contracts/utils/Address.sol
+Copying /Users/chingtat/Desktop/auditing/damn-vulnerable-defi/certora/config/naive-receiver.conf to .certora_internal/25_09_07_06_48_11_563/.certora_sources/certora/config/naive-receiver.conf
+Backing up current .certora_sources to .certora_internal/25_09_07_06_48_11_563/.certora_sources/.pre_autofinders.0
+Running cmd solc -o ".certora_internal/25_09_07_06_48_11_563/.certora_config/FlashLoanReceiver.sol_0/" --overwrite --allow-paths "/Users/chingtat/Desktop/auditing/damn-vulnerable-defi/.certora_internal/25_09_07_06_48_11_563/.certora_sources/contracts",.,"lib/openzeppelin-contracts" --standard-json
+stdout, stderr = .certora_internal/25_09_07_06_48_11_563/.certora_config/FlashLoanReceiver.sol_0.standard.stdout.json, .certora_internal/25_09_07_06_48_11_563/.certora_config/FlashLoanReceiver.sol_0.standard.stderr.json
+Exitcode 0
+Solc run solc -o ".certora_internal/25_09_07_06_48_11_563/.certora_config/FlashLoanReceiver.sol_0/" --overwrite --allow-paths "/Users/chingtat/Desktop/auditing/damn-vulnerable-defi/.certora_internal/25_09_07_06_48_11_563/.certora_sources/contracts",.,"lib/openzeppelin-contracts" --standard-json time: 0.222
+reading standard json data from .certora_internal/25_09_07_06_48_11_563/.certora_config/FlashLoanReceiver.sol_0.standard.stdout.json
+collecting worklist for /Users/chingtat/Desktop/auditing/damn-vulnerable-defi/.certora_internal/25_09_07_06_48_11_563/.certora_sources/contracts/naive-receiver/FlashLoanReceiver.sol
+Processing dependencies from file /Users/chingtat/Desktop/auditing/damn-vulnerable-defi/.certora_internal/25_09_07_06_48_11_563/.certora_sources/contracts/naive-receiver/FlashLoanReceiver.sol
+available keys: dict_keys(['/Users/chingtat/Desktop/auditing/damn-vulnerable-defi/.certora_internal/25_09_07_06_48_11_563/.certora_sources/contracts/naive-receiver/FlashLoanReceiver.sol', 'lib/openzeppelin-contracts/contracts/math/SafeMath.sol', 'lib/openzeppelin-contracts/contracts/utils/Address.sol'])
+Adding internal link ref /Users/chingtat/Desktop/auditing/damn-vulnerable-defi/lib/openzeppelin-contracts/contracts/utils/Address.sol to worklist
+Adding internal link ref /Users/chingtat/Desktop/auditing/damn-vulnerable-defi/lib/openzeppelin-contracts/contracts/math/SafeMath.sol to worklist
+Processing dependencies from file /Users/chingtat/Desktop/auditing/damn-vulnerable-defi/lib/openzeppelin-contracts/contracts/math/SafeMath.sol
+available keys: dict_keys(['/Users/chingtat/Desktop/auditing/damn-vulnerable-defi/.certora_internal/25_09_07_06_48_11_563/.certora_sources/contracts/naive-receiver/FlashLoanReceiver.sol', 'lib/openzeppelin-contracts/contracts/math/SafeMath.sol', 'lib/openzeppelin-contracts/contracts/utils/Address.sol'])
+Processing dependencies from file /Users/chingtat/Desktop/auditing/damn-vulnerable-defi/lib/openzeppelin-contracts/contracts/utils/Address.sol
+available keys: dict_keys(['/Users/chingtat/Desktop/auditing/damn-vulnerable-defi/.certora_internal/25_09_07_06_48_11_563/.certora_sources/contracts/naive-receiver/FlashLoanReceiver.sol', 'lib/openzeppelin-contracts/contracts/math/SafeMath.sol', 'lib/openzeppelin-contracts/contracts/utils/Address.sol'])
+Contracts in FlashLoanReceiver.sol_0 (file .certora_internal/25_09_07_06_48_11_563/.certora_sources/contracts/naive-receiver/FlashLoanReceiver.sol): ['FlashLoanReceiver']
+Contracts with their chosen addresses: [(274184521717934524641157099916833587203, '/Users/chingtat/Desktop/auditing/damn-vulnerable-defi/.certora_internal/25_09_07_06_48_11_563/.certora_sources/contracts/naive-receiver/FlashLoanReceiver.sol:FlashLoanReceiver'), (274184521717934524641157099916833587204, 'lib/openzeppelin-contracts/contracts/math/SafeMath.sol:SafeMath'), (274184521717934524641157099916833587205, 'lib/openzeppelin-contracts/contracts/utils/Address.sol:Address')]
+Working on contract FlashLoanReceiver
+Working on contract FlashLoanReceiver
+Working on contract SafeMath
+Working on contract SafeMath
+Working on contract Address
+Working on contract Address
+For contracts of primary FlashLoanReceiver
+finding primary contract address of /Users/chingtat/Desktop/auditing/damn-vulnerable-defi/.certora_internal/25_09_07_06_48_11_563/.certora_sources/contracts/naive-receiver/FlashLoanReceiver.sol:FlashLoanReceiver in [(274184521717934524641157099916833587203, '/Users/chingtat/Desktop/auditing/damn-vulnerable-defi/.certora_internal/25_09_07_06_48_11_563/.certora_sources/contracts/naive-receiver/FlashLoanReceiver.sol:FlashLoanReceiver'), (274184521717934524641157099916833587204, 'lib/openzeppelin-contracts/contracts/math/SafeMath.sol:SafeMath'), (274184521717934524641157099916833587205, 'lib/openzeppelin-contracts/contracts/utils/Address.sol:Address')]
+Contracts in SDC FlashLoanReceiver.sol_0: ['FlashLoanReceiver', 'SafeMath', 'Address']
+Backing up instrumented .certora_sources to .certora_internal/25_09_07_06_48_11_563/.certora_sources/.post_autofinders.0
+Rolling back .certora_sources to .certora_internal/25_09_07_06_48_11_563/.certora_sources/.pre_autofinders.0 version
+Libraries to add = []
+
+building file contracts/naive-receiver/NaiveReceiverLenderPool.sol
+Running cmd solc -o ".certora_internal/25_09_07_06_48_11_563/.certora_config/NaiveReceiverLenderPool.sol_1/" --overwrite --allow-paths "contracts",.,"lib/openzeppelin-contracts" --standard-json
+stdout, stderr = .certora_internal/25_09_07_06_48_11_563/.certora_config/NaiveReceiverLenderPool.sol_1.standard.stdout.json, .certora_internal/25_09_07_06_48_11_563/.certora_config/NaiveReceiverLenderPool.sol_1.standard.stderr.json
+Exitcode 0
+Solc run solc -o ".certora_internal/25_09_07_06_48_11_563/.certora_config/NaiveReceiverLenderPool.sol_1/" --overwrite --allow-paths "contracts",.,"lib/openzeppelin-contracts" --standard-json time: 0.2167
+reading standard json data from .certora_internal/25_09_07_06_48_11_563/.certora_config/NaiveReceiverLenderPool.sol_1.standard.stdout.json
+collecting worklist for /Users/chingtat/Desktop/auditing/damn-vulnerable-defi/contracts/naive-receiver/NaiveReceiverLenderPool.sol
+Processing dependencies from file /Users/chingtat/Desktop/auditing/damn-vulnerable-defi/contracts/naive-receiver/NaiveReceiverLenderPool.sol
+available keys: dict_keys(['/Users/chingtat/Desktop/auditing/damn-vulnerable-defi/contracts/naive-receiver/NaiveReceiverLenderPool.sol', 'lib/openzeppelin-contracts/contracts/math/SafeMath.sol', 'lib/openzeppelin-contracts/contracts/utils/Address.sol', 'lib/openzeppelin-contracts/contracts/utils/ReentrancyGuard.sol'])
+Adding a base contract link ref /Users/chingtat/Desktop/auditing/damn-vulnerable-defi/lib/openzeppelin-contracts/contracts/utils/ReentrancyGuard.sol to worklist
+Adding internal link ref /Users/chingtat/Desktop/auditing/damn-vulnerable-defi/lib/openzeppelin-contracts/contracts/utils/Address.sol to worklist
+Adding internal link ref /Users/chingtat/Desktop/auditing/damn-vulnerable-defi/lib/openzeppelin-contracts/contracts/math/SafeMath.sol to worklist
+Processing dependencies from file /Users/chingtat/Desktop/auditing/damn-vulnerable-defi/lib/openzeppelin-contracts/contracts/math/SafeMath.sol
+available keys: dict_keys(['/Users/chingtat/Desktop/auditing/damn-vulnerable-defi/contracts/naive-receiver/NaiveReceiverLenderPool.sol', 'lib/openzeppelin-contracts/contracts/math/SafeMath.sol', 'lib/openzeppelin-contracts/contracts/utils/Address.sol', 'lib/openzeppelin-contracts/contracts/utils/ReentrancyGuard.sol'])
+Processing dependencies from file /Users/chingtat/Desktop/auditing/damn-vulnerable-defi/lib/openzeppelin-contracts/contracts/utils/Address.sol
+available keys: dict_keys(['/Users/chingtat/Desktop/auditing/damn-vulnerable-defi/contracts/naive-receiver/NaiveReceiverLenderPool.sol', 'lib/openzeppelin-contracts/contracts/math/SafeMath.sol', 'lib/openzeppelin-contracts/contracts/utils/Address.sol', 'lib/openzeppelin-contracts/contracts/utils/ReentrancyGuard.sol'])
+Processing dependencies from file /Users/chingtat/Desktop/auditing/damn-vulnerable-defi/lib/openzeppelin-contracts/contracts/utils/ReentrancyGuard.sol
+available keys: dict_keys(['/Users/chingtat/Desktop/auditing/damn-vulnerable-defi/contracts/naive-receiver/NaiveReceiverLenderPool.sol', 'lib/openzeppelin-contracts/contracts/math/SafeMath.sol', 'lib/openzeppelin-contracts/contracts/utils/Address.sol', 'lib/openzeppelin-contracts/contracts/utils/ReentrancyGuard.sol'])
+Contracts in NaiveReceiverLenderPool.sol_1 (file contracts/naive-receiver/NaiveReceiverLenderPool.sol): ['NaiveReceiverLenderPool']
+Contracts with their chosen addresses: [(274184521717934524641157099916833587206, '/Users/chingtat/Desktop/auditing/damn-vulnerable-defi/contracts/naive-receiver/NaiveReceiverLenderPool.sol:NaiveReceiverLenderPool'), (274184521717934524641157099916833587207, 'lib/openzeppelin-contracts/contracts/math/SafeMath.sol:SafeMath'), (274184521717934524641157099916833587208, 'lib/openzeppelin-contracts/contracts/utils/Address.sol:Address'), (274184521717934524641157099916833587209, 'lib/openzeppelin-contracts/contracts/utils/ReentrancyGuard.sol:ReentrancyGuard')]
+Working on contract NaiveReceiverLenderPool
+Working on contract NaiveReceiverLenderPool
+Working on contract SafeMath
+Working on contract SafeMath
+Working on contract Address
+Working on contract Address
+Working on contract ReentrancyGuard
+Working on contract ReentrancyGuard
+For contracts of primary NaiveReceiverLenderPool
+finding primary contract address of /Users/chingtat/Desktop/auditing/damn-vulnerable-defi/contracts/naive-receiver/NaiveReceiverLenderPool.sol:NaiveReceiverLenderPool in [(274184521717934524641157099916833587206, '/Users/chingtat/Desktop/auditing/damn-vulnerable-defi/contracts/naive-receiver/NaiveReceiverLenderPool.sol:NaiveReceiverLenderPool'), (274184521717934524641157099916833587207, 'lib/openzeppelin-contracts/contracts/math/SafeMath.sol:SafeMath'), (274184521717934524641157099916833587208, 'lib/openzeppelin-contracts/contracts/utils/Address.sol:Address'), (274184521717934524641157099916833587209, 'lib/openzeppelin-contracts/contracts/utils/ReentrancyGuard.sol:ReentrancyGuard')]
+Contracts in SDC NaiveReceiverLenderPool.sol_1: ['NaiveReceiverLenderPool', 'SafeMath', 'Address', 'ReentrancyGuard']
+Building source tree
+Copying /Users/chingtat/Desktop/auditing/damn-vulnerable-defi/lib/openzeppelin-contracts/contracts/utils/ReentrancyGuard.sol to .certora_internal/25_09_07_06_48_11_563/.certora_sources/lib/openzeppelin-contracts/contracts/utils/ReentrancyGuard.sol
+Backing up current .certora_sources to .certora_internal/25_09_07_06_48_11_563/.certora_sources/.pre_autofinders.1
+Running cmd solc -o ".certora_internal/25_09_07_06_48_11_563/.certora_config/NaiveReceiverLenderPool.sol_1/" --overwrite --allow-paths "/Users/chingtat/Desktop/auditing/damn-vulnerable-defi/.certora_internal/25_09_07_06_48_11_563/.certora_sources/contracts",.,"lib/openzeppelin-contracts" --standard-json
+stdout, stderr = .certora_internal/25_09_07_06_48_11_563/.certora_config/NaiveReceiverLenderPool.sol_1.standard.stdout.json, .certora_internal/25_09_07_06_48_11_563/.certora_config/NaiveReceiverLenderPool.sol_1.standard.stderr.json
+Exitcode 0
+Solc run solc -o ".certora_internal/25_09_07_06_48_11_563/.certora_config/NaiveReceiverLenderPool.sol_1/" --overwrite --allow-paths "/Users/chingtat/Desktop/auditing/damn-vulnerable-defi/.certora_internal/25_09_07_06_48_11_563/.certora_sources/contracts",.,"lib/openzeppelin-contracts" --standard-json time: 0.1994
+reading standard json data from .certora_internal/25_09_07_06_48_11_563/.certora_config/NaiveReceiverLenderPool.sol_1.standard.stdout.json
+collecting worklist for /Users/chingtat/Desktop/auditing/damn-vulnerable-defi/.certora_internal/25_09_07_06_48_11_563/.certora_sources/contracts/naive-receiver/NaiveReceiverLenderPool.sol
+Processing dependencies from file /Users/chingtat/Desktop/auditing/damn-vulnerable-defi/.certora_internal/25_09_07_06_48_11_563/.certora_sources/contracts/naive-receiver/NaiveReceiverLenderPool.sol
+available keys: dict_keys(['/Users/chingtat/Desktop/auditing/damn-vulnerable-defi/.certora_internal/25_09_07_06_48_11_563/.certora_sources/contracts/naive-receiver/NaiveReceiverLenderPool.sol', 'lib/openzeppelin-contracts/contracts/math/SafeMath.sol', 'lib/openzeppelin-contracts/contracts/utils/Address.sol', 'lib/openzeppelin-contracts/contracts/utils/ReentrancyGuard.sol'])
+Adding a base contract link ref /Users/chingtat/Desktop/auditing/damn-vulnerable-defi/lib/openzeppelin-contracts/contracts/utils/ReentrancyGuard.sol to worklist
+Adding internal link ref /Users/chingtat/Desktop/auditing/damn-vulnerable-defi/lib/openzeppelin-contracts/contracts/utils/Address.sol to worklist
+Adding internal link ref /Users/chingtat/Desktop/auditing/damn-vulnerable-defi/lib/openzeppelin-contracts/contracts/math/SafeMath.sol to worklist
+Processing dependencies from file /Users/chingtat/Desktop/auditing/damn-vulnerable-defi/lib/openzeppelin-contracts/contracts/math/SafeMath.sol
+available keys: dict_keys(['/Users/chingtat/Desktop/auditing/damn-vulnerable-defi/.certora_internal/25_09_07_06_48_11_563/.certora_sources/contracts/naive-receiver/NaiveReceiverLenderPool.sol', 'lib/openzeppelin-contracts/contracts/math/SafeMath.sol', 'lib/openzeppelin-contracts/contracts/utils/Address.sol', 'lib/openzeppelin-contracts/contracts/utils/ReentrancyGuard.sol'])
+Processing dependencies from file /Users/chingtat/Desktop/auditing/damn-vulnerable-defi/lib/openzeppelin-contracts/contracts/utils/Address.sol
+available keys: dict_keys(['/Users/chingtat/Desktop/auditing/damn-vulnerable-defi/.certora_internal/25_09_07_06_48_11_563/.certora_sources/contracts/naive-receiver/NaiveReceiverLenderPool.sol', 'lib/openzeppelin-contracts/contracts/math/SafeMath.sol', 'lib/openzeppelin-contracts/contracts/utils/Address.sol', 'lib/openzeppelin-contracts/contracts/utils/ReentrancyGuard.sol'])
+Processing dependencies from file /Users/chingtat/Desktop/auditing/damn-vulnerable-defi/lib/openzeppelin-contracts/contracts/utils/ReentrancyGuard.sol
+available keys: dict_keys(['/Users/chingtat/Desktop/auditing/damn-vulnerable-defi/.certora_internal/25_09_07_06_48_11_563/.certora_sources/contracts/naive-receiver/NaiveReceiverLenderPool.sol', 'lib/openzeppelin-contracts/contracts/math/SafeMath.sol', 'lib/openzeppelin-contracts/contracts/utils/Address.sol', 'lib/openzeppelin-contracts/contracts/utils/ReentrancyGuard.sol'])
+Contracts in NaiveReceiverLenderPool.sol_1 (file .certora_internal/25_09_07_06_48_11_563/.certora_sources/contracts/naive-receiver/NaiveReceiverLenderPool.sol): ['NaiveReceiverLenderPool']
+Contracts with their chosen addresses: [(274184521717934524641157099916833587210, '/Users/chingtat/Desktop/auditing/damn-vulnerable-defi/.certora_internal/25_09_07_06_48_11_563/.certora_sources/contracts/naive-receiver/NaiveReceiverLenderPool.sol:NaiveReceiverLenderPool'), (274184521717934524641157099916833587211, 'lib/openzeppelin-contracts/contracts/math/SafeMath.sol:SafeMath'), (274184521717934524641157099916833587212, 'lib/openzeppelin-contracts/contracts/utils/Address.sol:Address'), (274184521717934524641157099916833587213, 'lib/openzeppelin-contracts/contracts/utils/ReentrancyGuard.sol:ReentrancyGuard')]
+Working on contract NaiveReceiverLenderPool
+Working on contract NaiveReceiverLenderPool
+Working on contract SafeMath
+Working on contract SafeMath
+Working on contract Address
+Working on contract Address
+Working on contract ReentrancyGuard
+Working on contract ReentrancyGuard
+For contracts of primary NaiveReceiverLenderPool
+finding primary contract address of /Users/chingtat/Desktop/auditing/damn-vulnerable-defi/.certora_internal/25_09_07_06_48_11_563/.certora_sources/contracts/naive-receiver/NaiveReceiverLenderPool.sol:NaiveReceiverLenderPool in [(274184521717934524641157099916833587210, '/Users/chingtat/Desktop/auditing/damn-vulnerable-defi/.certora_internal/25_09_07_06_48_11_563/.certora_sources/contracts/naive-receiver/NaiveReceiverLenderPool.sol:NaiveReceiverLenderPool'), (274184521717934524641157099916833587211, 'lib/openzeppelin-contracts/contracts/math/SafeMath.sol:SafeMath'), (274184521717934524641157099916833587212, 'lib/openzeppelin-contracts/contracts/utils/Address.sol:Address'), (274184521717934524641157099916833587213, 'lib/openzeppelin-contracts/contracts/utils/ReentrancyGuard.sol:ReentrancyGuard')]
+Contracts in SDC NaiveReceiverLenderPool.sol_1: ['NaiveReceiverLenderPool', 'SafeMath', 'Address', 'ReentrancyGuard']
+Backing up instrumented .certora_sources to .certora_internal/25_09_07_06_48_11_563/.certora_sources/.post_autofinders.1
+Rolling back .certora_sources to .certora_internal/25_09_07_06_48_11_563/.certora_sources/.pre_autofinders.1 version
+Libraries to add = []
+Reference to replace with link: pool
+Resolving slots for FlashLoanReceiver out of dict_keys(['FlashLoanReceiver_00000000ce4604a0000000000000000000000003', 'NaiveReceiverLenderPool_00000000ce4604a000000000000000000000000a'])
+Found relevant slots in storage layout of FlashLoanReceiver: [{'astId': 11, 'contract': '/Users/chingtat/Desktop/auditing/damn-vulnerable-defi/.certora_internal/25_09_07_06_48_11_563/.certora_sources/contracts/naive-receiver/FlashLoanReceiver.sol:FlashLoanReceiver', 'label': 'pool', 'offset': 0, 'slot': '0', 'type': 't_address_payable', 'descriptor': {'annotations': [{'type': 'StorageAnnotation', 'numberOfBytes': '20'}], 'primitiveName': 'address', 'type': 'Primitive'}}]
+Linking slot 0 of FlashLoanReceiver to NaiveReceiverLenderPool
+FlashLoanReceiver_00000000ce4604a0000000000000000000000003 NaiveReceiverLenderPool_00000000ce4604a000000000000000000000000a
+Linking FlashLoanReceiver (FlashLoanReceiver_00000000ce4604a0000000000000000000000003) to 00000000ce4604a000000000000000000000000a in slot 0
+writing file /Users/chingtat/Desktop/auditing/damn-vulnerable-defi/.certora_internal/25_09_07_06_48_11_563/.certora_build.json
+writing file /Users/chingtat/Desktop/auditing/damn-vulnerable-defi/.certora_internal/25_09_07_06_48_11_563/.certora_build_output_props.json
+writing /Users/chingtat/Desktop/auditing/damn-vulnerable-defi/.certora_internal/25_09_07_06_48_11_563/.certora_verify.json

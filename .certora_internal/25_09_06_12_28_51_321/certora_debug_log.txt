@@ -1,0 +1,22 @@
+Saving last configuration file to .certora_internal/25_09_06_12_28_51_321/run.conf
+Incompatible package certora-cli version 7.29.3 with the latest version 8.1.1. Please upgrade by running:
+pip install certora-cli --upgrade
+or
+pip3 install certora-cli --upgrade
+There is no TAC file. Going to script CertoraProver/certoraBuild.py to main_with_args()
+Creating dir /Users/chingtat/Desktop/auditing/damn-vulnerable-defi/.certora_internal/25_09_06_12_28_51_321/.certora_config
+In /Users/chingtat/Desktop/auditing/damn-vulnerable-defi/certora/specs/unstoppable.spec, found the imports: []
+copying spec file /Users/chingtat/Desktop/auditing/damn-vulnerable-defi/certora/specs/unstoppable.spec to /Users/chingtat/Desktop/auditing/damn-vulnerable-defi/.certora_internal/25_09_06_12_28_51_321/.certora_sources/.0_unstoppable.spec.spec
+writing /Users/chingtat/Desktop/auditing/damn-vulnerable-defi/.certora_internal/25_09_06_12_28_51_321/.certora_verify.json
+
+building file certora/mocks/Token0.sol
+Running cmd solc --version
+stdout, stderr = .certora_internal/25_09_06_12_28_51_321/.certora_config/version_check_solc.stdout, .certora_internal/25_09_06_12_28_51_321/.certora_config/version_check_solc.stderr
+Exitcode 0
+Solc run solc --version time: 0.1955
+Running cmd solc -o ".certora_internal/25_09_06_12_28_51_321/.certora_config/Token0.sol_0/" --overwrite --allow-paths "contracts",.,"lib/openzeppelin-contracts" --standard-json
+stdout, stderr = .certora_internal/25_09_06_12_28_51_321/.certora_config/Token0.sol_0.standard.stdout.json, .certora_internal/25_09_06_12_28_51_321/.certora_config/Token0.sol_0.standard.stderr.json
+Exitcode 0
+Solc run solc -o ".certora_internal/25_09_06_12_28_51_321/.certora_config/Token0.sol_0/" --overwrite --allow-paths "contracts",.,"lib/openzeppelin-contracts" --standard-json time: 0.1785
+reading standard json data from .certora_internal/25_09_06_12_28_51_321/.certora_config/Token0.sol_0.standard.stdout.json
+build failed

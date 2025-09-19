@@ -1,0 +1,8 @@
+{
+    "importFilesToOrigRelpaths": {},
+    "primary_contract": "PuppetPool",
+    "specfile": "certora/specs/puppet.spec",
+    "specfileOrigRelpath": "certora/specs/puppet.spec",
+    "specfilesToImportDecls": {},
+    "type": "spec"
+}

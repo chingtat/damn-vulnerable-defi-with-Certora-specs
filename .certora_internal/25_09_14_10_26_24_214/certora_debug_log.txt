@@ -1,0 +1,11 @@
+Saving last configuration file to .certora_internal/25_09_14_10_26_24_214/run.conf
+There is no TAC file. Going to script CertoraProver/certoraBuild.py to main_with_args()
+main build cache key computed based on {'files': ['contracts/DamnValuableTokenSnapshot.sol', 'contracts/selfie/SelfiePool.sol', 'contracts/selfie/SimpleGovernance.sol'], 'link': ['SelfiePool:governance=SimpleGovernance', 'SelfiePool:token=DamnValuableTokenSnapshot', 'SimpleGovernance:governanceToken=DamnValuableTokenSnapshot'], 'package_version_for_build_cache': 'certora-cli 8.1.1', 'packages': ['@openzeppelin=lib/openzeppelin-contracts'], 'packages_path': 'node_modules', 'solc': 'solc', 'solc_allow_path': 'contracts', 'test_condition': 'True'}
+Creating dir /Users/chingtat/Desktop/auditing/damn-vulnerable-defi/.certora_internal/25_09_14_10_26_24_214/.certora_config
+In /Users/chingtat/Desktop/auditing/damn-vulnerable-defi/certora/specs/selfie.spec, found the imports: []
+copying spec file /Users/chingtat/Desktop/auditing/damn-vulnerable-defi/certora/specs/selfie.spec to /Users/chingtat/Desktop/auditing/damn-vulnerable-defi/.certora_internal/25_09_14_10_26_24_214/.certora_sources/.0_selfie.spec.spec
+writing /Users/chingtat/Desktop/auditing/damn-vulnerable-defi/.certora_internal/25_09_14_10_26_24_214/.certora_verify.json
+Failed to run Certora Prover locally. Please check the errors below for problems in the specifications (.spec files) or the prover_args defined in the .conf file.
+[main] ERROR ALWAYS - Found errors in certora/specs/selfie.spec:
+[main] ERROR ALWAYS - Error in spec file (selfie.spec:180:18): Syntax error: unexpected token near `,`
+build failed

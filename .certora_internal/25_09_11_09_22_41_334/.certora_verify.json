@@ -1,0 +1,8 @@
+{
+    "importFilesToOrigRelpaths": {},
+    "primary_contract": "TheRewarderPool",
+    "specfile": "certora/specs/the-rewarder.spec",
+    "specfileOrigRelpath": "certora/specs/the-rewarder.spec",
+    "specfilesToImportDecls": {},
+    "type": "spec"
+}

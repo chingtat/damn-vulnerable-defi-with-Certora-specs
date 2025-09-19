@@ -1,0 +1,409 @@
+================================================================================
+         TheRewarderPool Contract - Sequence Diagrams (Normal Operation)
+================================================================================
+
+Legend:
+  →  : Synchronous call
+  ⇢  : Return value
+  ⇶  : Event emission
+  [x]: Contract/Actor
+  |  : Lifeline
+  ┌─┐: Activation box
+
+================================================================================
+                    1. SYSTEM INITIALIZATION FLOW
+================================================================================
+
+    [Deployer]          [TheRewarderPool]      [AccountingToken]     [RewardToken]
+        |                       |                      |                   |
+        |  constructor(DVT)     |                      |                   |
+        |---------------------->|                      |                   |
+        |                       |                      |                   |
+        |                  ┌───┴───┐                  |                   |
+        |                  │ Store │                  |                   |
+        |                  │ DVT   │                  |                   |
+        |                  │ addr  │                  |                   |
+        |                  └───┬───┘                  |                   |
+        |                       |                      |                   |
+        |                       | new AccountingToken()|                   |
+        |                       |--------------------->|                   |
+        |                       |                      |                   |
+        |                       |                  ┌───┴───┐               |
+        |                       |                  │ Setup │               |
+        |                       |                  │ Roles │               |
+        |                       |                  └───┬───┘               |
+        |                       |                      |                   |
+        |                       | ⇢ accToken address   |                   |
+        |                       |<---------------------|                   |
+        |                       |                      |                   |
+        |                       | new RewardToken()    |                   |
+        |                       |----------------------------------------->|
+        |                       |                      |                   |
+        |                       |                      |               ┌───┴───┐
+        |                       |                      |               │ Setup │
+        |                       |                      |               │ Roles │
+        |                       |                      |               └───┬───┘
+        |                       |                      |                   |
+        |                       | ⇢ rewardToken addr   |                   |
+        |                       |<-----------------------------------------|
+        |                       |                      |                   |
+        |                  ┌───┴───┐                  |                   |
+        |                  │Record │                  |                   |
+        |                  │Initial│                  |                   |
+        |                  │Snap-  │                  |                   |
+        |                  │shot   │                  |                   |
+        |                  └───┬───┘                  |                   |
+        |                       |                      |                   |
+        |                       | snapshot()          |                   |
+        |                       |--------------------->|                   |
+        |                       |                  ┌───┴───┐               |
+        |                       |                  │Create │               |
+        |                       |                  │Snap-  │               |
+        |                       |                  │shot#1 │               |
+        |                       |                  └───┬───┘               |
+        |                       | ⇢ snapshotId=1      |                   |
+        |                       |<---------------------|                   |
+        |                       |                      |                   |
+        |                  ┌───┴───┐                  |                   |
+        |                  │Store: │                  |                   |
+        |                  │-lastId│                  |                   |
+        |                  │-time  │                  |                   |
+        |                  │-round │                  |                   |
+        |                  │ =1    │                  |                   |
+        |                  └───┬───┘                  |                   |
+        |                       |                      |                   |
+        | ⇢ deployment success  |                      |                   |
+        |<----------------------|                      |                   |
+        |                       |                      |                   |
+
+================================================================================
+                    2. DEPOSIT OPERATION FLOW
+================================================================================
+
+    [User]           [DVT Token]      [TheRewarderPool]   [AccountingToken]   [RewardToken]
+      |                  |                    |                   |                |
+      | approve(pool,100)|                    |                   |                |
+      |----------------->|                    |                   |                |
+      |                  |                    |                   |                |
+      |             ┌────┴────┐               |                   |                |
+      |             │ Record  │               |                   |                |
+      |             │Allowance│               |                   |                |
+      |             └────┬────┘               |                   |                |
+      | ⇢ success        |                    |                   |                |
+      |<-----------------|                    |                   |                |
+      |                  |                    |                   |                |
+      | deposit(100)     |                    |                   |                |
+      |------------------------------>        |                   |                |
+      |                  |                    |                   |                |
+      |                  |                ┌───┴───┐               |                |
+      |                  |                │Verify │               |                |
+      |                  |                │amount │               |                |
+      |                  |                │ > 0   │               |                |
+      |                  |                └───┬───┘               |                |
+      |                  |                    |                   |                |
+      |                  |                    | mint(user, 100)   |                |
+      |                  |                    |------------------>|                |
+      |                  |                    |                   |                |
+      |                  |                    |               ┌───┴───┐            |
+      |                  |                    |               │Create │            |
+      |                  |                    |               │100    │            |
+      |                  |                    |               │accTKN │            |
+      |                  |                    |               └───┬───┘            |
+      |                  |                    |                   |                |
+      |                  |                    | ⇢ success         |                |
+      |                  |                    |<------------------|                |
+      |                  |                    |                   |                |
+      |                  |                ┌───┴───┐               |                |
+      |                  |                │Distri-│               |                |
+      |                  |                │bute   │               |                |
+      |                  |                │Rewards│               |                |
+      |                  |                └───┬───┘               |                |
+      |                  |                    |                   |                |
+      |                  |                    | [See Reward Flow] |                |
+      |                  |                    |------------------>|                |
+      |                  |                    |                   |                |
+      |                  |                    |                   |                |
+      |                  | transferFrom(      |                   |                |
+      |                  |   user,pool,100)   |                   |                |
+      |                  |<--------------------|                   |                |
+      |                  |                    |                   |                |
+      |             ┌────┴────┐               |                   |                |
+      |             │Transfer │               |                   |                |
+      |             │100 DVT  │               |                   |                |
+      |             │to pool  │               |                   |                |
+      |             └────┬────┘               |                   |                |
+      |                  |                    |                   |                |
+      |                  | ⇢ success          |                   |                |
+      |                  |------------------->|                   |                |
+      |                  |                    |                   |                |
+      | ⇢ deposit done   |                    |                   |                |
+      |<-------------------------------|      |                   |                |
+      |                  |                    |                   |                |
+
+================================================================================
+                    3. REWARD DISTRIBUTION FLOW
+================================================================================
+
+    [User]        [TheRewarderPool]      [AccountingToken]       [RewardToken]
+      |                  |                      |                      |
+      | distributeRewards()|                    |                      |
+      |----------------->|                      |                      |
+      |                  |                      |                      |
+      |             ┌────┴────┐                 |                      |
+      |             │Check if │                 |                      |
+      |             │new round│                 |                      |
+      |             │(5 days) │                 |                      |
+      |             └────┬────┘                 |                      |
+      |                  |                      |                      |
+      |    [IF NEW ROUND]|                      |                      |
+      |                  |                      |                      |
+      |             ┌────┴────┐                 |                      |
+      |             │Record   │                 |                      |
+      |             │Snapshot │                 |                      |
+      |             └────┬────┘                 |                      |
+      |                  |                      |                      |
+      |                  | snapshot()           |                      |
+      |                  |--------------------->|                      |
+      |                  |                  ┌───┴───┐                  |
+      |                  |                  │Create │                  |
+      |                  |                  │New    │                  |
+      |                  |                  │Snap   │                  |
+      |                  |                  └───┬───┘                  |
+      |                  | ⇢ snapshotId         |                      |
+      |                  |<---------------------|                      |
+      |                  |                      |                      |
+      |             ┌────┴────┐                 |                      |
+      |             │Update:  │                 |                      |
+      |             │-lastId  │                 |                      |
+      |             │-time    │                 |                      |
+      |             │-round++ │                 |                      |
+      |             └────┬────┘                 |                      |
+      |                  |                      |                      |
+      |  [CALCULATE REWARDS]                    |                      |
+      |                  |                      |                      |
+      |                  | totalSupplyAt(snapId)|                      |
+      |                  |--------------------->|                      |
+      |                  | ⇢ totalDeposits      |                      |
+      |                  |<---------------------|                      |
+      |                  |                      |                      |
+      |                  | balanceOfAt(user,    |                      |
+      |                  |             snapId)  |                      |
+      |                  |--------------------->|                      |
+      |                  | ⇢ userDeposits       |                      |
+      |                  |<---------------------|                      |
+      |                  |                      |                      |
+      |             ┌────┴────┐                 |                      |
+      |             │Calculate│                 |                      |
+      |             │reward = │                 |                      |
+      |             │(deposit │                 |                      |
+      |             │*100) /  │                 |                      |
+      |             │total    │                 |                      |
+      |             └────┬────┘                 |                      |
+      |                  |                      |                      |
+      |             ┌────┴────┐                 |                      |
+      |             │Check:   │                 |                      |
+      |             │-reward>0│                 |                      |
+      |             │-not yet │                 |                      |
+      |             │retrieved│                 |                      |
+      |             └────┬────┘                 |                      |
+      |                  |                      |                      |
+      |   [IF ELIGIBLE]  |                      |                      |
+      |                  |                      |                      |
+      |                  | mint(user,            |                      |
+      |                  |     reward*10^18)     |                      |
+      |                  |------------------------------------->|      |
+      |                  |                      |              ┌───┴───┐
+      |                  |                      |              │Mint   │
+      |                  |                      |              │RWT    │
+      |                  |                      |              │tokens │
+      |                  |                      |              └───┬───┘
+      |                  | ⇢ success            |                      |
+      |                  |<-------------------------------------|      |
+      |                  |                      |                      |
+      |             ┌────┴────┐                 |                      |
+      |             │Update   │                 |                      |
+      |             │lastTime │                 |                      |
+      |             │stamp    │                 |                      |
+      |             └────┬────┘                 |                      |
+      |                  |                      |                      |
+      | ⇢ rewardAmount   |                      |                      |
+      |<-----------------|                      |                      |
+      |                  |                      |                      |
+
+================================================================================
+                    4. WITHDRAWAL OPERATION FLOW
+================================================================================
+
+    [User]           [TheRewarderPool]      [AccountingToken]     [DVT Token]
+      |                     |                      |                  |
+      | withdraw(50)        |                      |                  |
+      |-------------------->|                      |                  |
+      |                     |                      |                  |
+      |                ┌────┴────┐                 |                  |
+      |                │Process  │                 |                  |
+      |                │Withdraw │                 |                  |
+      |                └────┬────┘                 |                  |
+      |                     |                      |                  |
+      |                     | burn(user, 50)      |                  |
+      |                     |--------------------->|                  |
+      |                     |                  ┌───┴───┐              |
+      |                     |                  │Burn 50│              |
+      |                     |                  │accTKN │              |
+      |                     |                  │from   │              |
+      |                     |                  │user   │              |
+      |                     |                  └───┬───┘              |
+      |                     | ⇢ success           |                  |
+      |                     |<---------------------|                  |
+      |                     |                      |                  |
+      |                     | transfer(user, 50)  |                  |
+      |                     |---------------------------------------->|
+      |                     |                      |              ┌───┴───┐
+      |                     |                      |              │Send 50│
+      |                     |                      |              │DVT to │
+      |                     |                      |              │user   │
+      |                     |                      |              └───┬───┘
+      |                     | ⇢ success           |                  |
+      |                     |<----------------------------------------|
+      |                     |                      |                  |
+      | ⇢ withdrawal done   |                      |                  |
+      |<--------------------|                      |                  |
+      |                     |                      |                  |
+
+================================================================================
+                    5. ROUND MANAGEMENT & TIMING FLOW
+================================================================================
+
+    [Time Oracle]      [TheRewarderPool]      [AccountingToken]
+         |                    |                      |
+         | block.timestamp    |                      |
+         |------------------->|                      |
+         |                    |                      |
+         |               ┌────┴────┐                 |
+         |               │Check:   │                 |
+         |               │time >=  │                 |
+         |               │lastSnap │                 |
+         |               │+ 5 days │                 |
+         |               └────┬────┘                 |
+         |                    |                      |
+      [IF TRUE: New Round]    |                      |
+         |                    |                      |
+         |               ┌────┴────┐                 |
+         |               │isNew-   │                 |
+         |               │Rewards- │                 |
+         |               │Round()  │                 |
+         |               │= true   │                 |
+         |               └────┬────┘                 |
+         |                    |                      |
+         | [On next deposit]  |                      |
+         |                    |                      |
+         |               ┌────┴────┐                 |
+         |               │Trigger  │                 |
+         |               │snapshot │                 |
+         |               │creation │                 |
+         |               └────┬────┘                 |
+         |                    |                      |
+         |                    | snapshot()           |
+         |                    |--------------------->|
+         |                    |                  ┌───┴───┐
+         |                    |                  │Create │
+         |                    |                  │Snap#n │
+         |                    |                  └───┬───┘
+         |                    | ⇢ new snapshotId    |
+         |                    |<---------------------|
+         |                    |                      |
+         |               ┌────┴────┐                 |
+         |               │Update:  │                 |
+         |               │-snapId  │                 |
+         |               │-time    │                 |
+         |               │-round++ │                 |
+         |               └────┬────┘                 |
+         |                    |                      |
+
+================================================================================
+                    6. REWARD ELIGIBILITY CHECK FLOW
+================================================================================
+
+    [User]           [TheRewarderPool]         [State Variables]
+      |                     |                         |
+      | Check eligibility   |                         |
+      |-------------------->|                         |
+      |                     |                         |
+      |                ┌────┴────┐                    |
+      |                │hasRetri-│                    |
+      |                │evedRew- │                    |
+      |                │ard()    │                    |
+      |                └────┬────┘                    |
+      |                     |                         |
+      |                     | Read lastRewardTime[user]
+      |                     |------------------------>|
+      |                     | ⇢ userLastTime          |
+      |                     |<------------------------|
+      |                     |                         |
+      |                     | Read lastRecordedTime   |
+      |                     |------------------------>|
+      |                     | ⇢ snapTime              |
+      |                     |<------------------------|
+      |                     |                         |
+      |                ┌────┴────┐                    |
+      |                │Check:   │                    |
+      |                │userTime │                    |
+      |                │>=snap & │                    |
+      |                │<=snap+  │                    |
+      |                │5 days   │                    |
+      |                └────┬────┘                    |
+      |                     |                         |
+      |   [IF TRUE]         |                         |
+      |                ┌────┴────┐                    |
+      |                │Already  │                    |
+      |                │retrieved│                    |
+      |                │No reward│                    |
+      |                └────┬────┘                    |
+      |                     |                         |
+      |   [IF FALSE]        |                         |
+      |                ┌────┴────┐                    |
+      |                │Eligible │                    |
+      |                │for      │                    |
+      |                │rewards  │                    |
+      |                └────┬────┘                    |
+      | ⇢ eligibility result|                         |
+      |<--------------------|                         |
+      |                     |                         |
+
+================================================================================
+                    KEY OBSERVATIONS (Normal Operation)
+================================================================================
+
+1. TOKEN RELATIONSHIPS:
+   - DVT (DamnValuableToken): External liquidity token users deposit
+   - AccountingToken: Internal 1:1 representation, non-transferable
+   - RewardToken: Minted as rewards based on proportional deposits
+
+2. SNAPSHOT MECHANISM:
+   - Creates immutable record of balances at specific points
+   - Used to calculate rewards based on historical deposits
+   - Prevents manipulation after snapshot is taken
+
+3. REWARD ROUNDS:
+   - Minimum 5-day duration between rounds
+   - New snapshot created at round transition
+   - Rewards calculated based on snapshot balances
+
+4. REWARD CALCULATION:
+   - Proportional: (userDeposit * 100) / totalDeposits
+   - Converted to wei: reward * 10^18
+   - One reward claim per user per round
+
+5. ACCESS CONTROL:
+   - TheRewarderPool has MINTER_ROLE on both tokens
+   - TheRewarderPool has SNAPSHOT_ROLE on AccountingToken
+   - TheRewarderPool has BURNER_ROLE on AccountingToken
+
+6. STATE TRACKING:
+   - lastSnapshotIdForRewards: Current reward calculation snapshot
+   - lastRecordedSnapshotTimestamp: When last snapshot was taken
+   - lastRewardTimestamps: Per-user reward claim tracking
+   - roundNumber: Incremented with each new round
+
+================================================================================
+                    END OF SEQUENCE DIAGRAMS
+================================================================================

@@ -1,0 +1,4 @@
+Saving last configuration file to .certora_internal/25_09_18_10_11_38_895/run.conf
+There is no TAC file. Going to script CertoraProver/certoraBuild.py to main_with_args()
+main build cache key computed based on {'files': ['contracts/DamnValuableToken.sol', 'contracts/puppet/PuppetPool.sol'], 'link': ['PuppetPool:token=DamnValuableToken'], 'package_version_for_build_cache': 'certora-cli 8.1.1', 'packages': ['@openzeppelin=lib/openzeppelin-contracts'], 'packages_path': 'node_modules', 'solc': 'solc', 'solc_allow_path': 'contracts', 'test_condition': 'True'}
+Creating dir /Users/chingtat/Desktop/auditing/damn-vulnerable-defi/.certora_internal/25_09_18_10_11_38_895/.certora_config

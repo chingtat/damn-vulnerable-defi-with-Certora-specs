@@ -1,0 +1,260 @@
+# Deep Analysis: TrustfulOracle Contract Function Call Sequences
+
+## Contract Overview
+The TrustfulOracle is a price oracle system that aggregates prices from multiple trusted sources and computes median values. It uses role-based access control for security.
+
+## Complete Function Call Sequence Diagrams
+
+### 1. Deployment & Initialization Flow
+
+```
+┌─────────────┐     ┌──────────────────────┐     ┌────────────────┐     ┌──────────────────┐
+│   Deployer  │     │ OracleInitializer    │     │ TrustfulOracle │     │  AccessControl   │
+└──────┬──────┘     └──────────┬───────────┘     └────────┬───────┘     └────────┬─────────┘
+       │                        │                           │                      │
+       │ new(sources,symbols,   │                           │                      │
+       │     initialPrices)     │                           │                      │
+       ├───────────────────────►│                           │                      │
+       │                        │                           │                      │
+       │                        │ new(sources, true)        │                      │
+       │                        ├──────────────────────────►│                      │
+       │                        │                           │                      │
+       │                        │                           │ constructor()        │
+       │                        │                           ├─────────────────────►│
+       │                        │                           │                      │
+       │                        │                           │ for each source:     │
+       │                        │                           │ _setupRole(         │
+       │                        │                           │  TRUSTED_SOURCE_ROLE,│
+       │                        │                           │  sources[i])        │
+       │                        │                           ├─────────────────────►│
+       │                        │                           │                      │
+       │                        │                           │ _setupRole(          │
+       │                        │                           │  INITIALIZER_ROLE,   │
+       │                        │                           │  msg.sender)         │
+       │                        │                           ├─────────────────────►│
+       │                        │                           │◄─────────────────────┤
+       │                        │◄──────────────────────────┤                      │
+       │                        │                           │                      │
+       │                        │ setupInitialPrices(       │                      │
+       │                        │  sources,symbols,prices)  │                      │
+       │                        ├──────────────────────────►│                      │
+       │                        │                           │                      │
+       │                        │                           │ hasRole(             │
+       │                        │                           │  INITIALIZER_ROLE,   │
+       │                        │                           │  msg.sender)         │
+       │                        │                           ├─────────────────────►│
+       │                        │                           │◄─────────────────────┤
+       │                        │                           │                      │
+       │                        │                           │ for each price:      │
+       │                        │                           │ _setPrice(sources[i],│
+       │                        │                           │  symbols[i],prices[i])
+       │                        │                           ├──┐                   │
+       │                        │                           │  │                   │
+       │                        │                           │◄─┘                   │
+       │                        │                           │                      │
+       │                        │                           │ renounceRole(        │
+       │                        │                           │  INITIALIZER_ROLE,   │
+       │                        │                           │  msg.sender)         │
+       │                        │                           ├─────────────────────►│
+       │                        │                           │◄─────────────────────┤
+       │                        │◄──────────────────────────┤                      │
+       │                        │                           │                      │
+       │                        │ emit NewTrustfulOracle    │                      │
+       │                        ├──────────────────────────►│                      │
+       │◄───────────────────────┤                           │                      │
+       │                        │                           │                      │
+```
+
+### 2. Price Posting Flow (Trusted Sources)
+
+```
+┌────────────────┐     ┌────────────────┐     ┌──────────────────┐     ┌────────────┐
+│ Trusted Source │     │ TrustfulOracle │     │  AccessControl   │     │  Storage   │
+└───────┬────────┘     └────────┬───────┘     └────────┬─────────┘     └──────┬─────┘
+        │                        │                      │                      │
+        │ postPrice(symbol,      │                      │                      │
+        │           newPrice)    │                      │                      │
+        ├───────────────────────►│                      │                      │
+        │                        │                      │                      │
+        │                        │ hasRole(             │                      │
+        │                        │  TRUSTED_SOURCE_ROLE,│                      │
+        │                        │  msg.sender)         │                      │
+        │                        ├─────────────────────►│                      │
+        │                        │                      │                      │
+        │                        │◄─────────────────────┤                      │
+        │                        │ [true]               │                      │
+        │                        │                      │                      │
+        │                        │ _setPrice(msg.sender,│                      │
+        │                        │  symbol, newPrice)   │                      │
+        │                        ├──┐                   │                      │
+        │                        │  │                   │                      │
+        │                        │  │ oldPrice =        │                      │
+        │                        │  │ pricesBySource    │                      │
+        │                        │  │ [source][symbol]  │                      │
+        │                        │  ├──────────────────────────────────────────►│
+        │                        │  │◄──────────────────────────────────────────┤
+        │                        │  │                   │                      │
+        │                        │  │ pricesBySource    │                      │
+        │                        │  │ [source][symbol]  │                      │
+        │                        │  │ = newPrice        │                      │
+        │                        │  ├──────────────────────────────────────────►│
+        │                        │  │                   │                      │
+        │                        │  │ emit UpdatedPrice │                      │
+        │                        │  │ (source, symbol,  │                      │
+        │                        │  │  oldPrice,newPrice)                      │
+        │                        │◄─┘                   │                      │
+        │                        │                      │                      │
+        │◄───────────────────────┤                      │                      │
+        │                        │                      │                      │
+```
+
+### 3. Median Price Calculation Flow
+
+```
+┌────────────┐     ┌────────────────┐     ┌──────────────────┐     ┌───────────┐
+│   Caller   │     │ TrustfulOracle │     │  AccessControl   │     │  Storage  │
+└──────┬─────┘     └────────┬───────┘     └────────┬─────────┘     └─────┬─────┘
+       │                     │                      │                     │
+       │ getMedianPrice(     │                      │                     │
+       │   symbol)           │                      │                     │
+       ├────────────────────►│                      │                     │
+       │                     │                      │                     │
+       │                     │ _computeMedianPrice( │                     │
+       │                     │   symbol)            │                     │
+       │                     ├──┐                   │                     │
+       │                     │  │                   │                     │
+       │                     │  │ getAllPricesForSymbol(symbol)           │
+       │                     │  ├──┐                │                     │
+       │                     │  │  │                │                     │
+       │                     │  │  │ getNumberOfSources()                 │
+       │                     │  │  ├──┐             │                     │
+       │                     │  │  │  │             │                     │
+       │                     │  │  │  │ getRoleMemberCount(               │
+       │                     │  │  │  │  TRUSTED_SOURCE_ROLE)             │
+       │                     │  │  │  ├────────────►│                     │
+       │                     │  │  │  │◄────────────┤                     │
+       │                     │  │  │◄─┘ [count]     │                     │
+       │                     │  │  │                │                     │
+       │                     │  │  │ for i=0 to count-1:                  │
+       │                     │  │  │                │                     │
+       │                     │  │  │  getRoleMember(│                     │
+       │                     │  │  │   TRUSTED_SOURCE_ROLE, i)            │
+       │                     │  │  ├────────────────►                     │
+       │                     │  │  │◄────────────────┤ [source]           │
+       │                     │  │  │                │                     │
+       │                     │  │  │  getPriceBySource(symbol, source)    │
+       │                     │  │  ├──┐             │                     │
+       │                     │  │  │  │             │                     │
+       │                     │  │  │  │ pricesBySource[source][symbol]    │
+       │                     │  │  │  ├───────────────────────────────────►
+       │                     │  │  │  │◄───────────────────────────────────
+       │                     │  │  │◄─┘ [price]     │                     │
+       │                     │  │  │                │                     │
+       │                     │  │  │  prices[i] = price                   │
+       │                     │  │  │                │                     │
+       │                     │  │◄─┘ [prices[]]     │                     │
+       │                     │  │                   │                     │
+       │                     │  │ _sort(prices[])   │                     │
+       │                     │  ├──┐                │                     │
+       │                     │  │  │ bubble sort    │                     │
+       │                     │  │  │ implementation │                     │
+       │                     │  │◄─┘ [sorted[]]     │                     │
+       │                     │  │                   │                     │
+       │                     │  │ if even length:   │                     │
+       │                     │  │   median = (sorted[n/2-1] + sorted[n/2])/2
+       │                     │  │ else:              │                     │
+       │                     │  │   median = sorted[n/2]                  │
+       │                     │◄─┘ [median]          │                     │
+       │                     │                      │                     │
+       │◄────────────────────┤ [median price]       │                     │
+       │                     │                      │                     │
+```
+
+### 4. Data Retrieval Functions Flow
+
+```
+┌────────────┐     ┌────────────────┐     ┌──────────────────┐
+│   Caller   │     │ TrustfulOracle │     │  AccessControl   │
+└──────┬─────┘     └────────┬───────┘     └────────┬─────────┘
+       │                     │                      │
+       │ getNumberOfSources()│                      │
+       ├────────────────────►│                      │
+       │                     │ getRoleMemberCount(  │
+       │                     │  TRUSTED_SOURCE_ROLE)│
+       │                     ├─────────────────────►│
+       │                     │◄─────────────────────┤
+       │◄────────────────────┤                      │
+       │                     │                      │
+       │ getPriceBySource(   │                      │
+       │  symbol, source)    │                      │
+       ├────────────────────►│                      │
+       │                     │ pricesBySource       │
+       │                     │ [source][symbol]     │
+       │                     ├──┐                   │
+       │                     │◄─┘                   │
+       │◄────────────────────┤                      │
+       │                     │                      │
+```
+
+## Key Vulnerabilities & Security Considerations
+
+### Access Control Vulnerabilities
+- **Centralized Trust**: Price manipulation possible if trusted source keys are compromised
+- **No Source Validation**: Sources can post any price without bounds checking
+- **Single Point of Failure**: If majority of sources collude, median can be manipulated
+
+### Performance Issues
+- **O(n²) Sorting**: Bubble sort implementation is inefficient for large source counts
+- **Gas Inefficiency**: Multiple storage reads in getAllPricesForSymbol
+
+### Attack Vectors
+1. **Compromised Keys**: If private keys of trusted sources leak → price manipulation
+2. **Median Manipulation**: Control >50% sources → control median price
+3. **Front-running**: Price updates can be front-run for profit
+
+## Function Dependency Graph
+
+```
+                    ┌─────────────────┐
+                    │   constructor   │
+                    └────────┬────────┘
+                             │ sets up roles
+                             ▼
+                    ┌─────────────────┐
+                    │setupInitialPrices│
+                    └────────┬────────┘
+                             │ calls
+                             ▼
+        ┌────────────────────┴────────────────────┐
+        │                                          │
+        ▼                                          ▼
+┌───────────────┐                         ┌──────────────┐
+│   postPrice   │                         │  _setPrice   │
+└───────┬───────┘                         └──────────────┘
+        │ calls                                    ▲
+        └──────────────────────────────────────────┘
+
+┌─────────────────┐
+│ getMedianPrice  │
+└────────┬────────┘
+         │ calls
+         ▼
+┌─────────────────────┐     ┌──────────────────────┐
+│_computeMedianPrice  │────►│getAllPricesForSymbol │
+└────────┬────────────┘     └──────────┬───────────┘
+         │ calls                        │ calls
+         ▼                              ▼
+    ┌─────────┐              ┌──────────────────┐
+    │  _sort  │              │ getPriceBySource │
+    └─────────┘              └──────────────────┘
+```
+
+## Summary
+
+The TrustfulOracle contract implements a multi-source price oracle with median calculation. Key flows:
+1. **Initialization**: Sets up trusted sources and initial prices
+2. **Price Updates**: Trusted sources post new prices
+3. **Price Queries**: Calculate median from all source prices
+4. **Access Control**: Role-based permissions for sources and initializer
+
+The contract's security depends entirely on the integrity of trusted sources - a classic oracle problem in blockchain systems.

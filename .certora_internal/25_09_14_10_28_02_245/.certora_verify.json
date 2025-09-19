@@ -1,0 +1,8 @@
+{
+    "importFilesToOrigRelpaths": {},
+    "primary_contract": "SelfiePool",
+    "specfile": "certora/specs/selfie.spec",
+    "specfileOrigRelpath": "certora/specs/selfie.spec",
+    "specfilesToImportDecls": {},
+    "type": "spec"
+}

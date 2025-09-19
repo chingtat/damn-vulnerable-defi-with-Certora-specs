@@ -1,0 +1,8 @@
+{
+    "importFilesToOrigRelpaths": {},
+    "primary_contract": "TrusterLenderPool",
+    "specfile": "certora/specs/truster.spec",
+    "specfileOrigRelpath": "certora/specs/truster.spec",
+    "specfilesToImportDecls": {},
+    "type": "spec"
+}

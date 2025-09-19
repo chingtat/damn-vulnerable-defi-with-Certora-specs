@@ -1,0 +1,8 @@
+{
+    "importFilesToOrigRelpaths": {},
+    "primary_contract": "TheRewarderPool",
+    "specfile": "/Users/chingtat/Desktop/auditing/damn-vulnerable-defi/certora/specs/the-rewarder.spec",
+    "specfileOrigRelpath": "certora/specs/the-rewarder.spec",
+    "specfilesToImportDecls": {},
+    "type": "spec"
+}

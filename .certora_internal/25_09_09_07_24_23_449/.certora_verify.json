@@ -1,0 +1,8 @@
+{
+    "importFilesToOrigRelpaths": {},
+    "primary_contract": "SideEntranceLenderPool",
+    "specfile": "certora/specs/SideEntranceLenderPool.spec",
+    "specfileOrigRelpath": "certora/specs/SideEntranceLenderPool.spec",
+    "specfilesToImportDecls": {},
+    "type": "spec"
+}

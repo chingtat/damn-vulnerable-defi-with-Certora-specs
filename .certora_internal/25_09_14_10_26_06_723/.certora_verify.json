@@ -1,0 +1,8 @@
+{
+    "importFilesToOrigRelpaths": {},
+    "primary_contract": "SelfiePool",
+    "specfile": "/Users/chingtat/Desktop/auditing/damn-vulnerable-defi/certora/specs/selfie.spec",
+    "specfileOrigRelpath": "certora/specs/selfie.spec",
+    "specfilesToImportDecls": {},
+    "type": "spec"
+}

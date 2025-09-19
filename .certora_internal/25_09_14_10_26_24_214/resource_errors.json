@@ -1,0 +1,13 @@
+{
+    "topics": [
+        {
+            "name": "type_check",
+            "messages": [
+                {
+                    "message": "Error in spec file (selfie.spec:180:18): Syntax error: unexpected token near `,`",
+                    "location": []
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(forge build:*)",
+      "Bash(git clone:*)",
+      "Bash(npm run compile:*)",
+      "Bash(forge install:*)",
+      "Bash(forge clean:*)",
+      "Bash(forge remappings:*)",
+      "Bash(git describe:*)",
+      "Bash(git rev-parse:*)",
+      "Bash(certoraRun:*)",
+      "Bash(solc:*)",
+      "Read(//Users/chingtat/bin/**)",
+      "WebFetch(domain:prover.certora.com)",
+      "WebFetch(domain:docs.certora.com)",
+      "Bash(chmod:*)",
+      "WebSearch"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

@@ -1,0 +1,8 @@
+{
+    "importFilesToOrigRelpaths": {},
+    "primary_contract": "TrusterLenderPool",
+    "specfile": "/Users/chingtat/Desktop/auditing/damn-vulnerable-defi/certora/specs/truster.spec",
+    "specfileOrigRelpath": "certora/specs/truster.spec",
+    "specfilesToImportDecls": {},
+    "type": "spec"
+}
